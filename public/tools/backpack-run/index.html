@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Backpack Run · HSK3 單字跑酷</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#4a4063; --soft:#7d7396; --card:#fffdf8;
+    --pink:#ffb5c5; --peach:#ffd3b0; --mint:#b8ecd0; --sky:#bfe6fb; --lilac:#d3c4ff; --lemon:#ffe58a;
+    --ok:#7fd8a4; --bad:#ff8f8f;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%;overflow:hidden;background:#cdeffd;color:var(--ink);
+    font-family:"Varela Round","jf-openhuninn-2.0","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+  canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+  #fx{pointer-events:none;z-index:50}
+  button{font:inherit;color:inherit;cursor:pointer;border:0}
+  .hidden{display:none !important}
+
+  /* HUD */
+  #hud{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;gap:8px;justify-content:space-between;
+    align-items:flex-start;padding:10px 12px;pointer-events:none}
+  .pill{background:rgba(255,253,248,.92);border-radius:999px;padding:6px 14px;font-size:clamp(14px,2.4vw,18px);
+    box-shadow:0 3px 0 rgba(74,64,99,.12);white-space:nowrap}
+  #hudMid{text-align:center}
+  #dots{display:inline-flex;gap:4px;margin-left:6px;vertical-align:middle}
+  #dots i{width:10px;height:10px;border-radius:50%;background:#e6def5;display:block}
+  #dots i.on{background:var(--ok)}
+
+  /* Screens */
+  .screen{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:16px;
+    background:rgba(205,239,253,.72);backdrop-filter:blur(4px);overflow:auto}
+  .card{background:var(--card);border-radius:28px;padding:clamp(18px,4vw,32px);width:min(520px,100%);
+    box-shadow:0 8px 0 rgba(74,64,99,.12),0 20px 40px rgba(74,64,99,.15);text-align:center;margin:auto}
+  h1{margin:0 0 4px;font-size:clamp(28px,6vw,40px);letter-spacing:.04em}
+  h2{margin:0 0 10px;font-size:clamp(22px,5vw,30px)}
+  .sub{color:var(--soft);margin:0 0 18px;font-size:15px}
+  label.field{display:block;text-align:left;font-size:14px;color:var(--soft);margin-bottom:6px}
+  input[type=text]{width:100%;font:inherit;font-size:20px;padding:12px 16px;border-radius:16px;border:3px solid var(--lilac);
+    background:#fff;color:var(--ink);outline:none}
+  input[type=text]:focus{border-color:#a993f5}
+  .btn{display:block;width:100%;padding:14px 16px;border-radius:18px;font-size:20px;margin-top:12px;
+    box-shadow:0 5px 0 rgba(74,64,99,.18);transition:transform .08s, box-shadow .08s}
+  .btn:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(74,64,99,.18)}
+  .btn.go{background:var(--pink)} .btn.alt{background:var(--sky)} .btn.mint{background:var(--mint)}
+  .btn:focus-visible, .opt:focus-visible{outline:3px solid #8f7bea;outline-offset:2px}
+  #bankInfo{font-size:14px;color:var(--soft);margin-top:10px;min-height:1.4em}
+  #bankInfo.err{color:#d9534f}
+  details{margin-top:12px;text-align:left;font-size:14px;color:var(--soft)}
+  details summary{cursor:pointer}
+  details code{background:#f3eefc;border-radius:6px;padding:1px 6px;color:var(--ink)}
+  .how{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px;font-size:14px}
+  .how span{background:#f6f1ff;border-radius:12px;padding:6px 10px}
+
+  /* Quiz */
+  #quiz{z-index:30;background:rgba(74,64,99,.35)}
+  #quizCard{position:relative}
+  #quizTag{display:inline-block;background:var(--lemon);border-radius:999px;padding:4px 14px;font-size:15px;margin-bottom:8px}
+  #quizTag.hit{background:var(--bad);color:#fff}
+  #word{font-size:clamp(54px,14vw,92px);line-height:1.15;margin:4px 0 4px;font-weight:700;
+    font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC","Varela Round",sans-serif}
+  #speak{background:#f6f1ff;border-radius:999px;padding:6px 14px;font-size:15px;margin-bottom:12px}
+  #opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .opt{padding:16px 8px;border-radius:18px;font-size:clamp(16px,3.6vw,21px);background:#f1ecfb;
+    box-shadow:0 4px 0 rgba(74,64,99,.15);min-height:64px}
+  .opt:nth-child(1){background:#ffe3ea}.opt:nth-child(2){background:#dff3ff}
+  .opt:nth-child(3){background:#e2f8ea}.opt:nth-child(4){background:#fff3cf}
+  .opt.ok{background:var(--ok) !important;color:#fff}
+  .opt.bad{background:var(--bad) !important;color:#fff}
+  .opt:disabled{cursor:default}
+  #quizMsg{min-height:1.6em;margin-top:12px;font-size:18px}
+  @keyframes shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-14px)}30%{transform:translateX(12px)}
+    45%{transform:translateX(-10px)}60%{transform:translateX(8px)}75%{transform:translateX(-5px)}90%{transform:translateX(3px)}}
+  .shake{animation:shake .5s}
+  @keyframes pop{0%{transform:scale(.8);opacity:0}100%{transform:scale(1);opacity:1}}
+  .card{animation:pop .22s ease-out}
+
+  /* Result */
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+  .stat{background:#f6f1ff;border-radius:18px;padding:12px 8px}
+  .stat b{display:block;font-size:26px}
+  .stat small{color:var(--soft);font-size:13px}
+  .stat.big{background:#fff3cf}.stat.big + .stat.big{background:#e2f8ea}
+  .stat.big b{font-size:40px}
+  #vocabList{text-align:left;font-size:16px;background:#f6f1ff;border-radius:16px;padding:10px 14px;margin-bottom:6px;
+    max-height:190px;overflow:auto}
+  #vocabList h3{margin:0 0 6px;font-size:15px;color:var(--soft);font-weight:normal}
+  #vocabList .row{display:flex;gap:8px;align-items:baseline;padding:4px 0;border-top:1px dashed #ddd3f3}
+  #vocabList .row b{font-size:20px;min-width:4.2em;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+  #vocabList .row.miss b{color:#d9534f}
+  #board{z-index:40;background:rgba(74,64,99,.35)}
+  .lbWrap{max-height:46vh;overflow:auto;border-radius:16px;background:#f6f1ff;padding:4px 8px;margin-top:8px}
+  table.lb{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+  table.lb th{font-weight:normal;color:var(--soft);font-size:13px;position:sticky;top:0;background:#f6f1ff}
+  table.lb th,table.lb td{padding:7px 4px;text-align:center;border-bottom:1px dashed #ddd3f3}
+  table.lb td.nm{text-align:left;max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  table.lb tr.me td{background:#fff3cf;font-weight:bold}
+  .btnRow{display:flex;gap:8px}
+  .btnRow .btn{font-size:15px;padding:11px 6px}
+  #rankLine{margin:8px 0 0;font-size:17px}
+  #boardNote{font-size:13px;color:var(--soft);margin:8px 0 0}
+  #credit{position:fixed;right:14px;bottom:10px;font-size:14px;color:var(--ink);background:rgba(255,253,248,.85);
+    border-radius:999px;padding:5px 12px}
+  #resultText{width:100%;height:84px;font:inherit;font-size:13px;border-radius:12px;border:2px dashed var(--lilac);
+    padding:8px;color:var(--soft);background:#fff;resize:none;margin-top:10px}
+  @media (prefers-reduced-motion:reduce){.shake,.card{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="跑酷遊戲畫面"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="pill" id="hudLives">❤️❤️❤️</div>
+  <div class="pill" id="hudMid">第 <b id="hudLevel">1</b> 關 <span id="dots"></span></div>
+  <div class="pill">🍌 <b id="hudBanana">0</b></div>
+</div>
+
+<!-- Login screen -->
+<div class="screen" id="menu">
+  <div class="card">
+    <h1>🎒 Backpack Run</h1>
+    <p class="sub">HSK3 Word Runner · 10 levels × 5 questions</p>
+    <form id="startForm">
+      <label class="field" for="nameInput">Your name</label>
+      <input type="text" id="nameInput" maxlength="20" placeholder="Type your name" autocomplete="off">
+      <div class="how">
+        <span>⬅️ ➡️ or tap left / right to change lanes</span><span>🍌 Collect bananas</span><span>❓ Answer to level up</span><span>🚧 Obstacles cost a ❤️</span>
+      </div>
+      <button class="btn go" type="submit">Start Game ▶</button>
+    </form>
+    <button class="btn alt" type="button" id="uploadBtn">📂 Upload custom word list (.xlsx / .txt)</button>
+    <button class="btn mint" type="button" id="boardBtnMenu">🏆 Leaderboard</button>
+    <input type="file" id="fileInput" accept=".xlsx,.txt,.csv,.tsv" class="hidden">
+    <div id="bankInfo">Word list: built-in HSK3 (50 words)</div>
+    <details>
+      <summary>Teachers: word list file format</summary>
+      <p>One question per row, columns in this order:<br>
+      <code>Chinese word</code> <code>Correct answer</code> <code>Wrong 1</code> <code>Wrong 2</code> <code>Wrong 3</code></p>
+      <p>Excel: columns A–E of the first sheet. Text file: separate with Tab, comma or |.<br>
+      You may fill in only the first two columns; wrong options are then drawn from other answers. Rows are used in order, 5 per level; lists over 50 rows are sampled at random.</p>
+    </details>
+  </div>
+  <div id="credit">Game creator: TCIS Mr. Morris</div>
+</div>
+
+<!-- 答題視窗 -->
+<div class="screen hidden" id="quiz" role="dialog" aria-modal="true" aria-labelledby="word">
+  <div class="card" id="quizCard">
+    <div id="quizTag">幸運問號</div>
+    <div id="word" lang="zh-Hant">週末</div>
+    <button type="button" id="speak">🔊 聽發音</button>
+    <div id="opts"></div>
+    <div id="quizMsg" aria-live="polite"></div>
+  </div>
+</div>
+
+<!-- 結算畫面 -->
+<div class="screen hidden" id="over">
+  <div class="card">
+    <h2 id="overTitle">遊戲結束</h2>
+    <p class="sub" id="overName"></p>
+    <div class="stats">
+      <div class="stat big"><b id="rBanana">0</b><small>收集到的香蕉 🍌</small></div>
+      <div class="stat big"><b id="rCorrect">0</b><small>答對的題目 ✅</small></div>
+      <div class="stat"><b id="rLevel">1</b><small>抵達關卡</small></div>
+      <div class="stat"><b id="rAnswered">0</b><small>作答題數</small></div>
+    </div>
+    <div id="vocabList"></div>
+    <p id="rankLine"></p>
+    <button class="btn go" type="button" id="againBtn">重新開始 🔁</button>
+    <button class="btn alt" type="button" id="boardBtnOver">🏆 看排行榜</button>
+    <button class="btn mint" type="button" id="copyBtn">📋 複製成績與生詞（給老師）</button>
+    <textarea id="resultText" readonly aria-label="成績文字"></textarea>
+  </div>
+</div>
+
+<!-- 排行榜 -->
+<div class="screen hidden" id="board" role="dialog" aria-modal="true" aria-labelledby="boardTitle">
+  <div class="card">
+    <h2 id="boardTitle">🏆 Leaderboard 排行榜</h2>
+    <p class="sub" style="margin-bottom:0">Top 20 · ranked by correct answers, then level, then bananas</p>
+    <p class="sub" id="boardScope" style="margin:2px 0 0"></p>
+    <div class="lbWrap"><table class="lb">
+      <thead><tr><th>#</th><th>Name 姓名</th><th>✅</th><th>Level 關</th><th>🍌</th><th>Date</th></tr></thead>
+      <tbody id="boardBody"></tbody>
+    </table></div>
+    <p id="boardNote"></p>
+    <button class="btn go" type="button" id="boardClose">Close 關閉</button>
+    <div class="btnRow">
+      <button class="btn mint" type="button" id="boardCopy">📋 Copy all scores</button>
+      <button class="btn alt" type="button" id="boardClear">🗑 Clear scores</button>
+    </div>
+  </div>
+</div>
+
+<canvas id="fx"></canvas>
+
+<script>
+'use strict';
+/* ==========================================================================
+   全班共用排行榜設定 / CLASS LEADERBOARD SETTING
+   把 Google Apps Script 的「網頁應用程式網址」貼在下面的引號裡。
+   Paste your Google Apps Script web app URL between the quotes below.
+   留空 = 成績只存在這台裝置。 Leave empty = scores stay on this device only.
+   ========================================================================== */
+const LEADERBOARD_URL = '';
+
+/* ========== 預設題庫：50 題 HSK3（每 5 題一關） ========== */
+const DEFAULT_BANK = [
+  ["週末","Weekend","Monday","Holiday","Morning"],
+  ["擔心","To worry","To cry","To laugh","To sleep"],
+  ["發現","To discover","To forget","To read","To eat"],
+  ["記得","To remember","To write","To buy","To run"],
+  ["參加","To participate","To watch","To jump","To sing"],
+  ["必須","Must","Maybe","Never","Often"],
+  ["當然","Of course","Not yet","Sometimes","Always"],
+  ["突然","Suddenly","Slowly","Happily","Quietly"],
+  ["雖然","Although","Because","Therefore","But"],
+  ["遲到","To be late","To be early","To stand","To sit"],
+  ["聰明","Smart","Stupid","Tall","Short"],
+  ["認真","Serious / Earnest","Lazy","Angry","Happy"],
+  ["努力","Hardworking","Tired","Cold","Hot"],
+  ["簡單","Simple","Difficult","Expensive","Cheap"],
+  ["清楚","Clear","Dark","Far","Near"],
+  ["附近","Nearby","Far away","Outside","Inside"],
+  ["經常","Often","Never","Once","Tomorrow"],
+  ["幾乎","Almost","Already","Not at all","Together"],
+  ["還是","Or / Still","And","But","Also"],
+  ["總是","Always","Sometimes","Never","Rarely"],
+  ["辦公室","Office","Classroom","Library","Hospital"],
+  ["圖書館","Library","Supermarket","Bank","Park"],
+  ["銀行","Bank","Post office","Hotel","Airport"],
+  ["超市","Supermarket","School","Restaurant","Station"],
+  ["醫院","Hospital","Cinema","Museum","Gym"],
+  ["襯衫","Shirt","Pants","Shoes","Hat"],
+  ["裙子","Skirt","Socks","Coat","Glasses"],
+  ["褲子","Pants","Dress","Watch","Scarf"],
+  ["禮物","Gift","Book","Money","Letter"],
+  ["行李箱","Suitcase","Backpack","Wallet","Handbag"],
+  ["幫忙","To help","To play","To teach","To ask"],
+  ["解決","To solve","To break","To make","To find"],
+  ["了解","To understand","To guess","To speak","To listen"],
+  ["檢查","To check","To close","To open","To push"],
+  ["選擇","To choose","To wait","To give","To take"],
+  ["變化","Change","Same","Stop","Start"],
+  ["習慣","Habit","Rule","Game","Test"],
+  ["環境","Environment","Weather","Color","Number"],
+  ["季節","Season","Time","Date","Year"],
+  ["故事","Story","Song","Movie","Picture"],
+  ["結束","To finish","To begin","To continue","To pause"],
+  ["舉行","To hold (event)","To cancel","To delay","To visit"],
+  ["離開","To leave","To arrive","To return","To stay"],
+  ["打算","To plan","To dream","To forget","To promise"],
+  ["相信","To believe","To doubt","To lie","To tell"],
+  ["滿意","Satisfied","Hungry","Thirsty","Sick"],
+  ["舒服","Comfortable","Painful","Tired","Busy"],
+  ["奇怪","Strange","Normal","Beautiful","Ugly"],
+  ["害怕","Afraid","Brave","Excited","Calm"],
+  ["生氣","Angry","Happy","Sad","Surprised"]
+].map(r => ({ question: r[0], answer: r[1], wrongOptions: r.slice(2) }));
+
+const TOTAL_LEVELS = 10, QUESTIONS_PER_LEVEL = 5, START_LIVES = 3;
+const $ = id => document.getElementById(id);
+const rand = (a, b) => a + Math.random() * (b - a);
+const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+const shuffle = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+let activeBank = DEFAULT_BANK;
+
+/* ========== 遊戲狀態 ========== */
+const state = {
+  mode: 'menu', playerName: '', level: 1, questionInLevel: 0, questionIndex: 0,
+  lives: START_LIVES, bananas: 0, correctCount: 0, answeredCount: 0, answers: [],
+  questions: [], currentQuestion: null,
+  distance: 0, lane: 1, playerX: 1, objects: [], nextRowIn: 0,
+  invincibleTime: 0, shakeTime: 0, flashAlpha: 0, banner: null, time: 0
+};
+
+/* ========== 畫布與投影 ========== */
+const canvas = $('game'), ctx = canvas.getContext('2d');
+const fxCanvas = $('fx'), fx = fxCanvas.getContext('2d');
+let W = 0, H = 0, centerX = 0, horizonY = 0, groundY = 0, laneWidth = 0;
+const DEPTH = 12;
+
+function resize() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = window.innerWidth; H = window.innerHeight;
+  for (const c of [canvas, fxCanvas]) { c.width = W * dpr; c.height = H * dpr; }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); fx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  centerX = W / 2; horizonY = H * 0.3; groundY = H * 0.82;
+  laneWidth = Math.min(W * 0.84, H * 0.66) / 3;
+}
+window.addEventListener('resize', resize); resize();
+
+function project(laneOffset, z) {
+  const scale = DEPTH / (DEPTH + z);
+  return { x: centerX + laneOffset * laneWidth * scale, y: horizonY + (groundY - horizonY) * scale, scale };
+}
+
+/* ========== 音效 ========== */
+let audioCtx = null;
+function initAudio() { try { audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)(); audioCtx.resume(); } catch (e) { audioCtx = null; } }
+function tone(freq, duration, type = 'sine', volume = 0.12, delay = 0) {
+  if (!audioCtx) return;
+  try {
+    const t = audioCtx.currentTime + delay, osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+    osc.type = type; osc.frequency.setValueAtTime(freq, t);
+    gain.gain.setValueAtTime(volume, t); gain.gain.exponentialRampToValueAtTime(0.001, t + duration);
+    osc.connect(gain).connect(audioCtx.destination); osc.start(t); osc.stop(t + duration);
+  } catch (e) {}
+}
+const sound = {
+  banana: () => tone(880 + Math.random() * 120, 0.12, 'triangle', 0.1),
+  correct: () => { tone(523, 0.12, 'triangle'); tone(659, 0.12, 'triangle', 0.12, 0.1); tone(784, 0.22, 'triangle', 0.12, 0.2); },
+  wrong: () => { tone(220, 0.18, 'sawtooth', 0.09); tone(165, 0.3, 'sawtooth', 0.09, 0.15); },
+  crash: () => { tone(120, 0.25, 'square', 0.1); tone(90, 0.3, 'square', 0.08, 0.08); },
+  question: () => { tone(660, 0.1, 'sine'); tone(990, 0.18, 'sine', 0.12, 0.09); },
+  levelUp: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.18, 'triangle', 0.12, i * 0.11))
+};
+
+/* ========== 題目準備 ========== */
+function buildQuestionList(bank) {
+  const total = TOTAL_LEVELS * QUESTIONS_PER_LEVEL;
+  const source = bank.length > total ? shuffle(bank).slice(0, total) : bank;
+  const list = [];
+  for (let i = 0; i < total; i++) list.push(source[i % source.length]);
+  return list;
+}
+function buildOptions(q) {
+  const wrongs = [];
+  for (const w of q.wrongOptions) if (w && w !== q.answer && !wrongs.includes(w)) wrongs.push(w);
+  const pool = shuffle(activeBank.map(b => b.answer).filter(a => a !== q.answer));
+  for (const a of pool) { if (wrongs.length >= 3) break; if (!wrongs.includes(a)) wrongs.push(a); }
+  return shuffle([q.answer, ...wrongs.slice(0, 3)]);
+}
+
+/* ========== 賽道生成：香蕉 : 問號 ≈ 10 : 1 ========== */
+function spawnRow(z) {
+  const pickupLane = Math.floor(Math.random() * 3);
+  if (Math.random() < 1 / 3) {
+    state.objects.push({ type: 'question', lane: pickupLane, z: z + 5 });       // 1 個問號
+  } else {
+    for (let i = 0; i < 5; i++) state.objects.push({ type: 'banana', lane: pickupLane, z: z + i * 2.4 }); // 5 根香蕉
+  }
+  const obstacleChance = Math.min(0.8, 0.4 + state.level * 0.04);
+  if (Math.random() < obstacleChance) {
+    const freeLanes = shuffle([0, 1, 2].filter(l => l !== pickupLane));
+    state.objects.push({ type: 'obstacle', kind: Math.random() < 0.5 ? 0 : 1, lane: freeLanes[0], z: z + rand(0, 9) });
+    if (state.level >= 4 && Math.random() < 0.3)
+      state.objects.push({ type: 'obstacle', kind: Math.random() < 0.5 ? 0 : 1, lane: freeLanes[1], z: z + rand(0, 9) });
+  }
+}
+
+/* ========== 流程控制 ========== */
+function startGame() {
+  initAudio();
+  Object.assign(state, {
+    mode: 'run', playerName: $('nameInput').value.trim() || 'Student',
+    level: 1, questionInLevel: 0, questionIndex: 0, lives: START_LIVES, bananas: 0,
+    correctCount: 0, answeredCount: 0, answers: [], questions: buildQuestionList(activeBank),
+    distance: 0, lane: 1, playerX: 1, objects: [], nextRowIn: 0, invincibleTime: 0,
+    shakeTime: 0, flashAlpha: 0, banner: { text: '第 1 關　出發！', time: 2 }
+  });
+  for (let z = 40; z < 120; z += 14) spawnRow(z);
+  $('menu').classList.add('hidden'); $('over').classList.add('hidden'); $('hud').classList.remove('hidden');
+  updateHud();
+}
+
+function updateHud() {
+  $('hudLives').textContent = '❤️'.repeat(Math.max(0, state.lives)) + '🤍'.repeat(Math.max(0, START_LIVES - state.lives));
+  $('hudLevel').textContent = state.level;
+  $('hudBanana').textContent = state.bananas;
+  $('dots').innerHTML = Array.from({ length: QUESTIONS_PER_LEVEL }, (_, i) => `<i class="${i < state.questionInLevel ? 'on' : ''}"></i>`).join('');
+}
+
+function moveLane(direction) {
+  if (state.mode !== 'run') return;
+  state.lane = Math.max(0, Math.min(2, state.lane + direction));
+}
+
+let answerLocked = false;
+function hitObstacle() {
+  state.lives--;
+  state.shakeTime = 0.45; state.flashAlpha = 0.55; state.invincibleTime = 1.5; sound.crash();
+  updateHud();
+  if (state.lives <= 0) { state.mode = 'crash'; setTimeout(() => endGame(false), 750); }
+}
+
+function openQuiz() {
+  state.mode = 'quiz';
+  const q = state.currentQuestion = state.questions[state.questionIndex];
+  sound.question();
+  // 清掉眼前的障礙物，讓玩家答完題後有安全起跑空間
+  state.objects = state.objects.filter(o => !(o.type === 'obstacle' && o.z < 16));
+  $('quizTag').textContent = '❓ 幸運問號';
+  $('word').textContent = q.question;
+  $('quizMsg').textContent = `第 ${state.level} 關 · 第 ${state.questionInLevel + 1} / ${QUESTIONS_PER_LEVEL} 題`;
+  const opts = $('opts'); opts.innerHTML = '';
+  for (const text of buildOptions(q)) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'opt'; b.textContent = text;
+    b.addEventListener('click', () => answer(b, text));
+    opts.appendChild(b);
+  }
+  answerLocked = false;
+  setTimeout(() => { $('quiz').classList.remove('hidden'); }, 120);
+}
+
+function answer(button, text) {
+  if (answerLocked) return;
+  answerLocked = true;
+  const q = state.currentQuestion, buttons = [...$('opts').children];
+  buttons.forEach(b => b.disabled = true);
+  state.answeredCount++;
+  if (text === q.answer) {
+    state.correctCount++;
+    state.answers.push({ question: q.question, answer: q.answer, correct: true, chosen: text });
+    button.classList.add('ok');
+    $('quizMsg').textContent = pick(['答對了！🎉', '太棒了！🌟', '好厲害！👏', '完全正確！✨']);
+    sound.correct(); burstConfetti();
+    setTimeout(closeQuiz, 950);
+  } else {
+    state.answers.push({ question: q.question, answer: q.answer, correct: false, chosen: text });
+    button.classList.add('bad');
+    buttons.find(b => b.textContent === q.answer)?.classList.add('ok');
+    $('quizMsg').textContent = `正確答案：${q.answer}`;
+    const card = $('quizCard'); card.classList.remove('shake'); void card.offsetWidth; card.classList.add('shake');
+    state.flashAlpha = 0.6; sound.wrong();
+    setTimeout(closeQuiz, 1900);
+  }
+  updateHud();
+}
+
+function closeQuiz() {
+  $('quiz').classList.add('hidden'); $('quizCard').classList.remove('shake');
+  state.questionIndex++; state.questionInLevel++;
+  if (state.questionInLevel >= QUESTIONS_PER_LEVEL) {
+    if (state.level >= TOTAL_LEVELS) { updateHud(); return endGame(true); }
+    state.level++; state.questionInLevel = 0;
+    state.banner = { text: `🎉 第 ${state.level} 關！加速囉`, time: 2 };
+    sound.levelUp();
+  }
+  state.invincibleTime = 1.5; state.mode = 'run';
+  updateHud();
+}
+
+function endGame(won) {
+  state.mode = 'over';
+  $('hud').classList.add('hidden');
+  if (won) { sound.levelUp(); burstConfetti(); burstConfetti(); }
+  $('overTitle').textContent = won ? '🏆 全部通關！' : '遊戲結束';
+  $('overName').textContent = `${state.playerName} 的成績`;
+  $('rLevel').textContent = `${state.level} / ${TOTAL_LEVELS}`;
+  $('rBanana').textContent = state.bananas;
+  $('rCorrect').textContent = state.correctCount;
+  $('rAnswered').textContent = state.answeredCount;
+  const vl = $('vocabList'); vl.innerHTML = '';
+  if (state.answers.length) {
+    const h = document.createElement('h3'); h.textContent = '這次回答的生詞與意思'; vl.appendChild(h);
+    for (const a of state.answers) {
+      const row = document.createElement('div'); row.className = 'row' + (a.correct ? '' : ' miss');
+      const mark = document.createElement('span'); mark.textContent = a.correct ? '✅' : '❌';
+      const word = document.createElement('b'); word.lang = 'zh-Hant'; word.textContent = a.question;
+      const meaning = document.createElement('span'); meaning.textContent = a.answer;
+      row.append(mark, word, meaning); vl.appendChild(row);
+    }
+  } else vl.textContent = '這次還沒有回答到生詞，下次試著吃 ❓ 吧！';
+  const lines = [
+    `姓名：${state.playerName}`, `抵達關卡：${state.level} / ${TOTAL_LEVELS}${won ? '（全部通關）' : ''}`,
+    `香蕉總數：${state.bananas}`, `答對題數：${state.correctCount} / ${state.answeredCount}`,
+    '生詞：' + (state.answers.length ? state.answers.map(a => `${a.correct ? '✓' : '✗'} ${a.question}=${a.answer}${a.correct ? '' : `（選了 ${a.chosen}）`}`).join('；') : '無')
+  ];
+  const entry = { id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, name: state.playerName, level: state.level,
+    bananas: state.bananas, correct: state.correctCount, answered: state.answeredCount, won, time: Date.now() };
+  const saved = saveScore(entry);
+  lastScoreId = saved ? entry.id : null;
+  const rank = rankScores(loadScores()).findIndex(e => e.id === entry.id) + 1;
+  if (!LEADERBOARD_URL) {
+    $('rankLine').textContent = saved ? `🏆 成績已保存！目前排行第 ${rank} 名` : '這台裝置的瀏覽器無法保存成績（排行榜不會更新）';
+  } else {
+    lastScoreId = entry.id;
+    $('rankLine').textContent = '⏳ 正在上傳成績到全班排行榜…';
+    const words = state.answers.map(a => `${a.correct ? '✓' : '✗'}${a.question}`).join(' ');
+    sharedRequest({ ...entry, words }).then(scores => {
+      sharedScores = scores;
+      const place = rankScores(scores).findIndex(e => e.id === entry.id) + 1;
+      if (lastScoreId === entry.id) $('rankLine').textContent = place ? `🏆 成績已上傳！全班排行第 ${place} 名` : '✅ 成績已上傳到全班排行榜';
+    }).catch(() => {
+      if (lastScoreId === entry.id) $('rankLine').textContent = saved ? '⚠️ 連不上全班排行榜，成績先存在這台裝置' : '⚠️ 連不上全班排行榜，這次成績沒有保存';
+    });
+  }
+  $('resultText').value = lines.join('\n');
+  $('copyBtn').textContent = '📋 複製成績與生詞（給老師）';
+  $('over').classList.remove('hidden');
+}
+
+/* ========== 成績保存與排行榜（存在這台裝置的瀏覽器裡） ========== */
+const SCORE_KEY = 'backpackRunScores_v1', BOARD_SIZE = 20, MAX_SAVED = 300;
+let lastScoreId = null, clearArmed = false;
+function loadScores() {
+  try { const list = JSON.parse(localStorage.getItem(SCORE_KEY) || '[]'); return Array.isArray(list) ? list : []; }
+  catch (err) { return []; }
+}
+function rankScores(list) {
+  return list.slice().sort((a, b) => b.correct - a.correct || b.level - a.level || b.bananas - a.bananas || a.time - b.time);
+}
+function saveScore(entry) {
+  try {
+    const list = loadScores(); list.push(entry);
+    localStorage.setItem(SCORE_KEY, JSON.stringify(rankScores(list).slice(0, MAX_SAVED)));
+    return loadScores().some(e => e.id === entry.id);
+  } catch (err) { return false; }
+}
+let sharedScores = null, boardList = [];
+async function sharedRequest(payload) {
+  const control = new AbortController(), timer = setTimeout(() => control.abort(), 12000);
+  try {
+    // 用純文字送出 JSON，讓瀏覽器把它當成「簡單請求」，Apps Script 才收得到
+    const res = await fetch(LEADERBOARD_URL, payload ? { method: 'POST', body: JSON.stringify(payload), signal: control.signal } : { signal: control.signal });
+    const data = await res.json();
+    if (!data || !Array.isArray(data.scores)) throw new Error('bad response');
+    return data.scores;
+  } finally { clearTimeout(timer); }
+}
+function renderBoard(list, note, scope) {
+  const ranked = boardList = rankScores(list), body = $('boardBody');
+  body.innerHTML = '';
+  const cell = (row, text, cls) => { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; row.appendChild(td); };
+  ranked.slice(0, BOARD_SIZE).forEach((e, i) => {
+    const row = document.createElement('tr'); if (e.id === lastScoreId) row.className = 'me';
+    cell(row, ['🥇', '🥈', '🥉'][i] || String(i + 1));
+    cell(row, String(e.name), 'nm'); cell(row, `${e.correct}/${e.answered}`); cell(row, e.won ? '🏆' : String(e.level)); cell(row, String(e.bananas));
+    cell(row, new Date(e.time).toLocaleDateString(undefined, { month: 'numeric', day: 'numeric' }));
+    body.appendChild(row);
+  });
+  $('boardScope').textContent = scope;
+  $('boardNote').textContent = note || (ranked.length ? '' : 'No scores yet. Play a game! 還沒有成績，快來玩一場！');
+}
+async function showBoard() {
+  clearArmed = false; $('boardClear').textContent = '🗑 Clear scores'; $('boardCopy').textContent = '📋 Copy all scores';
+  $('boardClear').classList.toggle('hidden', !!LEADERBOARD_URL);
+  $('board').classList.remove('hidden');
+  const localScope = '📱 This device only 只有這台裝置的成績';
+  if (!LEADERBOARD_URL) return renderBoard(loadScores(), '', localScope);
+  renderBoard(sharedScores || [], 'Loading… 讀取全班排行榜中…', '🌐 Class leaderboard 全班排行榜');
+  try {
+    sharedScores = await sharedRequest();
+    renderBoard(sharedScores, '', '🌐 Class leaderboard 全班排行榜');
+  } catch (err) {
+    renderBoard(loadScores(), 'Could not reach the class leaderboard. 連不上全班排行榜，先顯示這台裝置的成績。', localScope);
+  }
+}
+$('boardBtnMenu').addEventListener('click', showBoard);
+$('boardBtnOver').addEventListener('click', showBoard);
+$('boardClose').addEventListener('click', () => $('board').classList.add('hidden'));
+$('boardCopy').addEventListener('click', async () => {
+  const rows = boardList.map((e, i) => [i + 1, e.name, e.correct, e.answered, e.level, e.bananas, e.won ? 'yes' : 'no', new Date(e.time).toLocaleString()].join('\t'));
+  const text = ['Rank\tName\tCorrect\tAnswered\tLevel\tBananas\tCleared all\tTime', ...rows].join('\n');
+  try { await navigator.clipboard.writeText(text); $('boardCopy').textContent = '✅ Copied! Paste into Excel'; }
+  catch (err) { $('boardCopy').textContent = 'Copy is blocked in this browser'; }
+});
+$('boardClear').addEventListener('click', () => {
+  if (!clearArmed) { clearArmed = true; $('boardClear').textContent = '⚠️ Tap again to delete all'; return; }
+  try { localStorage.removeItem(SCORE_KEY); } catch (err) {}
+  lastScoreId = null; showBoard();
+});
+
+/* ========== 更新 ========== */
+function update(dt) {
+  const speed = 15 + (state.level - 1) * 1.6;
+  state.distance += speed * dt;
+  state.playerX += (state.lane - state.playerX) * Math.min(1, dt * 14);
+  if (state.invincibleTime > 0) state.invincibleTime -= dt;
+  state.nextRowIn -= speed * dt;
+  while (state.nextRowIn <= 0) { spawnRow(120); state.nextRowIn += 14; }
+
+  const playerLane = Math.round(state.playerX);
+  for (const o of state.objects) {
+    o.z -= speed * dt;
+    if (o.collected || o.z > 0.9 || o.z < -0.9 || o.lane !== playerLane) continue;
+    if (o.type === 'banana') { o.collected = true; state.bananas++; sound.banana(); updateHud(); sparkle(o.lane); }
+    else if (o.type === 'question') { o.collected = true; openQuiz(); break; }
+    else if (state.invincibleTime <= 0) { o.collected = true; hitObstacle(); if (state.mode !== 'run') break; }
+  }
+  state.objects = state.objects.filter(o => !o.collected && o.z > -5);
+}
+
+/* ========== 繪圖 ========== */
+function roundRect(c, x, y, w, h, r) {
+  c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
+  c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
+}
+function shadow(x, y, rx, ry) { ctx.fillStyle = 'rgba(74,64,99,.16)'; ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2); ctx.fill(); }
+
+function drawBackground() {
+  const sky = ctx.createLinearGradient(0, 0, 0, horizonY);
+  sky.addColorStop(0, '#bfe6fb'); sky.addColorStop(1, '#fff1e0');
+  ctx.fillStyle = sky; ctx.fillRect(0, 0, W, horizonY + 2);
+  // 太陽
+  ctx.fillStyle = '#ffe9a8'; ctx.beginPath(); ctx.arc(W * 0.8, horizonY * 0.38, Math.min(W, H) * 0.07, 0, Math.PI * 2); ctx.fill();
+  // 雲
+  ctx.fillStyle = 'rgba(255,255,255,.9)';
+  for (let i = 0; i < 4; i++) {
+    const x = ((i * 0.31 * W + state.time * 8 * (1 + i * 0.2)) % (W + 240)) - 120, y = horizonY * (0.2 + 0.17 * i), r = 18 + i * 4;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.arc(x + r, y + 4, r * 0.8, 0, 7); ctx.arc(x - r, y + 5, r * 0.7, 0, 7); ctx.fill();
+  }
+  // 遠山
+  ctx.fillStyle = '#c9e9c4'; ctx.beginPath(); ctx.ellipse(W * 0.2, horizonY + 8, W * 0.38, H * 0.09, 0, Math.PI, 0); ctx.fill();
+  ctx.fillStyle = '#b8e2c8'; ctx.beginPath(); ctx.ellipse(W * 0.78, horizonY + 8, W * 0.42, H * 0.12, 0, Math.PI, 0); ctx.fill();
+  // 草地
+  const grass = ctx.createLinearGradient(0, horizonY, 0, H);
+  grass.addColorStop(0, '#d6f3cf'); grass.addColorStop(1, '#b6e8c0');
+  ctx.fillStyle = grass; ctx.fillRect(0, horizonY, W, H - horizonY);
+}
+
+function drawRoad() {
+  const half = 1.5, far = 400, near = -4.5;
+  const quad = (z0, z1, color) => {
+    const a = project(-half, z1), b = project(half, z1), c = project(half, z0), d = project(-half, z0);
+    ctx.fillStyle = color; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.lineTo(c.x, c.y); ctx.lineTo(d.x, d.y); ctx.closePath(); ctx.fill();
+  };
+  quad(near, far, '#fbeede');
+  const offset = state.distance % 8;
+  for (let z = -8 - offset; z < 150; z += 8) quad(Math.max(near, z), Math.max(near, z + 4), '#f6e2cb');
+  // 邊線
+  for (const side of [-1, 1]) {
+    const a = project(side * half, far), b = project(side * half, near), a2 = project(side * (half + 0.12), far), b2 = project(side * (half + 0.12), near);
+    ctx.fillStyle = '#ffb5c5'; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(a2.x, a2.y); ctx.lineTo(b2.x, b2.y); ctx.lineTo(b.x, b.y); ctx.closePath(); ctx.fill();
+  }
+  // 車道虛線
+  ctx.fillStyle = '#ffffff';
+  for (const lx of [-0.5, 0.5]) for (let z = -8 - offset; z < 150; z += 8) {
+    const z0 = Math.max(near, z), z1 = Math.max(near, z + 3); if (z1 <= z0) continue;
+    const a = project(lx - 0.03, z1), b = project(lx + 0.03, z1), c = project(lx + 0.03, z0), d = project(lx - 0.03, z0);
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.lineTo(c.x, c.y); ctx.lineTo(d.x, d.y); ctx.closePath(); ctx.fill();
+  }
+}
+
+function drawTrees() {
+  const gap = 10, offset = state.distance % gap, base = Math.floor(state.distance / gap);
+  const colors = ['#ffc7d6', '#b8ecd0', '#d3c4ff', '#ffe58a', '#bfe6fb'];
+  for (let k = 13; k >= 0; k--) {
+    const z = k * gap - offset; if (z < -4) continue;
+    for (const side of [-1, 1]) {
+      const p = project(side * 2.25, z), u = laneWidth * p.scale, idx = (base + k) * 2 + (side > 0 ? 1 : 0);
+      shadow(p.x, p.y, u * 0.28, u * 0.08);
+      ctx.fillStyle = '#d9b99b'; roundRect(ctx, p.x - u * 0.06, p.y - u * 0.75, u * 0.12, u * 0.75, u * 0.05); ctx.fill();
+      ctx.fillStyle = colors[idx % colors.length]; ctx.beginPath(); ctx.arc(p.x, p.y - u * 0.95, u * 0.42, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.beginPath(); ctx.arc(p.x - u * 0.13, p.y - u * 1.08, u * 0.13, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+}
+
+function drawBanana(p) {
+  const u = laneWidth * p.scale, y = p.y - u * 0.42 + Math.sin(state.time * 5 + p.x * 0.05) * u * 0.04;
+  shadow(p.x, p.y, u * 0.2, u * 0.05);
+  ctx.lineCap = 'round';
+  ctx.strokeStyle = '#e3a91e'; ctx.lineWidth = u * 0.2; ctx.beginPath(); ctx.arc(p.x, y - u * 0.16, u * 0.26, Math.PI * 0.12, Math.PI * 0.88); ctx.stroke();
+  ctx.strokeStyle = '#ffdf5e'; ctx.lineWidth = u * 0.14; ctx.beginPath(); ctx.arc(p.x, y - u * 0.16, u * 0.26, Math.PI * 0.14, Math.PI * 0.86); ctx.stroke();
+  ctx.strokeStyle = '#fff3ad'; ctx.lineWidth = u * 0.04; ctx.beginPath(); ctx.arc(p.x, y - u * 0.19, u * 0.26, Math.PI * 0.3, Math.PI * 0.7); ctx.stroke();
+}
+
+function drawQuestionBox(p) {
+  const u = laneWidth * p.scale, s = u * 0.56, y = p.y - u * 0.5 + Math.sin(state.time * 4) * u * 0.06;
+  shadow(p.x, p.y, u * 0.26, u * 0.07);
+  ctx.fillStyle = '#a993f5'; roundRect(ctx, p.x - s / 2, y - s / 2 + s * 0.08, s, s, s * 0.24); ctx.fill();
+  ctx.fillStyle = '#d3c4ff'; roundRect(ctx, p.x - s / 2, y - s / 2, s, s, s * 0.24); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = `bold ${s * 0.78}px "Varela Round", sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('?', p.x, y + s * 0.04);
+}
+
+function drawObstacle(p, kind) {
+  const u = laneWidth * p.scale;
+  shadow(p.x, p.y, u * 0.38, u * 0.09);
+  if (kind === 0) { // 木箱
+    const w = u * 0.72, h = u * 0.56, x = p.x - w / 2, y = p.y - h;
+    ctx.fillStyle = '#f5a48f'; roundRect(ctx, x, y, w, h, u * 0.08); ctx.fill();
+    ctx.fillStyle = '#ffc3b3'; roundRect(ctx, x + w * 0.08, y + h * 0.1, w * 0.84, h * 0.8, u * 0.05); ctx.fill();
+    ctx.strokeStyle = '#f5a48f'; ctx.lineWidth = u * 0.06; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(x + w * 0.2, y + h * 0.24); ctx.lineTo(x + w * 0.8, y + h * 0.76);
+    ctx.moveTo(x + w * 0.8, y + h * 0.24); ctx.lineTo(x + w * 0.2, y + h * 0.76); ctx.stroke();
+  } else { // 路障
+    const w = u * 0.8, h = u * 0.26, x = p.x - w / 2, y = p.y - u * 0.56;
+    ctx.fillStyle = '#b9a8d9';
+    roundRect(ctx, x + w * 0.1, y, u * 0.07, u * 0.56, u * 0.03); ctx.fill();
+    roundRect(ctx, x + w * 0.9 - u * 0.07, y, u * 0.07, u * 0.56, u * 0.03); ctx.fill();
+    ctx.fillStyle = '#ffd08a'; roundRect(ctx, x, y, w, h, u * 0.07); ctx.fill();
+    ctx.save(); roundRect(ctx, x, y, w, h, u * 0.07); ctx.clip(); ctx.fillStyle = '#fff';
+    for (let i = -1; i < 5; i++) { ctx.beginPath(); ctx.moveTo(x + i * w * 0.25, y + h); ctx.lineTo(x + i * w * 0.25 + w * 0.12, y + h); ctx.lineTo(x + i * w * 0.25 + w * 0.24, y); ctx.lineTo(x + i * w * 0.25 + w * 0.12, y); ctx.closePath(); ctx.fill(); }
+    ctx.restore();
+  }
+}
+
+function drawStudent() {
+  const p = project(state.playerX - 1, 0), u = laneWidth, running = state.mode === 'run';
+  const t = state.time * 13, bob = running ? Math.abs(Math.sin(t)) * u * 0.05 : 0;
+  const lean = (state.lane - state.playerX) * 0.25, x = p.x, y = p.y - bob;
+  if (state.invincibleTime > 0 && Math.floor(state.time * 12) % 2 === 0) ctx.globalAlpha = 0.45;
+  shadow(p.x, p.y + u * 0.02, u * 0.3, u * 0.08);
+  ctx.save(); ctx.translate(x, y); ctx.rotate(lean);
+  const skin = '#ffdfc4', hair = '#6b4f4f', bag = '#ff9db2', bagDark = '#f57f9b', shirt = '#fffdf8', shorts = '#8ec9f2', ink = '#4a4063';
+  const swing = running ? Math.sin(t) : 0;
+  const liftL = Math.max(0, swing) * u * 0.07, liftR = Math.max(0, -swing) * u * 0.07;
+  // 書包（背在身後，從兩側和頭頂露出來）
+  ctx.fillStyle = bagDark; roundRect(ctx, -u * 0.29, -u * 0.6, u * 0.58, u * 0.42, u * 0.11); ctx.fill();
+  ctx.fillStyle = bag; roundRect(ctx, -u * 0.29, -u * 0.62, u * 0.58, u * 0.4, u * 0.11); ctx.fill();
+  // 腿、襪子、鞋子
+  ctx.fillStyle = skin;
+  roundRect(ctx, -u * 0.15, -u * 0.2 - liftL, u * 0.1, u * 0.16, u * 0.04); ctx.fill();
+  roundRect(ctx, u * 0.05, -u * 0.2 - liftR, u * 0.1, u * 0.16, u * 0.04); ctx.fill();
+  ctx.fillStyle = '#ffffff';
+  ctx.fillRect(-u * 0.15, -u * 0.09 - liftL, u * 0.1, u * 0.04); ctx.fillRect(u * 0.05, -u * 0.09 - liftR, u * 0.1, u * 0.04);
+  ctx.fillStyle = '#ffd08a';
+  ctx.beginPath(); ctx.ellipse(-u * 0.1, -u * 0.035 - liftL, u * 0.085, u * 0.05, 0, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(u * 0.1, -u * 0.035 - liftR, u * 0.085, u * 0.05, 0, 0, 7); ctx.fill();
+  // 手臂
+  ctx.fillStyle = skin;
+  ctx.beginPath(); ctx.ellipse(-u * 0.25, -u * 0.36 + swing * u * 0.05, u * 0.05, u * 0.12, 0.45, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(u * 0.25, -u * 0.36 - swing * u * 0.05, u * 0.05, u * 0.12, -0.45, 0, 7); ctx.fill();
+  // 短褲、上衣
+  ctx.fillStyle = shorts; roundRect(ctx, -u * 0.18, -u * 0.31, u * 0.36, u * 0.15, u * 0.05); ctx.fill();
+  ctx.fillStyle = shirt; roundRect(ctx, -u * 0.2, -u * 0.54, u * 0.4, u * 0.28, u * 0.09); ctx.fill();
+  // 袖子
+  ctx.beginPath(); ctx.ellipse(-u * 0.21, -u * 0.46, u * 0.07, u * 0.06, 0, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(u * 0.21, -u * 0.46, u * 0.07, u * 0.06, 0, 0, 7); ctx.fill();
+  // 書包背帶
+  ctx.fillStyle = bagDark;
+  roundRect(ctx, -u * 0.15, -u * 0.54, u * 0.06, u * 0.25, u * 0.03); ctx.fill();
+  roundRect(ctx, u * 0.09, -u * 0.54, u * 0.06, u * 0.25, u * 0.03); ctx.fill();
+  // 頭與頭髮
+  ctx.fillStyle = hair; ctx.beginPath(); ctx.arc(0, -u * 0.76, u * 0.255, 0, 7); ctx.fill();
+  ctx.fillStyle = skin; ctx.beginPath(); ctx.ellipse(0, -u * 0.73, u * 0.225, u * 0.21, 0, 0, 7); ctx.fill();
+  ctx.fillStyle = hair; ctx.beginPath(); ctx.ellipse(0, -u * 0.88, u * 0.21, u * 0.07, 0, 0, 7); ctx.fill();
+  // 小黃帽
+  ctx.fillStyle = '#ffe58a'; ctx.beginPath(); ctx.ellipse(0, -u * 0.89, u * 0.22, u * 0.16, 0, Math.PI, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#ffd95c'; ctx.beginPath(); ctx.ellipse(0, -u * 0.89, u * 0.29, u * 0.045, 0, 0, 7); ctx.fill();
+  // 臉
+  ctx.fillStyle = ink;
+  ctx.beginPath(); ctx.arc(-u * 0.09, -u * 0.73, u * 0.028, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.arc(u * 0.09, -u * 0.73, u * 0.028, 0, 7); ctx.fill();
+  ctx.fillStyle = '#fff';
+  ctx.beginPath(); ctx.arc(-u * 0.082, -u * 0.738, u * 0.01, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.arc(u * 0.098, -u * 0.738, u * 0.01, 0, 7); ctx.fill();
+  ctx.strokeStyle = ink; ctx.lineWidth = u * 0.018; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.arc(0, -u * 0.68, u * 0.05, Math.PI * 0.15, Math.PI * 0.85); ctx.stroke();
+  ctx.fillStyle = 'rgba(255,140,165,.55)';
+  ctx.beginPath(); ctx.arc(-u * 0.155, -u * 0.67, u * 0.035, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.arc(u * 0.155, -u * 0.67, u * 0.035, 0, 7); ctx.fill();
+  ctx.restore(); ctx.globalAlpha = 1;
+}
+
+function drawBanner() {
+  if (!state.banner) return;
+  const b = state.banner, alpha = Math.min(1, b.time * 2), size = Math.min(W * 0.075, 44);
+  ctx.globalAlpha = alpha; ctx.font = `bold ${size}px "Varela Round","PingFang TC","Microsoft JhengHei",sans-serif`;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const tw = ctx.measureText(b.text).width + size * 1.4, y = H * 0.2;
+  ctx.fillStyle = 'rgba(255,253,248,.95)'; roundRect(ctx, centerX - tw / 2, y - size, tw, size * 2, size); ctx.fill();
+  ctx.fillStyle = '#4a4063'; ctx.fillText(b.text, centerX, y + size * 0.05);
+  ctx.globalAlpha = 1;
+}
+
+function draw() {
+  ctx.save();
+  if (state.shakeTime > 0) ctx.translate(rand(-9, 9) * state.shakeTime * 2.2, rand(-9, 9) * state.shakeTime * 2.2);
+  drawBackground(); drawRoad(); drawTrees();
+  const sorted = state.objects.slice().sort((a, b) => b.z - a.z);
+  let pandaDrawn = false;
+  for (const o of sorted) {
+    if (!pandaDrawn && o.z < 0) { drawStudent(); pandaDrawn = true; }
+    if (o.z > 130) continue;
+    const p = project(o.lane - 1, o.z);
+    if (o.type === 'banana') drawBanana(p); else if (o.type === 'question') drawQuestionBox(p); else drawObstacle(p, o.kind);
+  }
+  if (!pandaDrawn) drawStudent();
+  ctx.restore();
+  drawBanner();
+}
+
+/* ========== 特效層：撒花、閃紅光、香蕉星星 ========== */
+let particles = [];
+function burstConfetti() {
+  const colors = ['#ffb5c5', '#ffd3b0', '#b8ecd0', '#bfe6fb', '#d3c4ff', '#ffe58a'];
+  for (let i = 0; i < 70; i++) particles.push({
+    x: W / 2 + rand(-60, 60), y: H * 0.45, vx: rand(-360, 360), vy: rand(-620, -160), gravity: 900,
+    size: rand(6, 12), color: pick(colors), life: rand(1, 1.8), spin: rand(-8, 8), angle: rand(0, 6), shape: 'rect'
+  });
+}
+function sparkle(lane) {
+  const p = project(lane - 1, 0);
+  for (let i = 0; i < 5; i++) particles.push({
+    x: p.x + rand(-12, 12), y: p.y - laneWidth * 0.5, vx: rand(-90, 90), vy: rand(-220, -80), gravity: 300,
+    size: rand(3, 6), color: '#ffdf5e', life: 0.45, spin: 0, angle: 0, shape: 'dot'
+  });
+}
+function drawFx(dt) {
+  fx.clearRect(0, 0, W, H);
+  if (state.flashAlpha > 0) { fx.fillStyle = `rgba(255,90,90,${state.flashAlpha})`; fx.fillRect(0, 0, W, H); state.flashAlpha = Math.max(0, state.flashAlpha - dt * 1.4); }
+  for (const p of particles) {
+    p.life -= dt; p.vy += p.gravity * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.angle += p.spin * dt;
+    fx.globalAlpha = Math.max(0, Math.min(1, p.life * 2)); fx.fillStyle = p.color;
+    if (p.shape === 'dot') { fx.beginPath(); fx.arc(p.x, p.y, p.size, 0, 7); fx.fill(); }
+    else { fx.save(); fx.translate(p.x, p.y); fx.rotate(p.angle); fx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.66); fx.restore(); }
+  }
+  fx.globalAlpha = 1;
+  particles = particles.filter(p => p.life > 0 && p.y < H + 40);
+}
+
+/* ========== 主迴圈 ========== */
+let lastTime = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, (now - lastTime) / 1000); lastTime = now;
+  state.time += dt;
+  if (state.shakeTime > 0) state.shakeTime = Math.max(0, state.shakeTime - dt);
+  if (state.banner && state.mode === 'run') { state.banner.time -= dt; if (state.banner.time <= 0) state.banner = null; }
+  if (state.mode === 'run') update(dt);
+  draw(); drawFx(dt);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* ========== 操作 ========== */
+window.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') { moveLane(-1); if (state.mode === 'run') e.preventDefault(); }
+  else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') { moveLane(1); if (state.mode === 'run') e.preventDefault(); }
+  else if (state.mode === 'quiz' && !answerLocked && /^[1-4]$/.test(e.key)) $('opts').children[+e.key - 1]?.click();
+});
+canvas.addEventListener('pointerdown', e => { moveLane(e.clientX < W / 2 ? -1 : 1); });
+
+$('startForm').addEventListener('submit', e => { e.preventDefault(); startGame(); });
+$('againBtn').addEventListener('click', () => startGame());
+$('copyBtn').addEventListener('click', async () => {
+  const ta = $('resultText');
+  try { await navigator.clipboard.writeText(ta.value); $('copyBtn').textContent = '✅ 已複製！'; }
+  catch (err) { ta.focus(); ta.select(); $('copyBtn').textContent = '請長按或 Ctrl+C 複製下方文字'; }
+});
+$('speak').addEventListener('click', () => {
+  try {
+    const utter = new SpeechSynthesisUtterance(state.currentQuestion.question);
+    utter.lang = 'zh-TW'; utter.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(utter);
+  } catch (err) { $('speak').textContent = '這台裝置沒有語音功能'; }
+});
+if (!('speechSynthesis' in window)) $('speak').classList.add('hidden');
+
+/* ========== 題庫上傳：.xlsx 與 .txt ========== */
+$('uploadBtn').addEventListener('click', () => $('fileInput').click());
+$('fileInput').addEventListener('change', async e => {
+  const file = e.target.files[0]; if (!file) return;
+  const info = $('bankInfo');
+  try {
+    const rows = /\.xlsx$/i.test(file.name)
+      ? await readXlsxRows(await file.arrayBuffer())
+      : (await file.text()).replace(/^﻿/, '').split(/\r?\n/).map(line => line.split(/\t|,|，|\|/));
+    const bank = rowsToBank(rows);
+    if (bank.length < 4) throw new Error('the list needs at least 4 rows (Chinese word, correct answer, wrong options…)');
+    activeBank = bank;
+    info.classList.remove('err');
+    info.textContent = `Word list: ${file.name} (${bank.length} words) ✅`;
+  } catch (err) {
+    info.classList.add('err');
+    info.textContent = `Could not read the file: ${err.message || 'unexpected format'}. Still using the previous list.`;
+  }
+  e.target.value = '';
+});
+
+function rowsToBank(rows) {
+  const bank = [];
+  for (let row of rows) {
+    row = row.map(c => String(c ?? '').trim());
+    if (row.length && /^(關卡|level)?\s*\d+$/i.test(row[0])) row = row.slice(1);   // 允許最前面有關卡編號欄
+    row = row.filter((c, i) => i < 2 || c);
+    if (row.length < 2 || !row[0] || !row[1]) continue;
+    if (!bank.length && /題目|中文|正確|question|answer/i.test(row[0] + row[1])) continue; // 標題列
+    bank.push({ question: row[0], answer: row[1], wrongOptions: row.slice(2, 5) });
+  }
+  return bank;
+}
+
+async function readXlsxRows(buffer) {
+  if (typeof DecompressionStream === 'undefined') throw new Error('this browser cannot read Excel files, please use .txt');
+  const bytes = new Uint8Array(buffer), view = new DataView(buffer);
+  let eocd = -1;
+  for (let i = bytes.length - 22; i >= 0; i--) if (view.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+  if (eocd < 0) throw new Error('not a valid .xlsx file');
+  const count = view.getUint16(eocd + 10, true); let ptr = view.getUint32(eocd + 16, true);
+  const entries = {}, decoder = new TextDecoder();
+  for (let i = 0; i < count; i++) {
+    if (view.getUint32(ptr, true) !== 0x02014b50) break;
+    const method = view.getUint16(ptr + 10, true), compSize = view.getUint32(ptr + 20, true);
+    const nameLen = view.getUint16(ptr + 28, true), extraLen = view.getUint16(ptr + 30, true), commentLen = view.getUint16(ptr + 32, true);
+    const localOffset = view.getUint32(ptr + 42, true);
+    entries[decoder.decode(bytes.subarray(ptr + 46, ptr + 46 + nameLen))] = { method, compSize, localOffset };
+    ptr += 46 + nameLen + extraLen + commentLen;
+  }
+  const readEntry = async name => {
+    const entry = entries[name]; if (!entry) return null;
+    const start = entry.localOffset + 30 + view.getUint16(entry.localOffset + 26, true) + view.getUint16(entry.localOffset + 28, true);
+    const data = bytes.subarray(start, start + entry.compSize);
+    if (entry.method === 0) return decoder.decode(data);
+    const stream = new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+    return await new Response(stream).text();
+  };
+  const parseXml = text => new DOMParser().parseFromString(text, 'application/xml');
+  const sharedStrings = [];
+  const sharedXml = await readEntry('xl/sharedStrings.xml');
+  if (sharedXml) for (const si of parseXml(sharedXml).getElementsByTagName('si'))
+    sharedStrings.push([...si.getElementsByTagName('t')].filter(t => t.parentNode.nodeName !== 'rPh').map(t => t.textContent).join(''));
+  const sheetName = Object.keys(entries).filter(n => /^xl\/worksheets\/sheet\d*\.xml$/.test(n))
+    .sort((a, b) => (parseInt(a.match(/\d+/) || 0) - parseInt(b.match(/\d+/) || 0)))[0];
+  if (!sheetName) throw new Error('no worksheet found');
+  const rows = [];
+  for (const rowEl of parseXml(await readEntry(sheetName)).getElementsByTagName('row')) {
+    const row = []; let nextCol = 0;
+    for (const cell of rowEl.getElementsByTagName('c')) {
+      const ref = cell.getAttribute('r'); let col = nextCol;
+      if (ref) { col = 0; for (const ch of ref.replace(/\d+/g, '')) col = col * 26 + (ch.charCodeAt(0) - 64); col -= 1; }
+      nextCol = col + 1;
+      const type = cell.getAttribute('t'), v = cell.getElementsByTagName('v')[0];
+      let value = '';
+      if (type === 's') value = sharedStrings[+v?.textContent] ?? '';
+      else if (type === 'inlineStr') value = [...cell.getElementsByTagName('t')].map(t => t.textContent).join('');
+      else value = v ? v.textContent : '';
+      row[col] = value;
+    }
+    rows.push(Array.from(row, c => c ?? ''));
+  }
+  return rows;
+}
+</script>
+</body>
+</html>

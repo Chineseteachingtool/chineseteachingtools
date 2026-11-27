@@ -1,0 +1,11 @@
+{
+  // Cloudflare 設定檔
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "chineseteachingtools",
+  "compatibility_date": "2026-11-27",
+  // public/ 裡的檔案會直接當成網頁送出（免費、不限次數）
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

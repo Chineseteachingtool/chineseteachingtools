@@ -1,0 +1,42 @@
+# 華語老師都AI了｜華語教學小工具
+
+部署在 Cloudflare Workers 的華語教學工具網站（原本在 Google Sites）。
+
+## 資料夾結構
+
+```
+public/               ← 網站上看得到的所有檔案
+  index.html          ← 首頁（工具卡片）
+  404.html            ← 找不到頁面
+  tools/<工具名>/      ← 每個工具一個資料夾，網址是 /tools/<工具名>/
+wrangler.jsonc        ← Cloudflare 設定
+package.json
+```
+
+## 新增或更新一個工具
+
+1. 把工具的檔案放進 `public/tools/<工具名>/`（主檔案要叫 `index.html`）
+2. 在 `public/index.html` 加一張卡片，連到 `/tools/<工具名>/`
+3. `git add . && git commit -m "加入 xxx" && git push`，Cloudflare 會自動重新部署
+
+## 在自己電腦上預覽
+
+```bash
+npm install
+npm run dev      # 打開 http://localhost:8787
+```
+
+## 工具來源
+
+| 網址 | 原本的 repo |
+|---|---|
+| /tools/vocabulary-battle/ | Chineseteachingtool/vocabulary-battle |
+| /tools/textread/ | Chineseteachingtool/textread |
+| /tools/shadowing/ | Chineseteachingtool/chineseshadowing |
+| /tools/pinyin/ | Chineseteachingtool/InkWash-Pinyin-Journey |
+| /tools/backpack-run/ | Chineseteachingtool/backpack-run |
+| /tools/daily-story/ | Chineseteachingtool/daily-story |
+| /tools/vocabulary-bomb/ | Chineseteachingtool/vocabularybomb |
+| /tools/stroke-order/ | Chineseteachingtool/stroke-order |
+
+還沒搬：課文321、漢語視力表、生詞閃卡、生詞節奏挑戰。

@@ -31,7 +31,6 @@ npm run dev      # 打開 http://localhost:8787
 | 網址 | 原本的 repo |
 |---|---|
 | /tools/vocabulary-battle/ | Chineseteachingtool/vocabulary-battle |
-| /tools/textread/ | Chineseteachingtool/textread |
 | /tools/shadowing/ | Chineseteachingtool/chineseshadowing |
 | /tools/pinyin/ | Chineseteachingtool/InkWash-Pinyin-Journey |
 | /tools/backpack-run/ | Chineseteachingtool/backpack-run |
@@ -39,4 +38,4 @@ npm run dev      # 打開 http://localhost:8787
 | /tools/vocabulary-bomb/ | Chineseteachingtool/vocabularybomb |
 | /tools/stroke-order/ | Chineseteachingtool/stroke-order |
 
-還沒搬：課文321、漢語視力表、生詞閃卡、生詞節奏挑戰。
+還沒搬：生詞閃卡（GitHub 上的原始碼不完整）。

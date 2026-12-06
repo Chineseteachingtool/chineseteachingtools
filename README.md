@@ -36,6 +36,7 @@ npm run dev      # 打開 http://localhost:8787
 | /tools/backpack-run/ | Chineseteachingtool/backpack-run |
 | /tools/daily-story/ | Chineseteachingtool/daily-story |
 | /tools/vocabulary-bomb/ | Chineseteachingtool/vocabularybomb |
+| /tools/vocab-relay/ | Chineseteachingtool/chinesevocabrelay |
 | /tools/stroke-order/ | Chineseteachingtool/stroke-order |
 
 還沒搬：生詞閃卡（GitHub 上的原始碼不完整）。

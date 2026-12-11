@@ -2,6 +2,8 @@
 
 部署在 Cloudflare Workers 的華語教學工具網站（原本在 Google Sites）。
 
+網址：https://chineseteachingtools.millerzeng.workers.dev/
+
 ## 資料夾結構
 
 ```

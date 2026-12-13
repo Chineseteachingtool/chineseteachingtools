@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日中文故事屋 使用說明</title>
+<meta name="description" content="Daily Chinese Story Time（每日中文故事屋）介紹與使用說明：依年級分級的兒童中文故事影片，可調速、切換中英字幕、看完回答三個問題。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#1d1915);--card:light-dark(#fffdf9,#27221d);--ink:light-dark(#2f2722,#f3ece4);--mute:light-dark(#76685d,#b9ab9e);--line:light-dark(#ecdfcc,#3d342c);--acc:light-dark(#d95b3d,#f08a6c);--accbg:light-dark(#fde7df,#46281f);--k:#e0694c;--p1:#d9932b;--p2:#2f9a8a;--m:#4f5fb8;--body:"Noto Sans TC";--head:"Zen Maru Gothic","Noto Sans TC"}
+html[lang=zh-Hans]{--body:"Noto Sans SC";--head:"Zen Maru Gothic","Noto Sans SC"}
+html[lang=th]{--body:"Noto Sans Thai","Noto Sans TC";--head:"Noto Sans Thai","Noto Sans TC"}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 var(--body),system-ui,sans-serif;overflow-x:clip}
+html[lang=th] body{line-height:1.85}
+h1,h2,h3{font-family:var(--head),sans-serif;line-height:1.2;margin:0}
+html[lang=th] h1,html[lang=th] h2,html[lang=th] h3{line-height:1.4}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.lead{color:var(--mute);max-width:66ch;margin:0 0 28px}
+img{display:block;max-width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* 語言列 */
+.top{background:#2b2420;color:#f3e7cf}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.top a.back{color:#f3e7cf;text-decoration:none;font-weight:700;font-size:15px}
+.top a.back:hover{text-decoration:underline}
+.langs{display:flex;gap:8px;flex-wrap:wrap}
+.lang{font:inherit;font-size:14px;font-weight:700;cursor:pointer;color:#fff6e6;background:#4a3f37;border:2px solid #120e0c;border-radius:10px 7px 11px 6px;padding:2px 12px;box-shadow:0 3px 0 #120e0c}
+.lang:active{transform:translateY(3px);box-shadow:none}
+.lang[aria-pressed=true]{background:#d1382b}
+.lang[lang=th]{font-family:"Noto Sans Thai",sans-serif}
+.lang:focus-visible,.top a:focus-visible{outline:3px solid #e3a73a;outline-offset:2px}
+
+.hero{background:var(--accbg);padding:44px 0 56px;border-bottom:1px solid var(--line)}
+.hero .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:900}
+.hero .en{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;color:var(--acc);font-size:20px;margin:10px 0 16px}
+.hero p{margin:0 0 22px;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--acc);color:#fff}
+.btn.g2{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,.nav a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.vid video{width:100%;display:block;border-radius:18px;background:#000;box-shadow:0 18px 40px -18px rgba(90,50,20,.45)}
+.vid small{display:block;color:var(--mute);margin-top:8px;font-size:14px}
+@media(max-width:860px){.hero .g{grid-template-columns:minmax(0,1fr)}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:8px 20px;max-width:1180px;margin:0 auto}
+.nav a{flex:none;padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+.nav a:hover{background:var(--accbg)}
+@media(max-width:900px){.nav{position:static}}
+
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.who div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.who h3{font-size:21px;margin-bottom:6px}
+.who p{margin:0;color:var(--mute)}
+@media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}}
+
+.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lv div{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:16px;padding:18px}
+.lv h3{font-size:20px}
+.lv .r{font-size:30px;font-weight:700;font-family:"Zen Maru Gothic",sans-serif;color:var(--c);margin:8px 0 0;line-height:1.1}
+.lv .u{font-size:13px;color:var(--mute)}
+.lv p{margin:10px 0 0;font-size:15px}
+.lv .t{color:var(--mute);font-size:14px}
+@media(max-width:900px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.lv{grid-template-columns:minmax(0,1fr)}}
+
+.feat{display:grid;gap:56px}
+.f{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px;align-items:center}
+.f:nth-child(even) .pic{order:2}
+.f h3{font-size:25px;margin-bottom:8px}
+.f p{margin:0 0 10px}
+.f ul{margin:0;padding-left:1.2em}
+.f li{margin:4px 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);background:var(--accbg);border-radius:999px;padding:2px 12px;margin-bottom:10px}
+kbd{font:inherit;font-size:.92em;font-weight:700;background:var(--accbg);border-radius:6px;padding:0 6px;white-space:nowrap}
+@media(max-width:820px){.f{grid-template-columns:minmax(0,1fr);gap:16px}.f:nth-child(even) .pic{order:0}}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;counter-increment:s;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--acc);color:#fff;font-weight:700;font-size:20px;margin-bottom:12px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:var(--mute);font-size:15.5px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;margin:0;padding:0;list-style:none}
+.tips li{border-left:4px solid var(--acc);padding:4px 0 4px 16px}
+.tips b{display:block}
+@media(max-width:720px){.tips{grid-template-columns:minmax(0,1fr)}}
+
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;min-height:44px;list-style-position:outside}
+.faq details p{margin:0;padding:0 20px 18px;color:var(--mute)}
+
+footer{padding:36px 0 48px;color:var(--mute);font-size:15px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <a class="back" href="/" data-t="back">← 回到工具百寶箱</a>
+  <div class="langs" role="group" aria-label="Language">
+    <button class="lang" data-lang="zh-Hant" lang="zh-Hant">繁體中文</button>
+    <button class="lang" data-lang="zh-Hans" lang="zh-Hans">简体中文</button>
+    <button class="lang" data-lang="en" lang="en">English</button>
+    <button class="lang" data-lang="th" lang="th">ภาษาไทย</button>
+  </div>
+</div></div>
+
+<header class="hero">
+  <div class="wrap g">
+    <div>
+      <h1 data-t="h1">每日中文故事屋</h1>
+      <div class="en">Daily Chinese Story Time</div>
+      <p data-t="heroP"></p>
+      <div class="btns">
+        <a class="btn" href="/tools/daily-story/" data-t="open">開啟工具 ↗</a>
+        <a class="btn g2" href="#steps" data-t="seeSteps">看使用步驟</a>
+      </div>
+    </div>
+    <div class="vid">
+      <video controls playsinline preload="metadata" poster="img/poster.jpg">
+        <source src="demo.mp4" type="video/mp4">
+      </video>
+      <small data-t="vidNote"></small>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll" id="nav"></div></nav>
+
+<section id="about"><div class="wrap">
+  <h2 data-t="aboutH"></h2>
+  <p class="lead" data-t="aboutLead"></p>
+  <div class="who" id="who"></div>
+</div></section>
+
+<section id="levels" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap">
+  <h2 data-t="lvH"></h2>
+  <p class="lead" data-t="lvLead"></p>
+  <div class="lv" id="lv"></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2 data-t="fH"></h2>
+  <p class="lead" data-t="fLead"></p>
+  <div class="feat" id="feat"></div>
+</div></section>
+
+<section id="steps" style="background:var(--accbg);border-block:1px solid var(--line)"><div class="wrap">
+  <h2 data-t="sH"></h2>
+  <p class="lead" data-t="sLead"></p>
+  <ol class="steps" id="steps-list"></ol>
+</div></section>
+
+<section id="class"><div class="wrap">
+  <h2 data-t="tH"></h2>
+  <p class="lead" data-t="tLead"></p>
+  <ul class="tips" id="tips"></ul>
+</div></section>
+
+<section id="faq" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap faq">
+  <h2 data-t="qH"></h2>
+  <p class="lead" data-t="qLead"></p>
+  <div id="faq-list"></div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><a class="btn" href="/tools/daily-story/" data-t="footOpen">開啟每日中文故事屋 ↗</a></p>
+  <p>Web Developer: Mr. Morris (TCIS)</p>
+</div></footer>
+
+<script>
+{
+/* 四種語言的介紹文字。要修改內容，直接改這裡。
+   <kbd>…</kbd> 是按鈕名稱的樣式，其他文字不含 HTML。 */
+const DATA = {
+ "zh-Hant": {
+  "title": "每日中文故事屋 使用說明",
+  "h1": "每日中文故事屋",
+  "heroP": "每天替幼兒園到國中的孩子，各挑一部長度、語速和主題都合適的中文故事影片。打開網頁、點一下年級就能看；看完還有三個小問題，幫孩子回想故事、說出自己的想法。",
+  "open": "開啟工具 ↗",
+  "seeSteps": "看使用步驟",
+  "back": "← 回到工具百寶箱",
+  "vidNote": "示範影片（約 1 分 14 秒，無聲，附中文說明字卡）：從選年級、調速度、切字幕，一路到看完答題拿星星。",
+  "nav": [
+   "這是什麼",
+   "四個分級",
+   "功能說明",
+   "使用步驟",
+   "課堂建議",
+   "常見問題"
+  ],
+  "aboutH": "一個網頁，解決「今天給孩子看什麼」",
+  "aboutLead": "網路上的中文故事影片很多，但要找到難度剛好、不會太快、內容合適的並不容易。每日中文故事屋每天早上自動更新，四個年級各推薦一部，不用搜尋、不用註冊，打開就能播。",
+  "who": [
+   [
+    "家長",
+    "睡前或通勤時打開，選孩子的年級按播放即可；不會中文的家長也能開英文字幕一起看。"
+   ],
+   [
+    "老師",
+    "課堂暖身、聽力練習或回家作業。影片可放慢、可開雙語字幕，看完的三個問題可以全班一起討論。"
+   ],
+   [
+    "學生",
+    "自己看、自己答題：用打字或對著麥克風說中文，答錯有提示，答完有星星。"
+   ]
+  ],
+  "lvH": "四個分級，難度一眼看懂",
+  "lvLead": "分級依「主題、用詞與影片長度」判斷，並以每分鐘字數標示目標語速。成人語速（每分鐘 180 字以上）的影片不收錄。實測語速會在逐字稿分析後補上，目前網頁顯示「Measured speed: pending」。",
+  "unit": "字／分鐘",
+  "lv": [
+   [
+    "幼兒園",
+    "繪本動畫、生活習慣、情緒",
+    "3–10 分鐘",
+    "聲音溫柔、停頓多"
+   ],
+   [
+    "國小 1–3 年級",
+    "伊索寓言、簡單成語故事、童話",
+    "3–12 分鐘",
+    "句子短、情節簡單"
+   ],
+   [
+    "國小 4–6 年級",
+    "寓言、成語由來、歷史人物",
+    "5–15 分鐘",
+    "詞彙更豐富"
+   ],
+   [
+    "國中 7–9 年級",
+    "成語出處、經典寓言、歷史",
+    "5–20 分鐘",
+    "語速較快，有些文言"
+   ]
+  ],
+  "fH": "功能說明",
+  "fLead": "以下截圖都來自實際操作。網頁介面是英文，括號內是按鈕上的文字。",
+  "alt": "的畫面截圖",
+  "f": [
+   [
+    "首頁",
+    "選年級：四個分頁一鍵切換",
+    "頁面上方的四個分頁就是四個年級，每個分頁標示目標語速。點一下就換成該年級今天的故事，整個網頁的主色也會跟著變。",
+    [
+     "網頁會記住上次選的年級，下次打開直接是同一級。",
+     "上方顯示今天日期與「Updated」最後更新日。"
+    ]
+   ],
+   [
+    "播放速度 Speed",
+    "速度：0.5x 到 1.5x",
+    "影片下方的 <kbd>Speed<\/kbd> 有五段：0.5x、0.75x、1x、1.25x、1.5x。剛開始學中文或年紀小的孩子，建議用 0.75x；聽得懂之後再回到 1x。",
+    [
+     "播放中途也能直接切換。",
+     "速度只影響影片，不會改到題目朗讀。"
+    ]
+   ],
+   [
+    "字幕 Subtitles",
+    "字幕：中文、英文或中英雙語",
+    "<kbd>Off<\/kbd> 關閉、<kbd>Chinese<\/kbd> 中文（預設）、<kbd>English<\/kbd> 英文、<kbd>Both<\/kbd> 中英同時顯示。按下播放後，下方小字會說明這部影片有哪些字幕。",
+    [
+     "字幕來源依序：網站準備好的字幕檔（中英都有，最準）→ YouTube 影片本身的字幕 → 即時字幕。",
+     "影片只有中文字幕時，選 English 會用 YouTube 自動翻譯。",
+     "YouTube 一次只能顯示一種語言；想要中英同時出現，請開「Live subtitles」。"
+    ]
+   ],
+   [
+    "即時字幕與全螢幕",
+    "沒有字幕？用「Live subtitles」現場產生",
+    "按 <kbd>🎙 Live subtitles<\/kbd>，網頁會用麥克風聽影片的聲音，即時辨識成中文字幕，再翻成英文。<kbd>⛶ Full screen<\/kbd> 全螢幕時字幕仍會留在畫面上。",
+    [
+     "請用喇叭播放，不要戴耳機，麥克風才聽得到影片。",
+     "需要 Google Chrome 或 Microsoft Edge，並允許使用麥克風。",
+     "英文翻譯會優先用瀏覽器內建翻譯，沒有的話改用線上翻譯。"
+    ]
+   ],
+   [
+    "影片資訊與按鈕",
+    "看完一部：標記、換一部、去答題",
+    "影片下方有標題、頻道、年級與主題標籤，以及一句故事簡介，讓大人先知道內容。",
+    [
+     "<kbd>✓ Finished<\/kbd>：標記看完，按鈕變成綠色的「Watched」，並自動開始問答。",
+     "<kbd>↻ Another video<\/kbd>：換一部同年級的其他故事。",
+     "<kbd>💬 Answer questions<\/kbd>：直接進入問答。",
+     "<kbd>Open on YouTube ↗<\/kbd>：到 YouTube 觀看。"
+    ]
+   ],
+   [
+    "最近的故事 Recent stories",
+    "錯過了？回看最近 7 天",
+    "右側列出這個年級最近七天的故事，點縮圖就能切換。看過的故事會標示「✓ Watched」，方便知道哪些還沒看。",
+    [
+     "觀看紀錄存在這台裝置的瀏覽器裡，換電腦或清除瀏覽資料就會重新開始。"
+    ]
+   ],
+   [
+    "看完問答",
+    "三個問題：打字或用說的回答",
+    "影片播完會自動出現「Great watching! Now answer 3 questions」。每部故事有三題：前兩題考故事內容，最後一題是沒有標準答案的開放題。",
+    [
+     "在輸入框打字後按 <kbd>Send<\/kbd>，或按 🎤 用中文說出答案，說完自動送出。",
+     "按 🔊 可以再聽一次題目。",
+     "勾選「Read questions and replies aloud」會自動朗讀題目與回饋，可在 Voice 選擇聲音、按 Preview 試聽。"
+    ]
+   ],
+   [
+    "答錯有提示",
+    "答錯不扣分，先給提示",
+    "內容題答錯時，系統先給一個小提示讓孩子再想一次；第二次還是不對，就直接說出答案並鼓勵孩子下次記得。",
+    [
+     "答案只要包含關鍵詞就算對，例如「葡萄」「一串葡萄」都可以。",
+     "第一次就答對才會得到星星。"
+    ]
+   ],
+   [
+    "開放題",
+    "說出想法，就給予肯定",
+    "最後一題問孩子自己的經驗或感受。只要說得出一點想法，就會得到讚美，並分享「老師的想法」作為參考；太短會請孩子再多說一點。",
+    []
+   ],
+   [
+    "星星成績",
+    "答完看成績，可以再挑戰",
+    "三題結束按 <kbd>See results →<\/kbd>，畫面顯示得到幾顆星和一句鼓勵的話。按 <kbd>↻ Try again<\/kbd> 可重新作答。",
+    [
+     "全部答對：「全部答對，你是故事小達人！」"
+    ]
+   ],
+   [
+    "分級標準 Grading criteria",
+    "頁面最下方：分級標準表",
+    "點開「Grading criteria」可以看到各級的語速、說話風格、主題與影片長度，家長和老師可以據此判斷孩子該從哪一級開始。",
+    [
+     "新影片每天早上自動挑選更新。"
+    ]
+   ]
+  ],
+  "sH": "六個步驟，從打開到答完題",
+  "sLead": "第一次使用照著做一次，之後網頁會記住孩子上次選的年級。",
+  "s": [
+   [
+    "打開網頁",
+    "用 Chrome 或 Edge 開啟工具網址；手機、平板、電腦都可以。"
+   ],
+   [
+    "選年級",
+    "點上方的年級分頁，看到今天推薦的故事。"
+   ],
+   [
+    "調整設定",
+    "選播放速度和字幕；初學者建議 0.75x＋中文或雙語字幕。"
+   ],
+   [
+    "按播放",
+    "點影片中央的播放鍵開始看。不想看這部就按「Another video」。"
+   ],
+   [
+    "回答問題",
+    "看完自動出現三個問題，用打字或麥克風回答。"
+   ],
+   [
+    "看星星",
+    "按「See results」看成績；想再練習就按「Try again」。"
+   ]
+  ],
+  "tH": "在課堂上這樣用",
+  "tLead": "幾種常見的用法，可依班級程度調整。",
+  "t": [
+   [
+    "上課暖身 5 分鐘",
+    "投影今天的故事，開 0.75x 和中文字幕，看完全班一起回答前兩題。"
+   ],
+   [
+    "聽力練習",
+    "先關掉字幕聽一次，再開中文字幕看第二次，比較聽懂了多少。"
+   ],
+   [
+    "開放題討論",
+    "把第三題當作小組討論題，請每組分享，再對照「老師的想法」。"
+   ],
+   [
+    "回家作業",
+    "請學生回家自己看當天的故事並完成問答，隔天分享拿到幾顆星。"
+   ],
+   [
+    "跨級挑戰",
+    "程度好的學生可以試著看高一級的故事，或把速度調到 1.25x。"
+   ],
+   [
+    "給家長的連結",
+    "把網址傳到家長群組，提醒家長選孩子的年級即可，不用註冊。"
+   ]
+  ],
+  "qH": "常見問題",
+  "qLead": "遇到狀況時，網頁上「Press play to check…」那一行小字通常會告訴你原因。",
+  "q": [
+   [
+    "影片顯示無法播放或出現「error 153」？",
+    "如果是把網頁存成檔案後直接開啟，YouTube 會拒絕播放。請用網址開啟網頁。"
+   ],
+   [
+    "出現「The owner doesn't allow this video on other websites」？",
+    "這部影片的上傳者不允許在其他網站嵌入播放。請按「Open on YouTube ↗」到 YouTube 看，或按「Another video」換一部。"
+   ],
+   [
+    "選了「Both」卻只看到中文字幕？",
+    "YouTube 的字幕一次只能顯示一種語言。想要中英同時出現，請按「🎙 Live subtitles」，或等網站提供字幕檔的影片。"
+   ],
+   [
+    "麥克風不能用？",
+    "點網址列左邊的鎖頭圖示，把「麥克風」設為允許，再重新整理網頁。如果 Zoom、Teams 或 Meet 正在使用麥克風，請先關掉。語音辨識需要 Chrome 或 Edge，也需要網路；不方便時直接打字回答即可。"
+   ],
+   [
+    "題目朗讀的聲音很像機器人？",
+    "用 Microsoft Edge 開啟網頁，在 Voice 選有 ★ 的聲音（例如 HsiaoChen、HsiaoYu），會自然很多。若顯示「no Chinese voice found」，代表這台裝置沒有中文語音，可以不勾朗讀。"
+   ],
+   [
+    "「Measured speed: pending」是什麼意思？",
+    "目前的分級依主題、用詞和長度判斷；實際語速要等逐字稿分析後才會填入。"
+   ],
+   [
+    "觀看紀錄和年級會保存嗎？",
+    "會，存在這台裝置的瀏覽器裡。換裝置、換瀏覽器或清除瀏覽資料後會重新開始。"
+   ],
+   [
+    "多久更新一次？",
+    "每天早上自動挑選新的故事，上方「Updated」顯示最後更新日期。"
+   ]
+  ],
+  "footOpen": "開啟每日中文故事屋 ↗"
+ },
+ "zh-Hans": {
+  "title": "每日中文故事屋 使用说明",
+  "h1": "每日中文故事屋",
+  "heroP": "每天替幼儿园到初中的孩子，各挑一部长度、语速和主题都合适的中文故事视频。打开网页、点一下年级就能看；看完还有三个小问题，帮孩子回想故事、说出自己的想法。",
+  "open": "打开工具 ↗",
+  "seeSteps": "看使用步骤",
+  "back": "← 回到工具百宝箱",
+  "vidNote": "示范视频（约 1 分 14 秒，无声，附中文说明字卡）：从选年级、调速度、切字幕，一路到看完答题拿星星。",
+  "nav": [
+   "这是什么",
+   "四个分级",
+   "功能说明",
+   "使用步骤",
+   "课堂建议",
+   "常见问题"
+  ],
+  "aboutH": "一个网页，解决“今天给孩子看什么”",
+  "aboutLead": "网络上的中文故事视频很多，但要找到难度刚好、不会太快、内容合适的并不容易。每日中文故事屋每天早上自动更新，四个年级各推荐一部，不用搜索、不用注册，打开就能播。",
+  "who": [
+   [
+    "家长",
+    "睡前或通勤时打开，选孩子的年级按播放即可；不会中文的家长也能开英文字幕一起看。"
+   ],
+   [
+    "老师",
+    "课堂热身、听力练习或回家作业。视频可放慢、可开双语字幕，看完的三个问题可以全班一起讨论。"
+   ],
+   [
+    "学生",
+    "自己看、自己答题：用打字或对着麦克风说中文，答错有提示，答完有星星。"
+   ]
+  ],
+  "lvH": "四个分级，难度一眼看懂",
+  "lvLead": "分级依“主题、用词与视频长度”判断，并以每分钟字数标示目标语速。成人语速（每分钟 180 字以上）的视频不收录。实测语速会在逐字稿分析后补上，目前网页显示“Measured speed: pending”。",
+  "unit": "字／分钟",
+  "lv": [
+   [
+    "幼儿园",
+    "绘本动画、生活习惯、情绪",
+    "3–10 分钟",
+    "声音温柔、停顿多"
+   ],
+   [
+    "小学 1–3 年级",
+    "伊索寓言、简单成语故事、童话",
+    "3–12 分钟",
+    "句子短、情节简单"
+   ],
+   [
+    "小学 4–6 年级",
+    "寓言、成语由来、历史人物",
+    "5–15 分钟",
+    "词汇更丰富"
+   ],
+   [
+    "初中 7–9 年级",
+    "成语出处、经典寓言、历史",
+    "5–20 分钟",
+    "语速较快，有些文言"
+   ]
+  ],
+  "fH": "功能说明",
+  "fLead": "以下截图都来自实际操作。网页界面是英文，括号内是按钮上的文字。",
+  "alt": "的画面截图",
+  "f": [
+   [
+    "首页",
+    "选年级：四个分页一键切换",
+    "页面上方的四个分页就是四个年级，每个分页标示目标语速。点一下就换成该年级今天的故事，整个网页的主色也会跟着变。",
+    [
+     "网页会记住上次选的年级，下次打开直接是同一级。",
+     "上方显示今天日期与“Updated”最后更新日。"
+    ]
+   ],
+   [
+    "播放速度 Speed",
+    "速度：0.5x 到 1.5x",
+    "视频下方的 <kbd>Speed<\/kbd> 有五段：0.5x、0.75x、1x、1.25x、1.5x。刚开始学中文或年纪小的孩子，建议用 0.75x；听得懂之后再回到 1x。",
+    [
+     "播放中途也能直接切换。",
+     "速度只影响视频，不会改到题目朗读。"
+    ]
+   ],
+   [
+    "字幕 Subtitles",
+    "字幕：中文、英文或中英双语",
+    "<kbd>Off<\/kbd> 关闭、<kbd>Chinese<\/kbd> 中文（默认）、<kbd>English<\/kbd> 英文、<kbd>Both<\/kbd> 中英同时显示。按下播放后，下方小字会说明这部视频有哪些字幕。",
+    [
+     "字幕来源依序：网站准备好的字幕文件（中英都有，最准）→ YouTube 视频本身的字幕 → 即时字幕。",
+     "视频只有中文字幕时，选 English 会用 YouTube 自动翻译。",
+     "YouTube 一次只能显示一种语言；想要中英同时出现，请开“Live subtitles”。"
+    ]
+   ],
+   [
+    "即时字幕与全屏",
+    "没有字幕？用“Live subtitles”现场产生",
+    "按 <kbd>🎙 Live subtitles<\/kbd>，网页会用麦克风听视频的声音，即时识别成中文字幕，再翻成英文。<kbd>⛶ Full screen<\/kbd> 全屏时字幕仍会留在画面上。",
+    [
+     "请用扬声器播放，不要戴耳机，麦克风才听得到视频。",
+     "需要 Google Chrome 或 Microsoft Edge，并允许使用麦克风。",
+     "英文翻译会优先用浏览器内置翻译，没有的话改用在线翻译。"
+    ]
+   ],
+   [
+    "视频信息与按钮",
+    "看完一部：标记、换一部、去答题",
+    "视频下方有标题、频道、年级与主题标签，以及一句故事简介，让大人先知道内容。",
+    [
+     "<kbd>✓ Finished<\/kbd>：标记看完，按钮变成绿色的“Watched”，并自动开始问答。",
+     "<kbd>↻ Another video<\/kbd>：换一部同年级的其他故事。",
+     "<kbd>💬 Answer questions<\/kbd>：直接进入问答。",
+     "<kbd>Open on YouTube ↗<\/kbd>：到 YouTube 观看。"
+    ]
+   ],
+   [
+    "最近的故事 Recent stories",
+    "错过了？回看最近 7 天",
+    "右侧列出这个年级最近七天的故事，点缩略图就能切换。看过的故事会标示“✓ Watched”，方便知道哪些还没看。",
+    [
+     "观看记录存在这台设备的浏览器里，换电脑或清除浏览数据就会重新开始。"
+    ]
+   ],
+   [
+    "看完问答",
+    "三个问题：打字或用说的回答",
+    "视频播完会自动出现“Great watching! Now answer 3 questions”。每部故事有三题：前两题考故事内容，最后一题是没有标准答案的开放题。",
+    [
+     "在输入框打字后按 <kbd>Send<\/kbd>，或按 🎤 用中文说出答案，说完自动送出。",
+     "按 🔊 可以再听一次题目。",
+     "勾选“Read questions and replies aloud”会自动朗读题目与反馈，可在 Voice 选择声音、按 Preview 试听。"
+    ]
+   ],
+   [
+    "答错有提示",
+    "答错不扣分，先给提示",
+    "内容题答错时，系统先给一个小提示让孩子再想一次；第二次还是不对，就直接说出答案并鼓励孩子下次记得。",
+    [
+     "答案只要包含关键词就算对，例如“葡萄”“一串葡萄”都可以。",
+     "第一次就答对才会得到星星。"
+    ]
+   ],
+   [
+    "开放题",
+    "说出想法，就给予肯定",
+    "最后一题问孩子自己的经验或感受。只要说得出一点想法，就会得到赞美，并分享“老师的想法”作为参考；太短会请孩子再多说一点。",
+    []
+   ],
+   [
+    "星星成绩",
+    "答完看成绩，可以再挑战",
+    "三题结束按 <kbd>See results →<\/kbd>，画面显示得到几颗星和一句鼓励的话。按 <kbd>↻ Try again<\/kbd> 可重新作答。",
+    [
+     "全部答对：“全部答对，你是故事小达人！”"
+    ]
+   ],
+   [
+    "分级标准 Grading criteria",
+    "页面最下方：分级标准表",
+    "点开“Grading criteria”可以看到各级的语速、说话风格、主题与视频长度，家长和老师可以据此判断孩子该从哪一级开始。",
+    [
+     "新视频每天早上自动挑选更新。"
+    ]
+   ]
+  ],
+  "sH": "六个步骤，从打开到答完题",
+  "sLead": "第一次使用照着做一次，之后网页会记住孩子上次选的年级。",
+  "s": [
+   [
+    "打开网页",
+    "用 Chrome 或 Edge 打开工具网址；手机、平板电脑、电脑都可以。"
+   ],
+   [
+    "选年级",
+    "点上方的年级分页，看到今天推荐的故事。"
+   ],
+   [
+    "调整设置",
+    "选播放速度和字幕；初学者建议 0.75x＋中文或双语字幕。"
+   ],
+   [
+    "按播放",
+    "点视频中央的播放键开始看。不想看这部就按“Another video”。"
+   ],
+   [
+    "回答问题",
+    "看完自动出现三个问题，用打字或麦克风回答。"
+   ],
+   [
+    "看星星",
+    "按“See results”看成绩；想再练习就按“Try again”。"
+   ]
+  ],
+  "tH": "在课堂上这样用",
+  "tLead": "几种常见的用法，可依班级程度调整。",
+  "t": [
+   [
+    "上课热身 5 分钟",
+    "投影今天的故事，开 0.75x 和中文字幕，看完全班一起回答前两题。"
+   ],
+   [
+    "听力练习",
+    "先关掉字幕听一次，再开中文字幕看第二次，比较听懂了多少。"
+   ],
+   [
+    "开放题讨论",
+    "把第三题当作小组讨论题，请每组分享，再对照“老师的想法”。"
+   ],
+   [
+    "回家作业",
+    "请学生回家自己看当天的故事并完成问答，隔天分享拿到几颗星。"
+   ],
+   [
+    "跨级挑战",
+    "程度好的学生可以试着看高一级的故事，或把速度调到 1.25x。"
+   ],
+   [
+    "给家长的链接",
+    "把网址传到家长群组，提醒家长选孩子的年级即可，不用注册。"
+   ]
+  ],
+  "qH": "常见问题",
+  "qLead": "遇到状况时，网页上“Press play to check…”那一行小字通常会告诉你原因。",
+  "q": [
+   [
+    "视频显示无法播放或出现“error 153”？",
+    "如果是把网页保存成文件后直接打开，YouTube 会拒绝播放。请用网址打开网页。"
+   ],
+   [
+    "出现“The owner doesn't allow this video on other websites”？",
+    "这部视频的上传者不允许在其他网站嵌入播放。请按“Open on YouTube ↗”到 YouTube 看，或按“Another video”换一部。"
+   ],
+   [
+    "选了“Both”却只看到中文字幕？",
+    "YouTube 的字幕一次只能显示一种语言。想要中英同时出现，请按“🎙 Live subtitles”，或等网站提供字幕文件的视频。"
+   ],
+   [
+    "麦克风不能用？",
+    "点地址栏左边的锁头图标，把“麦克风”设为允许，再刷新网页。如果 Zoom、Teams 或 Meet 正在使用麦克风，请先关掉。语音识别需要 Chrome 或 Edge，也需要网络；不方便时直接打字回答即可。"
+   ],
+   [
+    "题目朗读的声音很像机器人？",
+    "用 Microsoft Edge 打开网页，在 Voice 选有 ★ 的声音（例如 HsiaoChen、HsiaoYu），会自然很多。若显示“no Chinese voice found”，代表这台设备没有中文语音，可以不勾朗读。"
+   ],
+   [
+    "“Measured speed: pending”是什么意思？",
+    "目前的分级依主题、用词和长度判断；实际语速要等逐字稿分析后才会填入。"
+   ],
+   [
+    "观看记录和年级会保存吗？",
+    "会，存在这台设备的浏览器里。换设备、换浏览器或清除浏览数据后会重新开始。"
+   ],
+   [
+    "多久更新一次？",
+    "每天早上自动挑选新的故事，上方“Updated”显示最后更新日期。"
+   ]
+  ],
+  "footOpen": "打开每日中文故事屋 ↗"
+ },
+ "en": {
+  "title": "Daily Chinese Story Time: Guide",
+  "h1": "Daily Chinese Story Time",
+  "heroP": "Every day, one Chinese story video is picked for each grade from kindergarten to grade 9, with the right length, speaking speed and topic. Open the page, tap a grade and press play. Afterwards, three short questions help children recall the story and share their own ideas.",
+  "open": "Open the tool ↗",
+  "seeSteps": "How to use it",
+  "back": "← Back to the toolbox",
+  "vidNote": "Demo video (about 1 min 14 s, no sound, with on-screen captions in Chinese): choosing a grade, setting the speed and subtitles, then answering the questions and earning stars.",
+  "nav": [
+   "What it is",
+   "Four levels",
+   "Features",
+   "Steps",
+   "In class",
+   "FAQ"
+  ],
+  "aboutH": "One page that answers “What should my child watch today?”",
+  "aboutLead": "There are lots of Chinese story videos online, but finding one at the right level, not too fast and with suitable content takes time. Daily Chinese Story Time updates itself every morning with one pick for each of four grade levels. No searching and no sign-up: just open it and play.",
+  "who": [
+   [
+    "Parents",
+    "Open it at bedtime or on the commute, choose your child's grade and press play. Parents who don't speak Chinese can turn on English subtitles and watch together."
+   ],
+   [
+    "Teachers",
+    "Use it as a warm-up, listening practice or homework. Slow the video down, turn on bilingual subtitles, and discuss the three questions as a class."
+   ],
+   [
+    "Students",
+    "Watch and answer on your own: type or speak your answer in Chinese into the microphone, get a hint if you're wrong, and earn stars at the end."
+   ]
+  ],
+  "lvH": "Four levels, easy to tell apart",
+  "lvLead": "Levels are based on topic, vocabulary and video length, with a target speaking speed in Chinese characters per minute. Videos at adult speed (over 180 characters per minute) are not included. Measured speeds will be added after transcript analysis; for now the page shows “Measured speed: pending”.",
+  "unit": "characters / min",
+  "lv": [
+   [
+    "Kindergarten",
+    "Picture-book animations, daily habits, feelings",
+    "3–10 min",
+    "Gentle voice, frequent pauses"
+   ],
+   [
+    "Grades 1–3",
+    "Aesop's fables, simple idiom stories, fairy tales",
+    "3–12 min",
+    "Short sentences, simple plots"
+   ],
+   [
+    "Grades 4–6",
+    "Fables, idiom origins, historical figures",
+    "5–15 min",
+    "Richer vocabulary"
+   ],
+   [
+    "Grades 7–9",
+    "Idiom sources, classic fables, history",
+    "5–20 min",
+    "Faster speech, some classical Chinese"
+   ]
+  ],
+  "fH": "Features",
+  "fLead": "All screenshots are from the real tool. The page interface is in English; button labels are shown as they appear.",
+  "alt": " (screenshot)",
+  "f": [
+   [
+    "Home",
+    "Choose a grade: four tabs, one tap",
+    "The four tabs at the top are the four grade levels, each labelled with its target speed. Tap one to switch to today's story for that grade; the page's main colour changes with it.",
+    [
+     "The page remembers the last grade you chose, so it opens on the same level next time.",
+     "Today's date and the “Updated” date are shown at the top."
+    ]
+   ],
+   [
+    "Speed",
+    "Speed: 0.5x to 1.5x",
+    "<kbd>Speed<\/kbd> under the video has five settings: 0.5x, 0.75x, 1x, 1.25x and 1.5x. For beginners and young children, try 0.75x, then go back to 1x once they can follow.",
+    [
+     "You can change it while the video is playing.",
+     "Speed only affects the video, not the spoken questions."
+    ]
+   ],
+   [
+    "Subtitles",
+    "Subtitles: Chinese, English or both",
+    "<kbd>Off<\/kbd> hides them, <kbd>Chinese<\/kbd> is the default, <kbd>English<\/kbd> shows English, and <kbd>Both<\/kbd> shows Chinese and English together. After you press play, a small note below tells you which subtitles this video has.",
+    [
+     "Subtitles come from, in order: subtitle files prepared by the site (Chinese and English, most accurate) → the YouTube video's own subtitles → live subtitles.",
+     "If a video only has Chinese subtitles, choosing English uses YouTube's automatic translation.",
+     "YouTube can only show one language at a time; for Chinese and English together, turn on “Live subtitles”."
+    ]
+   ],
+   [
+    "Live subtitles & full screen",
+    "No subtitles? Make them live with “Live subtitles”",
+    "Press <kbd>🎙 Live subtitles<\/kbd> and the page listens to the video through the microphone, turns the speech into Chinese subtitles in real time, then translates them into English. In <kbd>⛶ Full screen<\/kbd> the subtitles stay on screen.",
+    [
+     "Play the sound through speakers, not headphones, so the microphone can hear the video.",
+     "Requires Google Chrome or Microsoft Edge, with microphone access allowed.",
+     "English translation uses the browser's built-in translator first, and an online translator if that isn't available."
+    ]
+   ],
+   [
+    "Video info & buttons",
+    "After a video: mark it, swap it, answer questions",
+    "Below the video you'll find the title, channel, grade and topic tags, plus a one-line summary so adults know what it's about.",
+    [
+     "<kbd>✓ Finished<\/kbd>: marks the video as watched; the button turns green (“Watched”) and the questions start.",
+     "<kbd>↻ Another video<\/kbd>: switches to another story at the same grade.",
+     "<kbd>💬 Answer questions<\/kbd>: goes straight to the questions.",
+     "<kbd>Open on YouTube ↗<\/kbd>: watch it on YouTube."
+    ]
+   ],
+   [
+    "Recent stories",
+    "Missed one? Catch up on the last 7 days",
+    "The right-hand column lists this grade's stories from the past seven days; tap a thumbnail to switch. Stories you've seen are marked “✓ Watched”, so you can see which ones are left.",
+    [
+     "Viewing history is saved in this device's browser. On another computer, or after clearing browsing data, it starts fresh."
+    ]
+   ],
+   [
+    "Questions",
+    "Three questions: type or say your answer",
+    "When the video ends, “Great watching! Now answer 3 questions” appears. Each story has three questions: the first two check the story, and the last is an open question with no single right answer.",
+    [
+     "Type in the box and press <kbd>Send<\/kbd>, or press 🎤 and say your answer in Chinese; it sends automatically when you finish.",
+     "Press 🔊 to hear the question again.",
+     "Tick “Read questions and replies aloud” to hear questions and feedback read out. Choose a voice under Voice and press Preview to test it."
+    ]
+   ],
+   [
+    "Hints",
+    "Wrong answers get a hint, not a penalty",
+    "If a story question is answered wrongly, the child first gets a small hint to think again. If the second try is still wrong, the answer is given with encouragement to remember it next time.",
+    [
+     "An answer counts as correct if it contains the key word, e.g. “葡萄” or “一串葡萄”.",
+     "Stars are only given for correct answers on the first try."
+    ]
+   ],
+   [
+    "Open question",
+    "Share an idea, get praise",
+    "The last question asks about the child's own experience or feelings. Any idea gets praise, along with “the teacher's idea” as an example; if the answer is very short, the child is asked to say a little more.",
+    []
+   ],
+   [
+    "Star score",
+    "See your score, then try again",
+    "After three questions, press <kbd>See results →<\/kbd> to see how many stars you earned and a word of encouragement. Press <kbd>↻ Try again<\/kbd> to answer again.",
+    [
+     "All correct: “全部答對，你是故事小達人！” (All correct, you're a story star!)"
+    ]
+   ],
+   [
+    "Grading criteria",
+    "Bottom of the page: the levels table",
+    "Open “Grading criteria” to see each level's speaking speed, style, topics and video length, so parents and teachers can decide where a child should start.",
+    [
+     "New videos are picked automatically every morning."
+    ]
+   ]
+  ],
+  "sH": "Six steps, from opening the page to the last question",
+  "sLead": "Follow these once the first time; after that the page remembers the grade your child chose.",
+  "s": [
+   [
+    "Open the page",
+    "Open the tool link in Chrome or Edge, on a phone, tablet or computer."
+   ],
+   [
+    "Choose a grade",
+    "Tap a grade tab at the top to see today's story."
+   ],
+   [
+    "Adjust settings",
+    "Choose a speed and subtitles. For beginners: 0.75x with Chinese or both subtitles."
+   ],
+   [
+    "Press play",
+    "Tap the play button in the middle of the video. Don't like this one? Press “Another video”."
+   ],
+   [
+    "Answer questions",
+    "Three questions appear when the video ends; type or use the microphone."
+   ],
+   [
+    "Collect stars",
+    "Press “See results” to see your score, or “Try again” to practise more."
+   ]
+  ],
+  "tH": "Ideas for the classroom",
+  "tLead": "A few common ways to use it; adjust to your class's level.",
+  "t": [
+   [
+    "5-minute warm-up",
+    "Project today's story at 0.75x with Chinese subtitles, then answer the first two questions together."
+   ],
+   [
+    "Listening practice",
+    "Watch once with subtitles off, then again with Chinese subtitles, and compare how much students understood."
+   ],
+   [
+    "Open-question discussion",
+    "Use the third question for group discussion, have each group share, then compare with “the teacher's idea”."
+   ],
+   [
+    "Homework",
+    "Have students watch the day's story at home and answer the questions, then share their stars the next day."
+   ],
+   [
+    "Level-up challenge",
+    "Stronger students can try the next grade's story, or turn the speed up to 1.25x."
+   ],
+   [
+    "Link for parents",
+    "Send the link to the parents' group and remind them to pick their child's grade. No sign-up needed."
+   ]
+  ],
+  "qH": "FAQ",
+  "qLead": "When something goes wrong, the small “Press play to check…” line on the page usually explains why.",
+  "q": [
+   [
+    "The video won't play, or shows “error 153”?",
+    "If you saved the page as a file and opened it directly, YouTube refuses to play. Open the page from its web address."
+   ],
+   [
+    "It says “The owner doesn't allow this video on other websites”?",
+    "The uploader doesn't allow this video to be embedded on other sites. Press “Open on YouTube ↗” to watch it there, or “Another video” for a different one."
+   ],
+   [
+    "I chose “Both” but only see Chinese subtitles?",
+    "YouTube subtitles can only show one language at a time. For Chinese and English together, press “🎙 Live subtitles”, or wait for videos with the site's own subtitle files."
+   ],
+   [
+    "The microphone doesn't work?",
+    "Click the lock icon at the left of the address bar, set Microphone to Allow, and reload the page. If Zoom, Teams or Meet is using the microphone, close it first. Speech recognition needs Chrome or Edge and an internet connection; if it's not convenient, just type the answer."
+   ],
+   [
+    "The question voice sounds robotic?",
+    "Open the page in Microsoft Edge and pick a voice marked ★ under Voice (e.g. HsiaoChen, HsiaoYu); it sounds much more natural. “no Chinese voice found” means this device has no Chinese voice, so you can leave read-aloud off."
+   ],
+   [
+    "What does “Measured speed: pending” mean?",
+    "Levels are currently judged by topic, vocabulary and length; the actual speaking speed will be filled in after transcript analysis."
+   ],
+   [
+    "Are viewing history and grade saved?",
+    "Yes, in this device's browser. On another device or browser, or after clearing browsing data, it starts fresh."
+   ],
+   [
+    "How often is it updated?",
+    "New stories are picked automatically every morning; “Updated” at the top shows the last update date."
+   ]
+  ],
+  "footOpen": "Open Daily Chinese Story Time ↗"
+ },
+ "th": {
+  "title": "บ้านนิทานจีนรายวัน: คู่มือการใช้งาน",
+  "h1": "บ้านนิทานจีนรายวัน",
+  "heroP": "ทุกวันจะคัดวิดีโอนิทานภาษาจีนให้เด็กตั้งแต่อนุบาลถึงมัธยมต้น ระดับละหนึ่งเรื่อง โดยเลือกความยาว ความเร็วในการพูด และหัวข้อให้เหมาะสม เปิดหน้าเว็บ แตะเลือกระดับชั้น แล้วกดดูได้เลย ดูจบแล้วมีคำถามสั้น ๆ 3 ข้อ ช่วยให้เด็กทบทวนเรื่องและเล่าความคิดของตัวเอง",
+  "open": "เปิดเครื่องมือ ↗",
+  "seeSteps": "ดูขั้นตอนการใช้",
+  "back": "← กลับไปที่กล่องเครื่องมือ",
+  "vidNote": "วิดีโอสาธิต (ประมาณ 1 นาที 14 วินาที ไม่มีเสียง มีคำอธิบายบนจอเป็นภาษาจีน): ตั้งแต่เลือกระดับชั้น ปรับความเร็ว เปลี่ยนคำบรรยาย จนถึงตอบคำถามและได้ดาว",
+  "nav": [
+   "คืออะไร",
+   "4 ระดับ",
+   "ฟังก์ชัน",
+   "ขั้นตอน",
+   "ใช้ในห้องเรียน",
+   "คำถามที่พบบ่อย"
+  ],
+  "aboutH": "หน้าเว็บเดียว ตอบคำถาม “วันนี้จะให้ลูกดูอะไรดี”",
+  "aboutLead": "วิดีโอนิทานภาษาจีนบนอินเทอร์เน็ตมีมาก แต่การหาเรื่องที่ระดับพอดี พูดไม่เร็วเกินไป และเนื้อหาเหมาะสมนั้นไม่ง่าย บ้านนิทานจีนรายวันอัปเดตเองทุกเช้า แนะนำระดับชั้นละหนึ่งเรื่อง ไม่ต้องค้นหา ไม่ต้องสมัครสมาชิก เปิดแล้วเล่นได้ทันที",
+  "who": [
+   [
+    "ผู้ปกครอง",
+    "เปิดก่อนนอนหรือระหว่างเดินทาง เลือกระดับชั้นของลูกแล้วกดเล่น ผู้ปกครองที่ไม่รู้ภาษาจีนก็เปิดคำบรรยายภาษาอังกฤษดูไปด้วยกันได้"
+   ],
+   [
+    "ครู",
+    "ใช้อุ่นเครื่องก่อนเรียน ฝึกฟัง หรือเป็นการบ้าน ปรับวิดีโอให้ช้าลงได้ เปิดคำบรรยายสองภาษาได้ และนำคำถาม 3 ข้อมาอภิปรายกันทั้งห้อง"
+   ],
+   [
+    "นักเรียน",
+    "ดูเองและตอบเอง: พิมพ์หรือพูดภาษาจีนใส่ไมโครโฟน ตอบผิดมีคำใบ้ ตอบครบได้ดาว"
+   ]
+  ],
+  "lvH": "4 ระดับ ดูความยากได้ในพริบตา",
+  "lvLead": "แบ่งระดับตามหัวข้อ คำศัพท์ และความยาววิดีโอ และระบุความเร็วเป้าหมายเป็นจำนวนตัวอักษรจีนต่อนาที ไม่รวมวิดีโอที่พูดเร็วระดับผู้ใหญ่ (เกิน 180 ตัวอักษรต่อนาที) ความเร็วที่วัดจริงจะเพิ่มหลังวิเคราะห์บทถอดความ ตอนนี้หน้าเว็บแสดงว่า “Measured speed: pending”",
+  "unit": "ตัวอักษร / นาที",
+  "lv": [
+   [
+    "อนุบาล",
+    "แอนิเมชันหนังสือภาพ นิสัยในชีวิตประจำวัน อารมณ์",
+    "3–10 นาที",
+    "เสียงนุ่มนวล หยุดเว้นบ่อย"
+   ],
+   [
+    "ประถม 1–3",
+    "นิทานอีสป นิทานสำนวนจีนง่าย ๆ เทพนิยาย",
+    "3–12 นาที",
+    "ประโยคสั้น เนื้อเรื่องง่าย"
+   ],
+   [
+    "ประถม 4–6",
+    "นิทานสอนใจ ที่มาของสำนวนจีน บุคคลในประวัติศาสตร์",
+    "5–15 นาที",
+    "คำศัพท์หลากหลายขึ้น"
+   ],
+   [
+    "มัธยมต้น (เกรด 7–9)",
+    "ที่มาของสำนวน นิทานคลาสสิก ประวัติศาสตร์",
+    "5–20 นาที",
+    "พูดเร็วขึ้น มีภาษาจีนโบราณบ้าง"
+   ]
+  ],
+  "fH": "ฟังก์ชันต่าง ๆ",
+  "fLead": "ภาพหน้าจอทั้งหมดมาจากการใช้งานจริง หน้าเว็บเป็นภาษาอังกฤษ ชื่อปุ่มจะเขียนตามที่ปรากฏบนหน้าจอ",
+  "alt": " (ภาพหน้าจอ)",
+  "f": [
+   [
+    "หน้าแรก",
+    "เลือกระดับชั้น: 4 แท็บ แตะครั้งเดียว",
+    "แท็บ 4 แท็บด้านบนคือ 4 ระดับชั้น แต่ละแท็บระบุความเร็วเป้าหมาย แตะเพื่อเปลี่ยนเป็นนิทานของวันนี้ในระดับนั้น และสีหลักของหน้าเว็บจะเปลี่ยนตามด้วย",
+    [
+     "หน้าเว็บจำระดับชั้นที่เลือกครั้งล่าสุด ครั้งต่อไปจะเปิดที่ระดับเดิม",
+     "ด้านบนแสดงวันที่วันนี้และวันที่อัปเดตล่าสุด (“Updated”)"
+    ]
+   ],
+   [
+    "ความเร็ว Speed",
+    "ความเร็ว: 0.5x ถึง 1.5x",
+    "ปุ่ม <kbd>Speed<\/kbd> ใต้วิดีโอมี 5 ระดับ: 0.5x, 0.75x, 1x, 1.25x และ 1.5x สำหรับผู้เริ่มเรียนหรือเด็กเล็ก แนะนำ 0.75x เมื่อฟังเข้าใจแล้วค่อยกลับไปที่ 1x",
+    [
+     "เปลี่ยนได้ระหว่างที่วิดีโอกำลังเล่น",
+     "ความเร็วมีผลกับวิดีโอเท่านั้น ไม่เปลี่ยนเสียงอ่านคำถาม"
+    ]
+   ],
+   [
+    "คำบรรยาย Subtitles",
+    "คำบรรยาย: จีน อังกฤษ หรือสองภาษา",
+    "<kbd>Off<\/kbd> ปิด, <kbd>Chinese<\/kbd> ภาษาจีน (ค่าเริ่มต้น), <kbd>English<\/kbd> ภาษาอังกฤษ, <kbd>Both<\/kbd> แสดงจีนและอังกฤษพร้อมกัน หลังกดเล่น ข้อความเล็ก ๆ ด้านล่างจะบอกว่าวิดีโอนี้มีคำบรรยายแบบใดบ้าง",
+    [
+     "ลำดับแหล่งคำบรรยาย: ไฟล์คำบรรยายที่เว็บเตรียมไว้ (มีทั้งจีนและอังกฤษ แม่นยำที่สุด) → คำบรรยายของวิดีโอ YouTube เอง → คำบรรยายสด",
+     "ถ้าวิดีโอมีแต่คำบรรยายภาษาจีน การเลือก English จะใช้คำแปลอัตโนมัติของ YouTube",
+     "YouTube แสดงคำบรรยายได้ทีละภาษา ถ้าต้องการจีนและอังกฤษพร้อมกัน ให้เปิด “Live subtitles”"
+    ]
+   ],
+   [
+    "คำบรรยายสดและเต็มจอ",
+    "ไม่มีคำบรรยาย? สร้างสดด้วย “Live subtitles”",
+    "กด <kbd>🎙 Live subtitles<\/kbd> หน้าเว็บจะใช้ไมโครโฟนฟังเสียงวิดีโอ แปลงเป็นคำบรรยายภาษาจีนแบบเรียลไทม์ แล้วแปลเป็นภาษาอังกฤษ เมื่อกด <kbd>⛶ Full screen<\/kbd> คำบรรยายยังคงอยู่บนจอ",
+    [
+     "เปิดเสียงผ่านลำโพง อย่าใส่หูฟัง ไมโครโฟนจึงจะได้ยินเสียงวิดีโอ",
+     "ต้องใช้ Google Chrome หรือ Microsoft Edge และอนุญาตให้ใช้ไมโครโฟน",
+     "การแปลภาษาอังกฤษจะใช้ตัวแปลในเบราว์เซอร์ก่อน ถ้าไม่มีจะใช้ตัวแปลออนไลน์แทน"
+    ]
+   ],
+   [
+    "ข้อมูลวิดีโอและปุ่ม",
+    "ดูจบหนึ่งเรื่อง: ทำเครื่องหมาย เปลี่ยนเรื่อง ไปตอบคำถาม",
+    "ใต้วิดีโอมีชื่อเรื่อง ช่อง ป้ายระดับชั้นและหัวข้อ และเรื่องย่อหนึ่งประโยค ให้ผู้ใหญ่รู้เนื้อหาก่อน",
+    [
+     "<kbd>✓ Finished<\/kbd>: ทำเครื่องหมายว่าดูจบแล้ว ปุ่มจะเปลี่ยนเป็นสีเขียว “Watched” และเริ่มคำถามอัตโนมัติ",
+     "<kbd>↻ Another video<\/kbd>: เปลี่ยนเป็นนิทานเรื่องอื่นในระดับเดียวกัน",
+     "<kbd>💬 Answer questions<\/kbd>: ไปตอบคำถามทันที",
+     "<kbd>Open on YouTube ↗<\/kbd>: ไปดูบน YouTube"
+    ]
+   ],
+   [
+    "นิทานล่าสุด Recent stories",
+    "พลาดไป? ย้อนดู 7 วันล่าสุด",
+    "คอลัมน์ด้านขวาแสดงนิทานของระดับนี้ในช่วง 7 วันที่ผ่านมา แตะภาพย่อเพื่อเปลี่ยนเรื่อง เรื่องที่ดูแล้วจะมีเครื่องหมาย “✓ Watched” ทำให้รู้ว่าเรื่องไหนยังไม่ได้ดู",
+    [
+     "ประวัติการดูเก็บไว้ในเบราว์เซอร์ของอุปกรณ์นี้ ถ้าเปลี่ยนคอมพิวเตอร์หรือล้างข้อมูลการท่องเว็บ จะเริ่มใหม่"
+    ]
+   ],
+   [
+    "ตอบคำถามหลังดู",
+    "คำถาม 3 ข้อ: พิมพ์หรือพูดตอบ",
+    "เมื่อวิดีโอจบ จะขึ้นข้อความ “Great watching! Now answer 3 questions” นิทานแต่ละเรื่องมี 3 ข้อ: สองข้อแรกถามเนื้อเรื่อง ข้อสุดท้ายเป็นคำถามปลายเปิดที่ไม่มีคำตอบตายตัว",
+    [
+     "พิมพ์ในช่องแล้วกด <kbd>Send<\/kbd> หรือกด 🎤 แล้วพูดคำตอบเป็นภาษาจีน พูดจบจะส่งให้อัตโนมัติ",
+     "กด 🔊 เพื่อฟังคำถามอีกครั้ง",
+     "ติ๊ก “Read questions and replies aloud” เพื่อให้อ่านคำถามและคำตอบกลับออกเสียง เลือกเสียงได้ที่ Voice และกด Preview เพื่อลองฟัง"
+    ]
+   ],
+   [
+    "ตอบผิดมีคำใบ้",
+    "ตอบผิดไม่หักคะแนน ให้คำใบ้ก่อน",
+    "ถ้าตอบคำถามเนื้อเรื่องผิด ระบบจะให้คำใบ้เล็ก ๆ ให้เด็กคิดอีกครั้ง ถ้าครั้งที่สองยังผิด จะบอกคำตอบและให้กำลังใจให้จำไว้ครั้งหน้า",
+    [
+     "ถ้าคำตอบมีคำสำคัญอยู่ก็นับว่าถูก เช่น “葡萄” หรือ “一串葡萄” ก็ได้ทั้งคู่",
+     "จะได้ดาวเฉพาะเมื่อตอบถูกตั้งแต่ครั้งแรก"
+    ]
+   ],
+   [
+    "คำถามปลายเปิด",
+    "เล่าความคิด ได้คำชม",
+    "ข้อสุดท้ายถามถึงประสบการณ์หรือความรู้สึกของเด็กเอง ขอเพียงเล่าความคิดได้บ้างก็จะได้รับคำชม พร้อม “ความคิดของครู” เป็นตัวอย่าง ถ้าตอบสั้นเกินไปจะชวนให้เล่าเพิ่มอีกนิด",
+    []
+   ],
+   [
+    "คะแนนดาว",
+    "ตอบครบแล้วดูคะแนน ลองใหม่ได้",
+    "เมื่อตอบครบ 3 ข้อ กด <kbd>See results →<\/kbd> หน้าจอจะแสดงจำนวนดาวที่ได้และคำให้กำลังใจ กด <kbd>↻ Try again<\/kbd> เพื่อตอบใหม่",
+    [
+     "ถูกทุกข้อ: “全部答對，你是故事小達人！” (ถูกหมดเลย หนูเป็นยอดนักฟังนิทาน!)"
+    ]
+   ],
+   [
+    "เกณฑ์ระดับ Grading criteria",
+    "ด้านล่างสุดของหน้า: ตารางเกณฑ์ระดับ",
+    "เปิด “Grading criteria” เพื่อดูความเร็ว ลักษณะการพูด หัวข้อ และความยาววิดีโอของแต่ละระดับ ผู้ปกครองและครูใช้ตัดสินได้ว่าเด็กควรเริ่มที่ระดับไหน",
+    [
+     "วิดีโอใหม่ถูกคัดเลือกและอัปเดตอัตโนมัติทุกเช้า"
+    ]
+   ]
+  ],
+  "sH": "6 ขั้นตอน ตั้งแต่เปิดเว็บจนตอบคำถามครบ",
+  "sLead": "ครั้งแรกทำตามนี้หนึ่งรอบ หลังจากนั้นหน้าเว็บจะจำระดับชั้นที่เด็กเลือกไว้",
+  "s": [
+   [
+    "เปิดหน้าเว็บ",
+    "เปิดลิงก์เครื่องมือด้วย Chrome หรือ Edge ใช้ได้ทั้งโทรศัพท์ แท็บเล็ต และคอมพิวเตอร์"
+   ],
+   [
+    "เลือกระดับชั้น",
+    "แตะแท็บระดับชั้นด้านบนเพื่อดูนิทานที่แนะนำวันนี้"
+   ],
+   [
+    "ปรับการตั้งค่า",
+    "เลือกความเร็วและคำบรรยาย ผู้เริ่มเรียนแนะนำ 0.75x กับคำบรรยายจีนหรือสองภาษา"
+   ],
+   [
+    "กดเล่น",
+    "แตะปุ่มเล่นกลางวิดีโอ ถ้าไม่อยากดูเรื่องนี้ กด “Another video”"
+   ],
+   [
+    "ตอบคำถาม",
+    "ดูจบแล้วจะมีคำถาม 3 ข้อขึ้นมาเอง ตอบด้วยการพิมพ์หรือไมโครโฟน"
+   ],
+   [
+    "ดูดาว",
+    "กด “See results” เพื่อดูคะแนน อยากฝึกอีกกด “Try again”"
+   ]
+  ],
+  "tH": "ไอเดียการใช้ในห้องเรียน",
+  "tLead": "วิธีใช้ที่พบบ่อย ปรับได้ตามระดับของห้องเรียน",
+  "t": [
+   [
+    "อุ่นเครื่อง 5 นาที",
+    "ฉายนิทานของวันนี้ที่ 0.75x พร้อมคำบรรยายภาษาจีน ดูจบแล้วตอบสองข้อแรกพร้อมกันทั้งห้อง"
+   ],
+   [
+    "ฝึกฟัง",
+    "รอบแรกปิดคำบรรยายฟังก่อน รอบสองเปิดคำบรรยายภาษาจีน แล้วเทียบว่าเข้าใจเพิ่มขึ้นแค่ไหน"
+   ],
+   [
+    "อภิปรายคำถามปลายเปิด",
+    "ใช้ข้อที่สามเป็นคำถามอภิปรายกลุ่ม ให้แต่ละกลุ่มแบ่งปัน แล้วเทียบกับ “ความคิดของครู”"
+   ],
+   [
+    "การบ้าน",
+    "ให้นักเรียนกลับไปดูนิทานของวันนั้นและตอบคำถามเอง วันรุ่งขึ้นมาเล่าว่าได้กี่ดาว"
+   ],
+   [
+    "ท้าทายข้ามระดับ",
+    "นักเรียนที่เก่งลองดูนิทานระดับสูงขึ้นหนึ่งขั้น หรือปรับความเร็วเป็น 1.25x"
+   ],
+   [
+    "ลิงก์สำหรับผู้ปกครอง",
+    "ส่งลิงก์ในกลุ่มผู้ปกครอง บอกให้เลือกระดับชั้นของลูกก็พอ ไม่ต้องสมัครสมาชิก"
+   ]
+  ],
+  "qH": "คำถามที่พบบ่อย",
+  "qLead": "เมื่อมีปัญหา ข้อความเล็ก ๆ “Press play to check…” บนหน้าเว็บมักจะบอกสาเหตุ",
+  "q": [
+   [
+    "วิดีโอเล่นไม่ได้ หรือขึ้น “error 153”?",
+    "ถ้าบันทึกหน้าเว็บเป็นไฟล์แล้วเปิดโดยตรง YouTube จะไม่ยอมเล่น กรุณาเปิดหน้าเว็บจากลิงก์"
+   ],
+   [
+    "ขึ้นข้อความ “The owner doesn't allow this video on other websites”?",
+    "ผู้อัปโหลดวิดีโอนี้ไม่อนุญาตให้ฝังในเว็บไซต์อื่น กด “Open on YouTube ↗” เพื่อดูบน YouTube หรือกด “Another video” เพื่อเปลี่ยนเรื่อง"
+   ],
+   [
+    "เลือก “Both” แล้วแต่เห็นแค่คำบรรยายจีน?",
+    "คำบรรยายของ YouTube แสดงได้ทีละภาษา ถ้าต้องการจีนและอังกฤษพร้อมกัน กด “🎙 Live subtitles” หรือรอวิดีโอที่เว็บมีไฟล์คำบรรยายให้"
+   ],
+   [
+    "ไมโครโฟนใช้ไม่ได้?",
+    "คลิกไอคอนแม่กุญแจทางซ้ายของแถบที่อยู่ ตั้งค่า “ไมโครโฟน” เป็นอนุญาต แล้วรีเฟรชหน้าเว็บ ถ้า Zoom, Teams หรือ Meet กำลังใช้ไมโครโฟนอยู่ ให้ปิดก่อน การรู้จำเสียงต้องใช้ Chrome หรือ Edge และต้องต่ออินเทอร์เน็ต ถ้าไม่สะดวกก็พิมพ์ตอบได้เลย"
+   ],
+   [
+    "เสียงอ่านคำถามเหมือนหุ่นยนต์?",
+    "เปิดหน้าเว็บด้วย Microsoft Edge แล้วเลือกเสียงที่มี ★ ใน Voice (เช่น HsiaoChen, HsiaoYu) จะฟังเป็นธรรมชาติขึ้นมาก ถ้าขึ้น “no Chinese voice found” แปลว่าอุปกรณ์นี้ไม่มีเสียงภาษาจีน ไม่ต้องติ๊กอ่านออกเสียงก็ได้"
+   ],
+   [
+    "“Measured speed: pending” หมายความว่าอะไร?",
+    "ตอนนี้แบ่งระดับตามหัวข้อ คำศัพท์ และความยาว ความเร็วพูดจริงจะใส่หลังวิเคราะห์บทถอดความแล้ว"
+   ],
+   [
+    "ประวัติการดูและระดับชั้นถูกบันทึกไหม?",
+    "บันทึก โดยเก็บในเบราว์เซอร์ของอุปกรณ์นี้ ถ้าเปลี่ยนอุปกรณ์ เปลี่ยนเบราว์เซอร์ หรือล้างข้อมูลการท่องเว็บ จะเริ่มใหม่"
+   ],
+   [
+    "อัปเดตบ่อยแค่ไหน?",
+    "คัดนิทานใหม่อัตโนมัติทุกเช้า “Updated” ด้านบนแสดงวันที่อัปเดตล่าสุด"
+   ]
+  ],
+  "footOpen": "เปิดบ้านนิทานจีนรายวัน ↗"
+ }
+};
+const LANGS = Object.keys(DATA);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LVC = ['var(--k)','var(--p1)','var(--p2)','var(--m)'];
+const LVR = ['100–120','120–140','120–140','140–180'];
+const LVE = ['Kindergarten','Grades 1–3','Grades 4–6','Grades 7–9'];
+const IMG = ['01_home','05_speed','06_subs','07_play','09_buttons','11_recent','13_type','14_hint','17_q3','18_result','19_rules'];
+const SEC = ['about','levels','features','steps','class','faq'];
+
+function pickLang(){
+  const q = new URLSearchParams(location.search).get('lang');
+  if (LANGS.includes(q)) return q;
+  try { const s = localStorage.getItem('ctt-lang'); if (LANGS.includes(s)) return s; } catch(e){}
+  for (const l of (navigator.languages || [navigator.language || ''])) {
+    const v = l.toLowerCase();
+    if (/^zh-(tw|hk|mo|hant)/.test(v)) return 'zh-Hant';
+    if (v.startsWith('zh')) return 'zh-Hans';
+    if (v.startsWith('th')) return 'th';
+    if (v.startsWith('en')) return 'en';
+  }
+  return 'zh-Hant';
+}
+
+function render(lang){
+  const d = DATA[lang];
+  document.documentElement.lang = lang;
+  document.title = d.title;
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = d[el.dataset.t]; });
+  document.getElementById('nav').innerHTML = d.nav.map((n,i) => `<a href="#${SEC[i]}">${esc(n)}</a>`).join('');
+  document.getElementById('who').innerHTML = d.who.map(([h,p]) => `<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+  document.getElementById('lv').innerHTML = d.lv.map(([n,t,l,s],i) => `<div style="--c:${LVC[i]}"><h3>${esc(n)}</h3>${lang==='en'?'':`<div class="t">${LVE[i]}</div>`}
+    <p class="r">${LVR[i]}</p><div class="u">${esc(d.unit)}</div><p>${esc(t)}</p><p class="t">${esc(l)}・${esc(s)}</p></div>`).join('');
+  document.getElementById('feat').innerHTML = d.f.map(([tag,h,p,li],i) => `<div class="f">
+    <div class="pic"><img src="img/${IMG[i]}.jpg" alt="${esc(h + d.alt)}" loading="lazy" width="800" height="481"></div>
+    <div><span class="tag">${esc(tag)}</span><h3>${esc(h)}</h3><p>${p}</p>${li.length ? '<ul>' + li.map(x => `<li>${x}</li>`).join('') + '</ul>' : ''}</div>
+  </div>`).join('');
+  document.getElementById('steps-list').innerHTML = d.s.map(([b,s]) => `<li><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join('');
+  document.getElementById('tips').innerHTML = d.t.map(([b,s]) => `<li><b>${esc(b)}</b>${esc(s)}</li>`).join('');
+  document.getElementById('faq-list').innerHTML = d.q.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+  document.querySelectorAll('.lang').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  try { localStorage.setItem('ctt-lang', lang); } catch(e){}
+}
+
+document.querySelectorAll('.lang').forEach(b => b.addEventListener('click', () => render(b.dataset.lang)));
+render(pickLang());
+}
+</script>
+</body>
+</html>

@@ -171,10 +171,22 @@
     padding:2px 10px;border-radius:4px 8px 3px 7px;margin-bottom:6px}
   .card h3{margin:0 0 6px;font-family:var(--hand);font-size:23px;line-height:1.25}
   .card p{margin:0 0 16px;color:var(--muted);font-size:14px;flex:1}
-  .card .go{align-self:flex-start;font-size:14px;font-weight:700;color:#fff6e6;background:var(--accent);
+  .card .acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .card .go{text-decoration:none;font-size:14px;font-weight:700;color:#fff6e6;background:var(--accent);
     border:2px solid var(--ink);border-radius:10px 7px 11px 6px;padding:4px 14px;
     box-shadow:0 4px 0 var(--accent-dark),0 4px 0 2px var(--ink)}
   .card.soon{filter:grayscale(.7);opacity:.7;pointer-events:none}
+  /* 整張卡片都能點：.go 的連結範圍蓋住整張卡 */
+  .card{cursor:pointer}
+  .card .go::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
+  .card .go:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  /* 工具介紹按鈕（疊在卡片連結上面） */
+  .card .guide{position:relative;z-index:2;font-size:14px;font-weight:700;text-decoration:none;color:var(--ink);
+    background:#fff6e6;border:2px solid var(--ink);border-radius:7px 10px 6px 11px;padding:4px 12px;
+    box-shadow:0 4px 0 var(--edge),0 4px 0 2px var(--ink);transition:transform .12s, box-shadow .12s}
+  .card .guide:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--edge),0 6px 0 2px var(--ink)}
+  .card .guide:active{transform:translateY(4px);box-shadow:0 0 0 var(--edge),0 0 0 2px var(--ink)}
+  .card .guide:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
   .card.soon .go{background:var(--edge);box-shadow:0 4px 0 #a8946e,0 4px 0 2px var(--ink)}
 
   /* ── 許願池 ───────────────────────── */
@@ -360,7 +372,7 @@
 
   <main class="grid" id="grid">
     <!-- 藍紅生詞對抗賽 -->
-    <a class="card" data-k="game vocab" href="/tools/vocabulary-battle/">
+    <div class="card" data-k="game vocab">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <path d="M32 90 L24 10" stroke="#2b2420" stroke-width="5" stroke-linecap="round"/>
@@ -374,11 +386,13 @@
       <span class="kind" data-i18n="k.game">課堂遊戲</span>
       <h3 data-i18n="battle.t">藍紅生詞對抗賽</h3>
       <p data-i18n="battle.d">藍隊對紅隊，用漢字、拼音、英文意思搶答生詞。可以匯入自己的詞庫。</p>
-      <span class="go" data-i18n="battle.go">開始玩 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/vocabulary-battle/" data-i18n="battle.go">開始玩 ➜</a>
+      </div>
+    </div>
 
     <!-- Shadowing -->
-    <a class="card c-indigo" data-k="speak" href="/tools/shadowing/">
+    <div class="card c-indigo" data-k="speak">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <path d="M6 16 Q6 6 16 6 L52 6 Q62 6 62 16 L62 40 Q62 50 52 50 L28 50 L14 62 L17 50 Q6 50 6 40 Z" fill="#2f5d8a" stroke="#2b2420" stroke-width="3" stroke-linejoin="round"/>
@@ -390,11 +404,13 @@
       <span class="kind" data-i18n="k.speak">口說聽力</span>
       <h3 data-i18n="shadow.t">跟著說學更快 Shadowing</h3>
       <p data-i18n="shadow.d">跟著影片一句一句說中文：自動拼音、點詞查意思、錄音對比，還能自己做課。</p>
-      <span class="go" data-i18n="shadow.go">開始練 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/shadowing/" data-i18n="shadow.go">開始練 ➜</a>
+      </div>
+    </div>
 
     <!-- Pinyin江湖行 -->
-    <a class="card c-jade" data-k="char game" href="/tools/pinyin/">
+    <div class="card c-jade" data-k="char game">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <circle cx="44" cy="52" r="34" fill="#3e8f7a" stroke="#2b2420" stroke-width="3"/>
@@ -408,11 +424,13 @@
       <span class="kind" data-i18n="k.char">漢字拼音</span>
       <h3 data-i18n="pinyin.t">Pinyin江湖行</h3>
       <p data-i18n="pinyin.d">水墨風的拼音闖關遊戲，練聲母、韻母和聲調。</p>
-      <span class="go" data-i18n="pinyin.go">去闖關 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/pinyin/" data-i18n="pinyin.go">去闖關 ➜</a>
+      </div>
+    </div>
 
     <!-- 單字跑酷 -->
-    <a class="card c-gold" data-k="game vocab" href="/tools/backpack-run/">
+    <div class="card c-gold" data-k="game vocab">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <path d="M36 22 Q36 10 50 10 Q64 10 64 22" fill="none" stroke="#2b2420" stroke-width="5"/>
@@ -425,11 +443,13 @@
       <span class="kind" data-i18n="k.game">課堂遊戲</span>
       <h3 data-i18n="run.t">單字跑酷遊戲</h3>
       <p data-i18n="run.d">三線道跑酷複習 HSK3 單字，10 關各 5 題，還有全班排行榜。</p>
-      <span class="go" data-i18n="run.go">衝刺 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/backpack-run/" data-i18n="run.go">衝刺 ➜</a>
+      </div>
+    </div>
 
     <!-- 每日中文故事屋 -->
-    <a class="card c-jade" data-k="speak" href="/tools/daily-story/">
+    <div class="card c-jade" data-k="speak">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <path d="M8 46 L50 12 L92 46 Z" fill="#d1382b" stroke="#2b2420" stroke-width="3" stroke-linejoin="round"/>
@@ -443,11 +463,14 @@
       <span class="kind" data-i18n="k.speak">口說聽力</span>
       <h3 data-i18n="story.t">每日中文故事屋</h3>
       <p data-i18n="story.d">每天依年級挑一部中文故事影片，看完回答 3 個問題。也適合推薦給家長。</p>
-      <span class="go" data-i18n="story.go">看故事 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/daily-story/" data-i18n="story.go">看故事 ➜</a>
+        <a class="guide" href="/tools/daily-story/guide/" data-i18n="guide">📖 使用說明</a>
+      </div>
+    </div>
 
     <!-- 生詞炸彈 -->
-    <a class="card" data-k="game vocab" href="/tools/vocabulary-bomb/">
+    <div class="card" data-k="game vocab">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <circle cx="44" cy="58" r="32" fill="#2b2420"/>
@@ -461,11 +484,13 @@
       <span class="kind" data-i18n="k.game">課堂遊戲</span>
       <h3 data-i18n="bomb.t">生詞炸彈 2.0</h3>
       <p data-i18n="bomb.d">小心踩到炸彈！全班一起玩的生詞複習遊戲。</p>
-      <span class="go" data-i18n="bomb.go">點火 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/vocabulary-bomb/" data-i18n="bomb.go">點火 ➜</a>
+      </div>
+    </div>
 
     <!-- 生詞接力賽 -->
-    <a class="card c-gold" data-k="game vocab" href="/tools/vocab-relay/">
+    <div class="card c-gold" data-k="game vocab">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <!-- 跑道 -->
@@ -486,11 +511,13 @@
       <span class="kind" data-i18n="k.game">課堂遊戲</span>
       <h3 data-i18n="relay.t">生詞接力賽</h3>
       <p data-i18n="relay.d">紅隊對藍隊的 400 公尺接力賽，答對就加速，還能衝刺、丟香蕉！內建 YCT 1–4 級詞彙，也能上傳自己的題庫。</p>
-      <span class="go" data-i18n="relay.go">起跑 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/vocab-relay/" data-i18n="relay.go">起跑 ➜</a>
+      </div>
+    </div>
 
     <!-- 漢字筆順 -->
-    <a class="card c-indigo" data-k="char" href="/tools/stroke-order/">
+    <div class="card c-indigo" data-k="char">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <rect x="10" y="10" width="80" height="80" fill="#fff6e6" stroke="#d1382b" stroke-width="3.5"/>
@@ -502,11 +529,13 @@
       <span class="kind" data-i18n="k.char">漢字拼音</span>
       <h3 data-i18n="stroke.t">漢字筆順（繁／簡體）</h3>
       <p data-i18n="stroke.d">看筆順動畫、跟著寫，拆解部首和部件，還有 HSK 1–4 組詞和例句。</p>
-      <span class="go" data-i18n="stroke.go">來寫字 ➜</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="/tools/stroke-order/" data-i18n="stroke.go">來寫字 ➜</a>
+      </div>
+    </div>
 
     <!-- 生詞閃卡（搬家中） -->
-    <a class="card c-gold soon" data-k="vocab" href="#" aria-disabled="true">
+    <div class="card c-gold soon" data-k="vocab">
       <svg class="art cut" viewBox="0 0 100 100" aria-hidden="true">
         <g filter="url(#layer)">
           <rect x="26" y="14" width="56" height="70" rx="8" transform="rotate(12 54 49)" fill="#e3a73a" stroke="#2b2420" stroke-width="3"/>
@@ -517,8 +546,10 @@
       <span class="kind" data-i18n="k.vocab">生詞複習</span>
       <h3 data-i18n="flash.t">生詞閃卡</h3>
       <p data-i18n="flash.d">翻轉閃卡複習生詞，自動加上拼音。</p>
-      <span class="go" data-i18n="flash.go">搬家中…</span>
-    </a>
+      <div class="acts">
+        <a class="go" href="#" tabindex="-1" aria-disabled="true" data-i18n="flash.go">搬家中…</a>
+      </div>
+    </div>
   </main>
 
   <section class="wish">
@@ -550,6 +581,7 @@
      要改翻譯，直接改這裡的文字即可。 */
   const I18N = {
     "zh-Hant": {
+      "guide":"📖 使用說明",
       "meta.title":"華語老師都AI了｜華語教學小工具",
       "meta.desc":"免費的華語教學網頁工具與課堂遊戲：生詞對抗賽、跟讀練習、拼音、筆順、閃卡等，定期新增。",
       "brand":"華語老師都AI了","brand.sub":"華語教學小工具","login":"🔒 登入（即將推出）",
@@ -569,6 +601,7 @@
       "credit":"原創：泰國 TCIS 曾老師","contact":"聯絡："
     },
     "zh-Hans": {
+      "guide":"📖 使用说明",
       "meta.title":"华语老师都AI了｜华语教学小工具",
       "meta.desc":"免费的华语教学网页工具与课堂游戏：生词对抗赛、跟读练习、拼音、笔顺、闪卡等，定期新增。",
       "brand":"华语老师都AI了","brand.sub":"华语教学小工具","login":"🔒 登录（即将推出）",
@@ -588,6 +621,7 @@
       "credit":"原创：泰国 TCIS 曾老师","contact":"联系："
     },
     "en": {
+      "guide":"📖 Guide",
       "meta.title":"Chinese Teaching Tools | Free classroom games for Chinese teachers",
       "meta.desc":"Free web tools and classroom games for teaching Chinese: vocabulary battles, shadowing, pinyin, stroke order, flashcards and more.",
       "brand":"Chinese Teachers Go AI","brand.sub":"Chinese Teaching Tools","login":"🔒 Log in (coming soon)",
@@ -607,6 +641,7 @@
       "credit":"Created by Teacher Zeng, TCIS, Thailand","contact":"Contact: "
     },
     "th": {
+      "guide":"📖 คู่มือ",
       "meta.title":"เครื่องมือสอนภาษาจีน | เกมและเครื่องมือฟรีสำหรับครูภาษาจีน",
       "meta.desc":"เครื่องมือออนไลน์และเกมในห้องเรียนสำหรับสอนภาษาจีนฟรี: ศึกคำศัพท์ ฝึกพูดตาม พินอิน ลำดับขีด บัตรคำ และอื่น ๆ",
       "brand":"ครูภาษาจีนยุค AI","brand.sub":"เครื่องมือสอนภาษาจีน","login":"🔒 เข้าสู่ระบบ (เร็ว ๆ นี้)",

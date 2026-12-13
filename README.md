@@ -21,6 +21,14 @@ package.json
 2. 在 `public/index.html` 加一張卡片，連到 `/tools/<工具名>/`
 3. `git add . && git commit -m "加入 xxx" && git push`，Cloudflare 會自動重新部署
 
+## 工具介紹頁（📖 使用說明按鈕）
+
+- 介紹頁放在 `public/tools/<工具名>/guide/`（`index.html` + 截圖 `img/` + 示範影片）
+- 介紹頁有繁中／简中／English／ภาษาไทย 四語，文字都在 `guide/index.html` 最下面的 `DATA` 裡
+- 首頁卡片加按鈕：在該工具卡片的 `<div class="acts">` 裡加
+  `<a class="guide" href="/tools/<工具名>/guide/" data-i18n="guide">📖 使用說明</a>`
+- 目前有介紹頁：每日中文故事屋
+
 ## 在自己電腦上預覽
 
 ```bash

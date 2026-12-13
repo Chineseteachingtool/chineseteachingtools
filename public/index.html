@@ -664,17 +664,22 @@
   const LANGS = Object.keys(I18N);
 
   function pickLang(){
+    // 1. 網址指定（?lang=th 等），方便分享特定語言的連結
     const q = new URLSearchParams(location.search).get('lang');
     if (LANGS.includes(q)) return q;
-    try { const s = localStorage.getItem('ctt-lang'); if (LANGS.includes(s)) return s; } catch(e){}
-    for (const l of (navigator.languages || [navigator.language || ''])) {
-      const v = l.toLowerCase();
-      if (/^zh-(tw|hk|mo|hant)/.test(v)) return 'zh-Hant';
-      if (v.startsWith('zh')) return 'zh-Hans';
-      if (v.startsWith('th')) return 'th';
-      if (v.startsWith('en')) return 'en';
-    }
-    return 'zh-Hant';
+    // 2. 使用者自己按過語言按鈕，就用他選的
+    try { const s = localStorage.getItem('ctt-lang-user'); if (LANGS.includes(s)) return s; } catch(e){}
+    // 3. 依系統（瀏覽器）的第一優先語言自動判斷
+    return detectLang();
+  }
+
+  /* 系統語言 → 網站語言；不是中、英、泰文的一律用英文 */
+  function detectLang(){
+    const sys = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+    if (/^zh-(tw|hk|mo)\b|^zh-hant|^yue/.test(sys)) return 'zh-Hant';
+    if (/^zh/.test(sys)) return 'zh-Hans';
+    if (/^th/.test(sys)) return 'th';
+    return 'en';
   }
 
   function setLang(lang){
@@ -689,10 +694,12 @@
       if (v != null) el.setAttribute('content', v);
     });
     document.querySelectorAll('.lang').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
-    try { localStorage.setItem('ctt-lang', lang); } catch(e){}
   }
 
-  document.querySelectorAll('.lang').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  document.querySelectorAll('.lang').forEach(b => b.addEventListener('click', () => {
+    try { localStorage.setItem('ctt-lang-user', b.dataset.lang); } catch(e){}
+    setLang(b.dataset.lang);
+  }));
   setLang(pickLang());
 
 

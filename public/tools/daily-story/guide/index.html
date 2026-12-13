@@ -1226,17 +1226,20 @@ const IMG = ['01_home','05_speed','06_subs','07_play','09_buttons','11_recent','
 const SEC = ['about','levels','features','steps','class','faq'];
 
 function pickLang(){
+  // 網址指定 → 使用者按過的語言 → 系統語言
   const q = new URLSearchParams(location.search).get('lang');
   if (LANGS.includes(q)) return q;
-  try { const s = localStorage.getItem('ctt-lang'); if (LANGS.includes(s)) return s; } catch(e){}
-  for (const l of (navigator.languages || [navigator.language || ''])) {
-    const v = l.toLowerCase();
-    if (/^zh-(tw|hk|mo|hant)/.test(v)) return 'zh-Hant';
-    if (v.startsWith('zh')) return 'zh-Hans';
-    if (v.startsWith('th')) return 'th';
-    if (v.startsWith('en')) return 'en';
-  }
-  return 'zh-Hant';
+  try { const s = localStorage.getItem('ctt-lang-user'); if (LANGS.includes(s)) return s; } catch(e){}
+  return detectLang();
+}
+
+/* 系統語言 → 網站語言；不是中、英、泰文的一律用英文 */
+function detectLang(){
+  const sys = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+  if (/^zh-(tw|hk|mo)\b|^zh-hant|^yue/.test(sys)) return 'zh-Hant';
+  if (/^zh/.test(sys)) return 'zh-Hans';
+  if (/^th/.test(sys)) return 'th';
+  return 'en';
 }
 
 function render(lang){
@@ -1256,10 +1259,12 @@ function render(lang){
   document.getElementById('tips').innerHTML = d.t.map(([b,s]) => `<li><b>${esc(b)}</b>${esc(s)}</li>`).join('');
   document.getElementById('faq-list').innerHTML = d.q.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
   document.querySelectorAll('.lang').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
-  try { localStorage.setItem('ctt-lang', lang); } catch(e){}
 }
 
-document.querySelectorAll('.lang').forEach(b => b.addEventListener('click', () => render(b.dataset.lang)));
+document.querySelectorAll('.lang').forEach(b => b.addEventListener('click', () => {
+  try { localStorage.setItem('ctt-lang-user', b.dataset.lang); } catch(e){}
+  render(b.dataset.lang);
+}));
 render(pickLang());
 }
 </script>

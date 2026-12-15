@@ -1,0 +1,10 @@
+# 每行：GitHub repo 名稱（Chineseteachingtool 帳號底下）  網站上的資料夾（public/tools/ 底下）
+# 新增工具時在這裡加一行；自動同步會把 repo 的最新檔案複製到網站。
+vocabulary-battle        vocabulary-battle
+chineseshadowing         shadowing
+InkWash-Pinyin-Journey   pinyin
+backpack-run             backpack-run
+daily-story              daily-story
+vocabularybomb           vocabulary-bomb
+stroke-order             stroke-order
+chinesevocabrelay        vocab-relay

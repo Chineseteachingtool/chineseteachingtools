@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>每日中文故事屋 使用說明</title>
-<meta name="description" content="Daily Chinese Story Time（每日中文故事屋）介紹與使用說明：依年級分級的兒童中文故事影片，可調速、切換中英字幕、看完回答三個問題。">
+<meta name="description" content="Daily Chinese Story Time（每日中文故事屋）介紹與使用說明：依年級分級的兒童中文故事影片，可調速、切換中英字幕，看完回答五個 PIRLS 分層問題。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
@@ -187,7 +187,7 @@ const DATA = {
  "zh-Hant": {
   "title": "每日中文故事屋 使用說明",
   "h1": "每日中文故事屋",
-  "heroP": "每天替幼兒園到國中的孩子，各挑一部長度、語速和主題都合適的中文故事影片。打開網頁、點一下年級就能看；看完還有三個小問題，幫孩子回想故事、說出自己的想法。",
+  "heroP": "每天替幼兒園到國中的孩子，各挑一部長度、語速和主題都合適的中文故事影片。打開網頁、點一下年級就能看；看完還有五個小問題，由淺到深帶孩子回想故事、說出自己的想法。",
   "open": "開啟工具 ↗",
   "seeSteps": "看使用步驟",
   "back": "← 回到工具百寶箱",
@@ -209,7 +209,7 @@ const DATA = {
    ],
    [
     "老師",
-    "課堂暖身、聽力練習或回家作業。影片可放慢、可開雙語字幕，看完的三個問題可以全班一起討論。"
+    "課堂暖身、聽力練習或回家作業。影片可放慢、可開雙語字幕，看完的五個問題可以全班一起討論。"
    ],
    [
     "學生",
@@ -308,11 +308,12 @@ const DATA = {
    ],
    [
     "看完問答",
-    "三個問題：打字或用說的回答",
-    "影片播完會自動出現「Great watching! Now answer 3 questions」。每部故事有三題：前兩題考故事內容，最後一題是沒有標準答案的開放題。",
+    "五個問題：打字或用說的回答",
+    "影片播完會自動出現「Great watching! Now answer 5 questions」。每部故事有五題，依 PIRLS 閱讀理解四個層次由淺到深：第 1、2 題找出故事裡說過的事（Retrieve），第 3 題推論原因或感受（Infer），第 4 題整合故事的道理（Interpret & integrate），第 5 題說出自己的看法（Evaluate）。",
     [
-     "在輸入框打字後按 <kbd>Send<\/kbd>，或按 🎤 用中文說出答案，說完自動送出。",
-     "按 🔊 可以再聽一次題目。",
+     "每題上方會標出題號和層次，例如「Question 3 of 5 · Infer」。",
+     "題目漢字上方附拼音，按 <kbd>Pinyin<\/kbd> 可以隱藏或顯示；按 <kbd>English<\/kbd> 可以看英文翻譯。",
+     "在輸入框打字後按 <kbd>Send<\/kbd>，或按 🎤 用中文說出答案，說完自動送出。按 🔊 可以再聽一次題目。",
      "勾選「Read questions and replies aloud」會自動朗讀題目與回饋，可在 Voice 選擇聲音、按 Preview 試聽。"
     ]
    ],
@@ -328,23 +329,15 @@ const DATA = {
    [
     "開放題",
     "說出想法，就給予肯定",
-    "最後一題問孩子自己的經驗或感受。只要說得出一點想法，就會得到讚美，並分享「老師的想法」作為參考；太短會請孩子再多說一點。",
+    "第 5 題（有時第 4 題也是）沒有標準答案，問孩子對故事的看法或自己的經驗。只要說得出一點想法，就會得到讚美，並分享「老師的想法」作為參考；太短會請孩子再多說一點。",
     []
    ],
    [
     "星星成績",
     "答完看成績，可以再挑戰",
-    "三題結束按 <kbd>See results →<\/kbd>，畫面顯示得到幾顆星和一句鼓勵的話。按 <kbd>↻ Try again<\/kbd> 可重新作答。",
+    "五題結束按 <kbd>See results →<\/kbd>，畫面顯示得到幾顆星和一句鼓勵的話。按 <kbd>↻ Try again<\/kbd> 可重新作答。",
     [
      "全部答對：「全部答對，你是故事小達人！」"
-    ]
-   ],
-   [
-    "分級標準 Grading criteria",
-    "頁面最下方：分級標準表",
-    "點開「Grading criteria」可以看到各級的語速、說話風格、主題與影片長度，家長和老師可以據此判斷孩子該從哪一級開始。",
-    [
-     "新影片每天早上自動挑選更新。"
     ]
    ]
   ],
@@ -369,7 +362,7 @@ const DATA = {
    ],
    [
     "回答問題",
-    "看完自動出現三個問題，用打字或麥克風回答。"
+    "看完自動出現五個問題，可開拼音或英文翻譯，用打字或麥克風回答。"
    ],
    [
     "看星星",
@@ -389,7 +382,7 @@ const DATA = {
    ],
    [
     "開放題討論",
-    "把第三題當作小組討論題，請每組分享，再對照「老師的想法」。"
+    "把第 5 題當作小組討論題，請每組分享，再對照「老師的想法」。"
    ],
    [
     "回家作業",
@@ -445,7 +438,7 @@ const DATA = {
  "zh-Hans": {
   "title": "每日中文故事屋 使用说明",
   "h1": "每日中文故事屋",
-  "heroP": "每天替幼儿园到初中的孩子，各挑一部长度、语速和主题都合适的中文故事视频。打开网页、点一下年级就能看；看完还有三个小问题，帮孩子回想故事、说出自己的想法。",
+  "heroP": "每天替幼儿园到初中的孩子，各挑一部长度、语速和主题都合适的中文故事视频。打开网页、点一下年级就能看；看完还有五个小问题，由浅到深带孩子回想故事、说出自己的想法。",
   "open": "打开工具 ↗",
   "seeSteps": "看使用步骤",
   "back": "← 回到工具百宝箱",
@@ -467,7 +460,7 @@ const DATA = {
    ],
    [
     "老师",
-    "课堂热身、听力练习或回家作业。视频可放慢、可开双语字幕，看完的三个问题可以全班一起讨论。"
+    "课堂热身、听力练习或回家作业。视频可放慢、可开双语字幕，看完的五个问题可以全班一起讨论。"
    ],
    [
     "学生",
@@ -566,11 +559,12 @@ const DATA = {
    ],
    [
     "看完问答",
-    "三个问题：打字或用说的回答",
-    "视频播完会自动出现“Great watching! Now answer 3 questions”。每部故事有三题：前两题考故事内容，最后一题是没有标准答案的开放题。",
+    "五个问题：打字或用说的回答",
+    "视频播完会自动出现“Great watching! Now answer 5 questions”。每部故事有五题，依 PIRLS 阅读理解四个层次由浅到深：第 1、2 题找出故事里说过的事（Retrieve），第 3 题推论原因或感受（Infer），第 4 题整合故事的道理（Interpret & integrate），第 5 题说出自己的看法（Evaluate）。",
     [
-     "在输入框打字后按 <kbd>Send<\/kbd>，或按 🎤 用中文说出答案，说完自动送出。",
-     "按 🔊 可以再听一次题目。",
+     "每题上方会标出题号和层次，例如“Question 3 of 5 · Infer”。",
+     "题目汉字上方附拼音，按 <kbd>Pinyin<\/kbd> 可以隐藏或显示；按 <kbd>English<\/kbd> 可以看英文翻译。",
+     "在输入框打字后按 <kbd>Send<\/kbd>，或按 🎤 用中文说出答案，说完自动送出。按 🔊 可以再听一次题目。",
      "勾选“Read questions and replies aloud”会自动朗读题目与反馈，可在 Voice 选择声音、按 Preview 试听。"
     ]
    ],
@@ -586,23 +580,15 @@ const DATA = {
    [
     "开放题",
     "说出想法，就给予肯定",
-    "最后一题问孩子自己的经验或感受。只要说得出一点想法，就会得到赞美，并分享“老师的想法”作为参考；太短会请孩子再多说一点。",
+    "第 5 题（有时第 4 题也是）没有标准答案，问孩子对故事的看法或自己的经验。只要说得出一点想法，就会得到赞美，并分享“老师的想法”作为参考；太短会请孩子再多说一点。",
     []
    ],
    [
     "星星成绩",
     "答完看成绩，可以再挑战",
-    "三题结束按 <kbd>See results →<\/kbd>，画面显示得到几颗星和一句鼓励的话。按 <kbd>↻ Try again<\/kbd> 可重新作答。",
+    "五题结束按 <kbd>See results →<\/kbd>，画面显示得到几颗星和一句鼓励的话。按 <kbd>↻ Try again<\/kbd> 可重新作答。",
     [
      "全部答对：“全部答对，你是故事小达人！”"
-    ]
-   ],
-   [
-    "分级标准 Grading criteria",
-    "页面最下方：分级标准表",
-    "点开“Grading criteria”可以看到各级的语速、说话风格、主题与视频长度，家长和老师可以据此判断孩子该从哪一级开始。",
-    [
-     "新视频每天早上自动挑选更新。"
     ]
    ]
   ],
@@ -627,7 +613,7 @@ const DATA = {
    ],
    [
     "回答问题",
-    "看完自动出现三个问题，用打字或麦克风回答。"
+    "看完自动出现五个问题，可开拼音或英文翻译，用打字或麦克风回答。"
    ],
    [
     "看星星",
@@ -647,7 +633,7 @@ const DATA = {
    ],
    [
     "开放题讨论",
-    "把第三题当作小组讨论题，请每组分享，再对照“老师的想法”。"
+    "把第 5 题当作小组讨论题，请每组分享，再对照“老师的想法”。"
    ],
    [
     "回家作业",
@@ -703,7 +689,7 @@ const DATA = {
  "en": {
   "title": "Daily Chinese Story Time: Guide",
   "h1": "Daily Chinese Story Time",
-  "heroP": "Every day, one Chinese story video is picked for each grade from kindergarten to grade 9, with the right length, speaking speed and topic. Open the page, tap a grade and press play. Afterwards, three short questions help children recall the story and share their own ideas.",
+  "heroP": "Every day, one Chinese story video is picked for each grade from kindergarten to grade 9, with the right length, speaking speed and topic. Open the page, tap a grade and press play. Afterwards, five short questions, from easy to harder, help children recall the story and share their own ideas.",
   "open": "Open the tool ↗",
   "seeSteps": "How to use it",
   "back": "← Back to the toolbox",
@@ -725,7 +711,7 @@ const DATA = {
    ],
    [
     "Teachers",
-    "Use it as a warm-up, listening practice or homework. Slow the video down, turn on bilingual subtitles, and discuss the three questions as a class."
+    "Use it as a warm-up, listening practice or homework. Slow the video down, turn on bilingual subtitles, and discuss the five questions as a class."
    ],
    [
     "Students",
@@ -824,11 +810,12 @@ const DATA = {
    ],
    [
     "Questions",
-    "Three questions: type or say your answer",
-    "When the video ends, “Great watching! Now answer 3 questions” appears. Each story has three questions: the first two check the story, and the last is an open question with no single right answer.",
+    "Five questions: type or say your answer",
+    "When the video ends, “Great watching! Now answer 5 questions” appears. Each story has five questions that follow the four PIRLS reading-comprehension levels, from easy to harder: questions 1–2 find details stated in the story (Retrieve), question 3 works out a reason or feeling (Infer), question 4 pulls the story's message together (Interpret & integrate), and question 5 asks for the child's own view (Evaluate).",
     [
-     "Type in the box and press <kbd>Send<\/kbd>, or press 🎤 and say your answer in Chinese; it sends automatically when you finish.",
-     "Press 🔊 to hear the question again.",
+     "Each question shows its number and level, for example “Question 3 of 5 · Infer”.",
+     "Pinyin appears above the characters; press <kbd>Pinyin<\/kbd> to hide or show it, and <kbd>English<\/kbd> to see a translation.",
+     "Type in the box and press <kbd>Send<\/kbd>, or press 🎤 and say your answer in Chinese; it sends automatically when you finish. Press 🔊 to hear the question again.",
      "Tick “Read questions and replies aloud” to hear questions and feedback read out. Choose a voice under Voice and press Preview to test it."
     ]
    ],
@@ -844,23 +831,15 @@ const DATA = {
    [
     "Open question",
     "Share an idea, get praise",
-    "The last question asks about the child's own experience or feelings. Any idea gets praise, along with “the teacher's idea” as an example; if the answer is very short, the child is asked to say a little more.",
+    "Question 5 (and sometimes question 4) has no single right answer: it asks what the child thinks of the story or about their own experience. Any idea gets praise, along with “the teacher's idea” as an example; if the answer is very short, the child is asked to say a little more.",
     []
    ],
    [
     "Star score",
     "See your score, then try again",
-    "After three questions, press <kbd>See results →<\/kbd> to see how many stars you earned and a word of encouragement. Press <kbd>↻ Try again<\/kbd> to answer again.",
+    "After five questions, press <kbd>See results →<\/kbd> to see how many stars you earned and a word of encouragement. Press <kbd>↻ Try again<\/kbd> to answer again.",
     [
      "All correct: “全部答對，你是故事小達人！” (All correct, you're a story star!)"
-    ]
-   ],
-   [
-    "Grading criteria",
-    "Bottom of the page: the levels table",
-    "Open “Grading criteria” to see each level's speaking speed, style, topics and video length, so parents and teachers can decide where a child should start.",
-    [
-     "New videos are picked automatically every morning."
     ]
    ]
   ],
@@ -885,7 +864,7 @@ const DATA = {
    ],
    [
     "Answer questions",
-    "Three questions appear when the video ends; type or use the microphone."
+    "Five questions appear when the video ends. Turn on pinyin or English if needed, then type or use the microphone."
    ],
    [
     "Collect stars",
@@ -905,7 +884,7 @@ const DATA = {
    ],
    [
     "Open-question discussion",
-    "Use the third question for group discussion, have each group share, then compare with “the teacher's idea”."
+    "Use question 5 for group discussion, have each group share, then compare with “the teacher's idea”."
    ],
    [
     "Homework",
@@ -961,7 +940,7 @@ const DATA = {
  "th": {
   "title": "บ้านนิทานจีนรายวัน: คู่มือการใช้งาน",
   "h1": "บ้านนิทานจีนรายวัน",
-  "heroP": "ทุกวันจะคัดวิดีโอนิทานภาษาจีนให้เด็กตั้งแต่อนุบาลถึงมัธยมต้น ระดับละหนึ่งเรื่อง โดยเลือกความยาว ความเร็วในการพูด และหัวข้อให้เหมาะสม เปิดหน้าเว็บ แตะเลือกระดับชั้น แล้วกดดูได้เลย ดูจบแล้วมีคำถามสั้น ๆ 3 ข้อ ช่วยให้เด็กทบทวนเรื่องและเล่าความคิดของตัวเอง",
+  "heroP": "ทุกวันจะคัดวิดีโอนิทานภาษาจีนให้เด็กตั้งแต่อนุบาลถึงมัธยมต้น ระดับละหนึ่งเรื่อง โดยเลือกความยาว ความเร็วในการพูด และหัวข้อให้เหมาะสม เปิดหน้าเว็บ แตะเลือกระดับชั้น แล้วกดดูได้เลย ดูจบแล้วมีคำถามสั้น ๆ 5 ข้อ ไล่จากง่ายไปยาก ช่วยให้เด็กทบทวนเรื่องและเล่าความคิดของตัวเอง",
   "open": "เปิดเครื่องมือ ↗",
   "seeSteps": "ดูขั้นตอนการใช้",
   "back": "← กลับไปที่กล่องเครื่องมือ",
@@ -983,7 +962,7 @@ const DATA = {
    ],
    [
     "ครู",
-    "ใช้อุ่นเครื่องก่อนเรียน ฝึกฟัง หรือเป็นการบ้าน ปรับวิดีโอให้ช้าลงได้ เปิดคำบรรยายสองภาษาได้ และนำคำถาม 3 ข้อมาอภิปรายกันทั้งห้อง"
+    "ใช้อุ่นเครื่องก่อนเรียน ฝึกฟัง หรือเป็นการบ้าน ปรับวิดีโอให้ช้าลงได้ เปิดคำบรรยายสองภาษาได้ และนำคำถาม 5 ข้อมาอภิปรายกันทั้งห้อง"
    ],
    [
     "นักเรียน",
@@ -1082,11 +1061,12 @@ const DATA = {
    ],
    [
     "ตอบคำถามหลังดู",
-    "คำถาม 3 ข้อ: พิมพ์หรือพูดตอบ",
-    "เมื่อวิดีโอจบ จะขึ้นข้อความ “Great watching! Now answer 3 questions” นิทานแต่ละเรื่องมี 3 ข้อ: สองข้อแรกถามเนื้อเรื่อง ข้อสุดท้ายเป็นคำถามปลายเปิดที่ไม่มีคำตอบตายตัว",
+    "คำถาม 5 ข้อ: พิมพ์หรือพูดตอบ",
+    "เมื่อวิดีโอจบ จะขึ้นข้อความ “Great watching! Now answer 5 questions” นิทานแต่ละเรื่องมี 5 ข้อ เรียงจากง่ายไปยากตามระดับความเข้าใจในการอ่าน 4 ระดับของ PIRLS: ข้อ 1–2 หาข้อมูลที่เรื่องบอกไว้ (Retrieve) ข้อ 3 อนุมานเหตุผลหรือความรู้สึก (Infer) ข้อ 4 สรุปแง่คิดของเรื่อง (Interpret & integrate) และข้อ 5 ให้เด็กแสดงความคิดเห็นของตัวเอง (Evaluate)",
     [
-     "พิมพ์ในช่องแล้วกด <kbd>Send<\/kbd> หรือกด 🎤 แล้วพูดคำตอบเป็นภาษาจีน พูดจบจะส่งให้อัตโนมัติ",
-     "กด 🔊 เพื่อฟังคำถามอีกครั้ง",
+     "แต่ละข้อจะแสดงลำดับและระดับ เช่น “Question 3 of 5 · Infer”",
+     "มีพินอินอยู่เหนืออักษรจีน กด <kbd>Pinyin<\/kbd> เพื่อซ่อนหรือแสดง และกด <kbd>English<\/kbd> เพื่อดูคำแปลภาษาอังกฤษ",
+     "พิมพ์ในช่องแล้วกด <kbd>Send<\/kbd> หรือกด 🎤 แล้วพูดคำตอบเป็นภาษาจีน พูดจบจะส่งให้อัตโนมัติ กด 🔊 เพื่อฟังคำถามอีกครั้ง",
      "ติ๊ก “Read questions and replies aloud” เพื่อให้อ่านคำถามและคำตอบกลับออกเสียง เลือกเสียงได้ที่ Voice และกด Preview เพื่อลองฟัง"
     ]
    ],
@@ -1102,23 +1082,15 @@ const DATA = {
    [
     "คำถามปลายเปิด",
     "เล่าความคิด ได้คำชม",
-    "ข้อสุดท้ายถามถึงประสบการณ์หรือความรู้สึกของเด็กเอง ขอเพียงเล่าความคิดได้บ้างก็จะได้รับคำชม พร้อม “ความคิดของครู” เป็นตัวอย่าง ถ้าตอบสั้นเกินไปจะชวนให้เล่าเพิ่มอีกนิด",
+    "ข้อ 5 (และบางครั้งข้อ 4) ไม่มีคำตอบตายตัว ถามความคิดเห็นของเด็กต่อเรื่องหรือประสบการณ์ของตัวเอง ขอเพียงเล่าความคิดได้บ้างก็จะได้รับคำชม พร้อม “ความคิดของครู” เป็นตัวอย่าง ถ้าตอบสั้นเกินไปจะชวนให้เล่าเพิ่มอีกนิด",
     []
    ],
    [
     "คะแนนดาว",
     "ตอบครบแล้วดูคะแนน ลองใหม่ได้",
-    "เมื่อตอบครบ 3 ข้อ กด <kbd>See results →<\/kbd> หน้าจอจะแสดงจำนวนดาวที่ได้และคำให้กำลังใจ กด <kbd>↻ Try again<\/kbd> เพื่อตอบใหม่",
+    "เมื่อตอบครบ 5 ข้อ กด <kbd>See results →<\/kbd> หน้าจอจะแสดงจำนวนดาวที่ได้และคำให้กำลังใจ กด <kbd>↻ Try again<\/kbd> เพื่อตอบใหม่",
     [
      "ถูกทุกข้อ: “全部答對，你是故事小達人！” (ถูกหมดเลย หนูเป็นยอดนักฟังนิทาน!)"
-    ]
-   ],
-   [
-    "เกณฑ์ระดับ Grading criteria",
-    "ด้านล่างสุดของหน้า: ตารางเกณฑ์ระดับ",
-    "เปิด “Grading criteria” เพื่อดูความเร็ว ลักษณะการพูด หัวข้อ และความยาววิดีโอของแต่ละระดับ ผู้ปกครองและครูใช้ตัดสินได้ว่าเด็กควรเริ่มที่ระดับไหน",
-    [
-     "วิดีโอใหม่ถูกคัดเลือกและอัปเดตอัตโนมัติทุกเช้า"
     ]
    ]
   ],
@@ -1143,7 +1115,7 @@ const DATA = {
    ],
    [
     "ตอบคำถาม",
-    "ดูจบแล้วจะมีคำถาม 3 ข้อขึ้นมาเอง ตอบด้วยการพิมพ์หรือไมโครโฟน"
+    "ดูจบแล้วจะมีคำถาม 5 ข้อขึ้นมาเอง เปิดพินอินหรือคำแปลภาษาอังกฤษได้ ตอบด้วยการพิมพ์หรือไมโครโฟน"
    ],
    [
     "ดูดาว",
@@ -1163,7 +1135,7 @@ const DATA = {
    ],
    [
     "อภิปรายคำถามปลายเปิด",
-    "ใช้ข้อที่สามเป็นคำถามอภิปรายกลุ่ม ให้แต่ละกลุ่มแบ่งปัน แล้วเทียบกับ “ความคิดของครู”"
+    "ใช้ข้อ 5 เป็นคำถามอภิปรายกลุ่ม ให้แต่ละกลุ่มแบ่งปัน แล้วเทียบกับ “ความคิดของครู”"
    ],
    [
     "การบ้าน",
@@ -1222,7 +1194,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const LVC = ['var(--k)','var(--p1)','var(--p2)','var(--m)'];
 const LVR = ['100–120','120–140','120–140','140–180'];
 const LVE = ['Kindergarten','Grades 1–3','Grades 4–6','Grades 7–9'];
-const IMG = ['01_home','05_speed','06_subs','07_play','09_buttons','11_recent','13_type','14_hint','17_q3','18_result','19_rules'];
+const IMG = ['01_home','05_speed','06_subs','07_play','09_buttons','11_recent','13_type','14_hint','17_q3','18_result'];
 const SEC = ['about','levels','features','steps','class','faq'];
 
 function pickLang(){

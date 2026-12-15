@@ -1,1555 +1,3620 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-15",
  "days": [
   {
-   "date": "2026-11-27",
+   "date": "2026-12-15",
    "picks": {
     "k": {
-     "id": "Ru8-J4KmYNw",
-     "title": "佳佳老師說故事 EP177《小狗感冒了》",
+     "id": "IymFpzAEmKc",
+     "title": "佳佳老師說故事 EP34《慢烏龜與跳跳兔》",
      "channel": "佳佳老師說故事",
-     "topic": "繪本・生病與照顧自己",
-     "why": "佳佳老師溫柔講述小狗感冒的故事，天氣變冷時，幫幼兒認識生病的感覺和照顧身體的好習慣。",
+     "topic": "繪本・認識自己與別人的不同",
+     "why": "佳佳老師溫柔說故事，角色是孩子熟悉的烏龜和兔子，用詞簡單，適合幼兒聆聽並比較「快」與「慢」。",
      "quiz": [
       {
        "type": "fact",
-       "q": "故事裡是誰感冒了？",
-       "keywords": [
-        "小狗",
-        "狗",
-        "狗狗"
-       ],
-       "answer": "是小狗感冒了，牠覺得不舒服。",
-       "hint": "故事名字裡就有答案，牠會汪汪叫。"
-      },
-      {
-       "type": "fact",
-       "q": "小狗怎麼了？",
-       "keywords": [
-        "感冒",
-        "生病",
-        "不舒服",
-        "咳嗽",
-        "發燒",
-        "发烧"
-       ],
-       "answer": "小狗感冒了，身體不舒服。",
-       "hint": "天氣冷、沒穿暖，就容易這樣。"
-      },
-      {
-       "type": "open",
-       "q": "你感冒的時候，誰照顧你？你會怎麼讓自己快快好起來？",
-       "sample": "媽媽照顧我，我會多喝水、早點睡覺。",
-       "praise": "你很會照顧自己的身體！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "_EnVCFW5cic",
-     "title": "伊索寓言《蘆葦與橄欖樹》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・謙虛柔軟",
-     "why": "經典伊索寓言動畫，用大風中的蘆葦和橄欖樹，讓低年級孩子明白懂得彎腰、不逞強的道理。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的兩種植物，一個是蘆葦，另一個是什麼樹？",
-       "keywords": [
-        "橄欖",
-        "橄榄",
-        "橄欖樹",
-        "橄榄树"
-       ],
-       "answer": "另一個是高高壯壯的橄欖樹。",
-       "hint": "故事名字裡就有答案。"
-      },
-      {
-       "type": "fact",
-       "q": "大風吹來的時候，蘆葦怎麼做？",
-       "keywords": [
-        "彎",
-        "弯",
-        "彎腰",
-        "弯腰",
-        "低頭",
-        "低头",
-        "順著風",
-        "顺着风"
-       ],
-       "answer": "蘆葦順著風彎下腰，風停了又站起來，所以沒有被吹斷。",
-       "hint": "它的身體軟軟的，會怎麼動？"
-      },
-      {
-       "type": "open",
-       "q": "有時候讓一步、不硬碰硬，會比較好。你有過這樣的經驗嗎？",
-       "sample": "我和弟弟搶玩具，我先讓他玩，後來我們一起玩得很開心。",
-       "praise": "懂得讓一步，你真有智慧！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "Kw0ZGOn5Z-s",
-     "title": "中華五千年歷史故事動畫｜后羿射日（嫦娥奔月）",
-     "channel": "林揚泰",
-     "topic": "神話・為民除害",
-     "why": "以動畫講述中國著名神話后羿射日與嫦娥奔月，適合高年級認識古代神話與中秋傳說的由來。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "后羿用弓箭射下了什麼？",
-       "keywords": [
-        "太陽",
-        "太阳",
-        "日"
-       ],
-       "answer": "天上出現十個太陽，大地又熱又乾，后羿射下了九個太陽。",
-       "hint": "天空中又大又熱、會發光的東西。"
-      },
-      {
-       "type": "fact",
-       "q": "嫦娥最後飛到了哪裡？",
-       "keywords": [
-        "月亮",
-        "月宮",
-        "月宫",
-        "月球",
-        "月"
-       ],
-       "answer": "嫦娥飛到了月亮上的月宮。",
-       "hint": "中秋節晚上，大家抬頭看的東西。"
-      },
-      {
-       "type": "open",
-       "q": "如果你像后羿一樣有本領，你想幫大家解決什麼問題？",
-       "sample": "我想讓沒有水喝的地方都有乾淨的水。",
-       "praise": "你有一顆願意幫助別人的心！"
-      }
-     ]
-    },
-    "m": {
-     "id": "dwSqucLdZPs",
-     "title": "成語任務 20｜揠苗助長",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・欲速則不達",
-     "why": "出自《孟子》的經典成語動畫，引導中學生思考學習與成長不能急於求成、要按部就班。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "農夫為了讓禾苗長快一點，做了什麼事？",
-       "keywords": [
-        "拔",
-        "拔高",
-        "往上拔",
-        "拉",
-        "揠"
-       ],
-       "answer": "農夫把禾苗一棵一棵往上拔高，以為這樣就長得快。",
-       "hint": "成語裡的「揠」就是這個動作。"
-      },
-      {
-       "type": "fact",
-       "q": "農夫這樣做以後，禾苗最後怎麼了？",
-       "keywords": [
-        "枯",
-        "枯死",
-        "死",
-        "枯萎",
-        "乾掉",
-        "干掉"
-       ],
-       "answer": "禾苗的根被拔鬆了，第二天全都枯死了。",
-       "hint": "根離開了土，植物會怎麼樣？"
-      },
-      {
-       "type": "open",
-       "q": "你在學習或練習某件事時，有沒有因為太急而失敗的經驗？後來你怎麼調整？",
-       "sample": "我想很快學會彈一首曲子，結果一直彈錯，後來每天慢慢練一小段就會了。",
-       "praise": "懂得一步一步來，才是真正的進步！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "picks": {
-    "k": {
-     "id": "CQwYloz5S0s",
-     "title": "佳佳老師說故事 EP176《紅鼻子的馴鹿》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・接納自己的不一樣",
-     "why": "佳佳老師溫柔講述耶誕節前的經典故事，讓幼兒明白每個人的不一樣都可能是特別的長處。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的馴鹿，鼻子是什麼顏色？",
-       "keywords": [
-        "紅",
-        "红",
-        "紅色",
-        "红色"
-       ],
-       "answer": "小馴鹿的鼻子是紅色的，還會發亮喔！",
-       "hint": "故事名字裡就有答案。"
-      },
-      {
-       "type": "fact",
-       "q": "故事裡的馴鹿，是幫誰拉雪橇？",
-       "keywords": [
-        "聖誕老公公",
-        "圣诞老公公",
-        "聖誕老人",
-        "圣诞老人",
-        "耶誕老公公",
-        "耶誕老人",
-        "聖誕",
-        "圣诞",
-        "耶誕"
-       ],
-       "answer": "馴鹿幫聖誕老公公拉雪橇，送禮物給小朋友。",
-       "hint": "他穿紅衣服、有白鬍子，會送禮物。"
-      },
-      {
-       "type": "open",
-       "q": "你有什麼地方和別人不一樣？你喜歡它嗎？",
-       "sample": "我的頭髮捲捲的，我覺得很可愛。",
-       "praise": "你的不一樣，就是你的特別！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "8A_NDO7Ms48",
-     "title": "伊索寓言《烏鴉與狐狸》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・不被好聽話騙",
-     "why": "經典伊索寓言動畫，情節簡短好懂，幫助低年級孩子學會分辨甜言蜜語、不愛慕虛榮。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "烏鴉嘴裡叼著什麼東西？",
-       "keywords": [
-        "肉",
-        "一塊肉",
-        "乳酪",
-        "奶酪",
-        "起司",
-        "芝士",
-        "食物"
-       ],
-       "answer": "烏鴉嘴裡叼著一塊好吃的食物，狐狸很想要。",
-       "hint": "是可以吃的東西喔。"
-      },
-      {
-       "type": "fact",
-       "q": "狐狸說了好聽的話，請烏鴉做什麼？",
-       "keywords": [
-        "唱歌",
-        "唱",
-        "歌"
-       ],
-       "answer": "狐狸請烏鴉唱歌，烏鴉一張嘴，食物就掉下去被狐狸拿走了。",
-       "hint": "要張開嘴巴才能做的事。"
-      },
-      {
-       "type": "open",
-       "q": "如果有人一直說好聽的話，想要你的東西，你會怎麼做？",
-       "sample": "我會先想一想，他是不是真的喜歡我，還是只想要我的點心。",
-       "praise": "你會動腦想清楚，不會被騙！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "mk4qMASvDTU",
-     "title": "《給孩子的神話－山海經》第5集《精衛填海》",
-     "channel": "森林圖書館童書",
-     "topic": "神話・堅持不懈",
-     "why": "以繪本動畫講述《山海經》著名神話，適合高年級認識中國古代神話與「精衛填海」的精神。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "精衛原本是誰的女兒？",
-       "keywords": [
-        "炎帝",
-        "神農"
-       ],
-       "answer": "精衛原本是炎帝的小女兒，名叫女娃。",
-       "hint": "一位古代的帝王，名字裡有「火」的感覺。"
-      },
-      {
-       "type": "fact",
-       "q": "精衛變成小鳥後，每天銜什麼丟進大海？",
-       "keywords": [
-        "石頭",
-        "石子",
-        "石",
-        "樹枝",
-        "树枝",
-        "木頭",
-        "木头",
-        "木枝"
-       ],
-       "answer": "她每天從山上銜來小石子和樹枝，丟進東海，想把大海填平。",
-       "hint": "山上撿得到的小東西。"
-      },
-      {
-       "type": "open",
-       "q": "你覺得精衛這樣做，是傻還是勇敢？為什麼？",
-       "sample": "我覺得是勇敢，因為她知道很難，還是不放棄。",
-       "praise": "你說出了自己的看法和理由，很棒！"
-      }
-     ]
-    },
-    "m": {
-     "id": "eclNljXeBEI",
-     "title": "成語任務 10｜自相矛盾",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・言行一致",
-     "why": "以動畫講解出自《韓非子》的成語典故，適合中學生理解邏輯矛盾，並練習在論述中運用。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的楚國人在市場上賣哪兩樣東西？",
-       "keywords": [
-        "矛",
-        "盾",
-        "矛和盾",
-        "盾牌"
-       ],
-       "answer": "他同時賣矛和盾，誇矛什麼都刺得穿，又誇盾什麼都刺不穿。",
-       "hint": "成語本身的後兩個字。"
-      },
-      {
-       "type": "fact",
-       "q": "有人問了他一句什麼話，讓他答不出來？",
-       "keywords": [
-        "你的矛刺你的盾",
-        "以子之矛",
-        "刺你的盾",
-        "矛刺盾",
-        "刺盾",
-        "攻子之盾"
-       ],
-       "answer": "有人問：「用你的矛去刺你的盾，會怎麼樣？」他就答不出來了。",
-       "hint": "把他誇的兩樣東西放在一起試試看。"
-      },
-      {
-       "type": "open",
-       "q": "請舉一個生活中「自相矛盾」的說法或做法，並說說為什麼矛盾。",
-       "sample": "有人說要減少用塑膠，卻每天買瓶裝水，說的和做的不一致。",
-       "praise": "你能找出前後不一致的地方，思考很敏銳！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "picks": {
-    "k": {
-     "id": "Actv0qwLNwg",
-     "title": "佳佳老師說故事 EP84《青蛙王子》",
-     "channel": "佳佳老師說故事",
-     "topic": "童話・守信用",
-     "why": "佳佳老師溫柔講述經典童話，讓幼兒明白答應別人的事就要做到。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "公主掉進水裡的是什麼東西？",
-       "keywords": [
-        "金球",
-        "球",
-        "金色的球",
-        "皮球"
-       ],
-       "answer": "公主心愛的金球掉進水裡，是青蛙幫她撿回來的。",
-       "hint": "圓圓的、會滾、金色的玩具。"
-      },
-      {
-       "type": "fact",
-       "q": "故事最後，青蛙變成了什麼？",
-       "keywords": [
-        "王子",
-        "王子殿下"
-       ],
-       "answer": "青蛙變回了一位王子。",
-       "hint": "故事名字裡就有答案喔！"
-      },
-      {
-       "type": "open",
-       "q": "你答應過別人什麼事？你有做到嗎？",
-       "sample": "我答應弟弟要借他玩積木，我就借給他了。",
-       "praise": "說到做到，你是守信用的好孩子！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "rgynBIoTmrA",
-     "title": "龜兔賽跑",
-     "channel": "FOOD超人",
-     "topic": "寓言・堅持不放棄",
-     "why": "經典伊索寓言動畫，情節簡單，幫助低年級孩子明白驕傲會失敗、慢慢努力也能成功。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "賽跑最後是誰贏了？",
+       "level": "retrieve",
+       "q": "故事裡有哪兩種動物？",
+       "q_py": "gù shì lǐ yǒu nǎ liǎng zhǒng dòng wù",
+       "q_en": "Which two kinds of animals are in the story?",
        "keywords": [
         "烏龜",
         "乌龟",
-        "龜",
-        "龟",
-        "小烏龜"
+        "兔子",
+        "兔",
+        "小兔"
        ],
-       "answer": "慢慢爬、一直不停的烏龜贏了比賽。",
-       "hint": "背上有硬硬殼的那一個。"
+       "answer": "有烏龜和兔子。",
+       "hint": "看看故事的名字！"
       },
       {
        "type": "fact",
-       "q": "兔子跑在前面，為什麼最後還是輸了？",
+       "level": "retrieve",
+       "q": "故事裡的烏龜走得快還是慢？",
+       "q_py": "gù shì lǐ de wū guī zǒu de kuài hái shì màn",
+       "q_en": "Does the turtle in the story walk fast or slow?",
        "keywords": [
-        "睡覺",
-        "睡觉",
-        "睡著",
-        "睡着",
-        "睡",
-        "休息",
-        "偷懶",
-        "偷懒",
-        "驕傲",
-        "骄傲"
-       ],
-       "answer": "兔子太驕傲，覺得一定會贏，就在路邊睡覺，結果被烏龜超過了。",
-       "hint": "牠在樹下做了什麼事？"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有做什麼事一直練習、沒有放棄？",
-       "sample": "我學騎腳踏車跌倒很多次，可是我一直練，現在會騎了。",
-       "praise": "你像小烏龜一樣堅持，真了不起！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "i2fHjlldPWo",
-     "title": "聽聽成語故事 23【後來居上】",
-     "channel": "momokids 親子台",
-     "topic": "成語典故・後來居上",
-     "why": "哥哥姐姐用故事講解成語由來與用法，適合高年級累積成語、練習在生活中運用。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「後來居上」是什麼意思？",
-       "keywords": [
-        "超過",
-        "超越",
-        "趕上",
-        "赶上",
-        "超前",
-        "比前面",
-        "勝過",
-        "胜过",
-        "後來的",
-        "后来的"
-       ],
-       "answer": "意思是後來的人或事物，反而超過了前面的。",
-       "hint": "「後來」的跑到「上面」去了。"
-      },
-      {
-       "type": "open",
-       "q": "你覺得後來的人要怎麼做，才能「後來居上」？",
-       "sample": "要比別人更認真練習，每天進步一點點。",
-       "praise": "你說出了努力的方法，很有想法！"
-      },
-      {
-       "type": "open",
-       "q": "請用「後來居上」說一句話。",
-       "sample": "弟弟比我晚學游泳，可是他後來居上，現在游得比我快。",
-       "praise": "你會用成語造句了，好厲害！"
-      }
-     ]
-    },
-    "m": {
-     "id": "htnIIye6kCQ",
-     "title": "成語任務 06｜入木三分",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・書法與深刻",
-     "why": "以動畫講解書聖王羲之的典故與成語用法，適合中學生認識書法文化並學會形容見解深刻。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「入木三分」的典故和哪一位書法家有關？",
-       "keywords": [
-        "王羲之",
-        "書聖",
-        "书圣"
-       ],
-       "answer": "和東晉的書法家王羲之有關，他被稱為「書聖」。",
-       "hint": "他被後人稱為「書聖」。"
-      },
-      {
-       "type": "fact",
-       "q": "工人刻字時發現了什麼，才有「入木三分」這個說法？",
-       "keywords": [
-        "墨",
-        "滲",
-        "渗",
-        "三分",
-        "深",
-        "透進",
-        "透进"
-       ],
-       "answer": "工人發現王羲之寫在木板上的墨跡，竟然滲進木頭有三分深。",
-       "hint": "和他寫字用的墨有關。"
-      },
-      {
-       "type": "open",
-       "q": "現在「入木三分」常用來形容評論或分析很深刻。你讀過或聽過哪一段讓你覺得「入木三分」的話？",
-       "sample": "老師分析故事角色的想法，講得入木三分，讓我一下子就懂了。",
-       "praise": "你能把成語用在真實經驗裡，理解得很到位！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "picks": {
-    "k": {
-     "id": "Olj2SirFUUo",
-     "title": "佳佳老師說故事 EP222《狐狸與葡萄》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・心態",
-     "why": "佳佳老師溫柔講述經典故事，讓幼兒明白得不到時不要找藉口、說別人的東西不好。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的狐狸想吃什麼水果？",
-       "keywords": [
-        "葡萄",
-        "葡萄串",
-        "一串葡萄"
-       ],
-       "answer": "狐狸想吃樹上（架子上）的葡萄。",
-       "hint": "紫紫的、一串一串的水果。"
-      },
-      {
-       "type": "fact",
-       "q": "狐狸吃不到葡萄，牠說葡萄是什麼味道？",
-       "keywords": [
-        "酸",
-        "酸的",
-        "很酸",
-        "不好吃",
-        "酸酸"
-       ],
-       "answer": "狐狸說：「那些葡萄一定是酸的！」",
-       "hint": "像檸檬一樣的味道。"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有很想要、卻拿不到的東西？那時候你怎麼做？",
-       "sample": "我拿不到櫃子上的玩具，我就請媽媽幫我拿。",
-       "praise": "你會想好辦法，不亂發脾氣，真棒！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "Qq_HeEWg45E",
-     "title": "伊索寓言《下金蛋的鵝》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・貪心",
-     "why": "經典伊索寓言動畫，情節簡單清楚，幫助低年級孩子理解貪心反而會失去一切。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡那隻特別的鵝，每天會生出什麼？",
-       "keywords": [
-        "金蛋",
-        "金子",
-        "金色的蛋",
-        "黃金蛋",
-        "黄金蛋"
-       ],
-       "answer": "那隻鵝每天會生一顆金蛋。",
-       "hint": "故事名字裡就有答案喔！"
-      },
-      {
-       "type": "fact",
-       "q": "主人想一次拿到很多金蛋，結果他對鵝做了什麼？",
-       "keywords": [
-        "殺",
-        "杀",
-        "剖開",
-        "剖开",
-        "切開",
-        "切开",
-        "肚子"
-       ],
-       "answer": "主人太貪心，把鵝殺了、剖開肚子，結果裡面沒有金蛋，鵝也沒了。",
-       "hint": "他想看看鵝的肚子裡面。"
-      },
-      {
-       "type": "open",
-       "q": "如果你有一隻會生金蛋的鵝，你會怎麼對待牠？為什麼？",
-       "sample": "我會好好照顧牠，每天餵牠吃東西，因為貪心會什麼都沒有。",
-       "praise": "你懂得知足，是個聰明的孩子！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "Y398BOGmnnY",
-     "title": "「看動畫．學歷史」第七集：張衡（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・科學家張衡",
-     "why": "以動畫介紹東漢科學家張衡和他的發明，普通話配音，適合高年級認識古代科技成就。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "這集動畫介紹的歷史人物是誰？",
-       "keywords": [
-        "張衡",
-        "张衡"
-       ],
-       "answer": "這集介紹的是東漢的科學家張衡。",
-       "hint": "影片標題裡就有他的名字。"
-      },
-      {
-       "type": "fact",
-       "q": "張衡發明了哪一種可以偵測地震的儀器？",
-       "keywords": [
-        "地動儀",
-        "地动仪",
-        "候風地動儀",
-        "候风地动仪"
-       ],
-       "answer": "張衡發明了「地動儀」（候風地動儀），可以偵測遠方發生的地震。",
-       "hint": "名字裡有「地」和「動」兩個字。"
-      },
-      {
-       "type": "open",
-       "q": "如果你能發明一樣東西來幫助大家，你想發明什麼？",
-       "sample": "我想發明會自動撿垃圾的機器人，讓公園更乾淨。",
-       "praise": "你的點子很有創意，像個小發明家！"
-      }
-     ]
-    },
-    "m": {
-     "id": "tLgNOE1nPP0",
-     "title": "成語任務 32｜破釜沉舟",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・決心",
-     "why": "成語出自《史記・項羽本紀》，動畫講解典故與用法，適合中學生認識歷史並思考下定決心的意義。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「破釜沉舟」的故事主角是哪一位歷史人物？",
-       "keywords": [
-        "項羽",
-        "项羽",
-        "西楚霸王",
-        "霸王"
-       ],
-       "answer": "主角是項羽，他在巨鹿之戰前破釜沉舟。",
-       "hint": "他後來被稱為「西楚霸王」。"
-      },
-      {
-       "type": "fact",
-       "q": "項羽渡河後把鍋子打破、把船弄沉，是想讓士兵怎麼樣？",
-       "keywords": [
-        "沒有退路",
-        "没有退路",
-        "不能回頭",
-        "不能回头",
-        "拼死",
-        "決一死戰",
-        "决一死战",
-        "必死",
-        "只能前進",
-        "只能前进",
-        "不能後退",
-        "不能后退"
-       ],
-       "answer": "他要讓士兵知道已經沒有退路，只能拼死向前作戰，結果大勝秦軍。",
-       "hint": "船沒了，還能回去嗎？"
-      },
-      {
-       "type": "open",
-       "q": "你曾經為了一件事下定決心、全力以赴嗎？結果怎麼樣？",
-       "sample": "我為了跑步比賽每天早起練習，最後進步了很多秒。",
-       "praise": "有決心又肯堅持，你很了不起！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "picks": {
-    "k": {
-     "id": "bgvPRRaNwdA",
-     "title": "佳佳老師說故事 EP172《拖拖拉拉的小豬》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・生活習慣",
-     "why": "溫柔的睡前繪本，透過愛拖拉的小豬，讓幼兒明白做事不拖拉、準時的好處。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "這個故事的主角是什麼動物？",
-       "keywords": [
-        "豬",
-        "小豬",
-        "豬豬",
-        "猪",
-        "小猪"
-       ],
-       "answer": "主角是一隻小豬。",
-       "hint": "牠的鼻子圓圓的，會「齁齁」叫。"
-      },
-      {
-       "type": "fact",
-       "q": "小豬做事情有什麼壞習慣？",
-       "keywords": [
-        "拖拖拉拉",
-        "拖拉",
-        "很慢",
-        "慢吞吞",
         "慢",
-        "拖"
+        "很慢",
+        "慢慢"
        ],
-       "answer": "小豬做事情總是拖拖拉拉、慢吞吞的。",
-       "hint": "故事的名字就有答案喔！"
+       "answer": "烏龜走得很慢。",
+       "hint": "牠叫做「什麼」烏龜？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "兔子為什麼叫做「跳跳兔」？",
+       "q_py": "tù zi wèi shén me jiào zuò tiào tiào tù",
+       "q_en": "Why is the rabbit called \"Hoppy Rabbit\"?",
+       "keywords": [
+        "跳",
+        "蹦",
+        "很會跳",
+        "愛跳"
+       ],
+       "answer": "因為牠很會跳，喜歡跳來跳去。",
+       "hint": "兔子走路的時候會怎麼動？"
       },
       {
        "type": "open",
-       "q": "你早上起床後，怎麼做才能不拖拖拉拉？",
-       "sample": "我起床就馬上刷牙、換衣服，再去吃早餐。",
-       "praise": "你是動作快又準時的好孩子！"
+       "level": "interpret",
+       "q": "慢烏龜和跳跳兔有什麼不一樣？",
+       "q_py": "màn wū guī hé tiào tiào tù yǒu shén me bù yí yàng",
+       "q_en": "How are Slow Turtle and Hoppy Rabbit different?",
+       "sample": "烏龜走路慢慢的，兔子跳得很快；牠們各有各的樣子。",
+       "praise": "你觀察得很仔細！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你比較像慢烏龜還是跳跳兔？為什麼？",
+       "q_py": "nǐ bǐ jiào xiàng màn wū guī hái shì tiào tiào tù wèi shén me",
+       "q_en": "Are you more like Slow Turtle or Hoppy Rabbit? Why?",
+       "sample": "我比較像慢烏龜，因為我做事慢慢的，可是很認真。",
+       "praise": "你很了解自己，好棒！"
       }
      ]
     },
     "p1": {
-     "id": "6FAsSwJikuU",
-     "title": "聽聽成語故事 03【井底之蛙】",
-     "channel": "momokids 親子台",
-     "topic": "成語・眼界",
-     "why": "親子台哥哥用活潑的方式講經典成語「井底之蛙」，用詞淺白，適合低年級認識成語。",
+     "id": "enPcHDVR9wU",
+     "title": "佳佳老師說故事 EP209《獅子與三隻牛》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・團結",
+     "why": "經典伊索寓言，情節簡單清楚，適合低年級孩子理解「團結力量大、不要被挑撥」的道理。",
      "quiz": [
       {
        "type": "fact",
-       "q": "「井底之蛙」裡的青蛙住在哪裡？",
+       "level": "retrieve",
+       "q": "故事裡的獅子想要吃掉什麼動物？",
+       "q_py": "gù shì lǐ de shī zi xiǎng yào chī diào shén me dòng wù",
+       "q_en": "What animals did the lion in the story want to eat?",
        "keywords": [
-        "井",
-        "井底",
-        "井裡",
-        "井里",
-        "水井"
+        "牛",
+        "三隻牛"
        ],
-       "answer": "青蛙住在一口井的井底。",
-       "hint": "成語的前兩個字就是答案。"
+       "answer": "獅子想吃掉三隻牛。",
+       "hint": "看看故事的名字！"
       },
       {
        "type": "fact",
-       "q": "青蛙在井底往上看，以為天空有多大？",
+       "level": "retrieve",
+       "q": "三隻牛一開始是分開還是待在一起？",
+       "q_py": "sān zhī niú yì kāi shǐ shì fēn kāi hái shì dāi zài yì qǐ",
+       "q_en": "At the beginning, were the three bulls apart or together?",
        "keywords": [
-        "井口",
-        "一樣大",
-        "一样大",
-        "很小",
-        "小小",
-        "圓圓",
-        "圆圆"
+        "一起",
+        "在一起",
+        "待在一起",
+        "不分開"
        ],
-       "answer": "青蛙以為天空只有井口那麼大。",
-       "hint": "牠只能看到頭上那個圓圓的洞。"
+       "answer": "三隻牛一開始總是待在一起。",
+       "hint": "牠們是好朋友喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "獅子為什麼要讓三隻牛吵架、分開？",
+       "q_py": "shī zi wèi shén me yào ràng sān zhī niú chǎo jià fēn kāi",
+       "q_en": "Why did the lion want the three bulls to quarrel and split up?",
+       "keywords": [
+        "一隻一隻",
+        "單獨",
+        "打不過",
+        "分開",
+        "吃掉",
+        "一个一个",
+        "一個一個",
+        "落單"
+       ],
+       "answer": "因為三隻牛在一起時獅子打不過牠們，分開後才能一隻一隻吃掉。",
+       "hint": "牛在一起的時候，獅子能打贏嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "keywords": [
+        "團結",
+        "团结",
+        "合作",
+        "在一起",
+        "不要吵架",
+        "互相相信",
+        "信任"
+       ],
+       "answer": "團結力量大，朋友之間要互相信任，不要被別人挑撥。",
+       "hint": "想想三隻牛在一起時和分開後有什麼不同。"
       },
       {
        "type": "open",
-       "q": "如果你是那隻青蛙，你會想跳出井去看看嗎？為什麼？",
-       "sample": "我會跳出去，因為外面有更大的天空和好多新朋友。",
-       "praise": "你願意去看更大的世界，真棒！"
+       "level": "evaluate",
+       "q": "如果你是其中一隻牛，聽到別人說朋友的壞話，你會怎麼做？",
+       "q_py": "rú guǒ nǐ shì qí zhōng yì zhī niú tīng dào bié rén shuō péng yǒu de huài huà nǐ huì zěn me zuò",
+       "q_en": "If you were one of the bulls and heard someone say bad things about your friends, what would you do?",
+       "sample": "我會先去問朋友，不會馬上相信，因為我們要互相信任。",
+       "praise": "你很懂得珍惜朋友！"
       }
      ]
     },
     "p2": {
-     "id": "ZhQGJEEfywE",
-     "title": "「看動畫．學歷史」第十八集：孫中山（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・孫中山",
-     "why": "以動畫介紹孫中山的生平與理想，普通話配音、內容清楚，適合高年級認識近代歷史人物。",
+     "id": "8VAlEraBalY",
+     "title": "寶吉祥成語故事 第四輯《牛刀小試》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・孔子與子游",
+     "why": "成語出自《論語》孔子到武城看學生子游的故事，適合高年級認識成語由來與孔子師生的互動。",
      "quiz": [
       {
        "type": "fact",
-       "q": "這集動畫介紹的歷史人物是誰？",
+       "level": "retrieve",
+       "q": "孔子到武城去看哪一位學生？",
+       "q_py": "kǒng zǐ dào wǔ chéng qù kàn nǎ yí wèi xué shēng",
+       "q_en": "Which student did Confucius go to Wucheng to see?",
        "keywords": [
-        "孫中山",
-        "孙中山",
-        "孫文",
-        "孙文",
-        "國父",
-        "国父",
-        "孫逸仙",
-        "孙逸仙"
+        "子游",
+        "言偃"
        ],
-       "answer": "這集介紹的是孫中山（孫文）。",
-       "hint": "影片標題裡就有他的名字。"
+       "answer": "孔子去看學生子游，他在武城當官。",
+       "hint": "他的名字裡有一個「游」字。"
       },
       {
        "type": "fact",
-       "q": "孫中山原本學的是什麼專業，後來才投身革命？",
+       "level": "retrieve",
+       "q": "孔子在武城聽到了什麼聲音？",
+       "q_py": "kǒng zǐ zài wǔ chéng tīng dào le shén me shēng yīn",
+       "q_en": "What sounds did Confucius hear in Wucheng?",
        "keywords": [
-        "醫",
-        "醫生",
-        "醫學",
-        "医",
-        "医生",
-        "医学",
-        "行醫",
-        "行医"
+        "彈琴",
+        "唱歌",
+        "弦歌",
+        "琴",
+        "歌",
+        "音樂"
        ],
-       "answer": "孫中山原本學醫、當醫生，後來覺得要救國家，才投身革命。",
-       "hint": "這個職業是幫人看病的。"
+       "answer": "他聽到彈琴唱歌的聲音。",
+       "hint": "是一種很好聽的聲音。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "孔子聽到琴聲歌聲後為什麼笑了？",
+       "q_py": "kǒng zǐ tīng dào qín shēng gē shēng hòu wèi shén me xiào le",
+       "q_en": "Why did Confucius smile after hearing the music and singing?",
+       "keywords": [
+        "小地方",
+        "小城",
+        "大材小用",
+        "牛刀",
+        "殺雞",
+        "高興",
+        "開心",
+        "开心"
+       ],
+       "answer": "因為武城只是個小地方，子游卻用禮樂來治理，孔子覺得好像「殺雞用牛刀」，也很高興。",
+       "hint": "武城是大城市還是小地方？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「牛刀小試」現在是什麼意思？",
+       "q_py": "niú dāo xiǎo shì xiàn zài shì shén me yì si",
+       "q_en": "What does the idiom \"a small trial of the ox-cleaver\" mean today?",
+       "keywords": [
+        "本領",
+        "本事",
+        "能力",
+        "才能",
+        "小事",
+        "稍微",
+        "大材小用"
+       ],
+       "answer": "比喻有大本領的人，先在小事情上稍微展現一下能力。",
+       "hint": "「牛刀」代表很大的本領喔。"
       },
       {
        "type": "open",
-       "q": "孫中山為了理想努力很多年。你有什麼理想？你會怎麼努力？",
-       "sample": "我想當科學家，所以我每天認真學數學和自然。",
-       "praise": "有理想又肯努力，你很了不起！"
+       "level": "evaluate",
+       "q": "你有沒有「牛刀小試」的經驗？說說看。",
+       "q_py": "nǐ yǒu méi yǒu niú dāo xiǎo shì de jīng yàn shuō shuō kàn",
+       "q_en": "Have you ever had a \"small trial of the ox-cleaver\" experience? Tell us about it.",
+       "sample": "我很會畫畫，有一次只是幫班上畫海報，大家都說畫得很好。",
+       "praise": "你很會把成語用在生活裡！"
       }
      ]
     },
     "m": {
-     "id": "AkdZxAVw1hY",
-     "title": "成語任務 04｜愚公移山",
+     "id": "mksQeN8qI9A",
+     "title": "成語任務 03｜世外桃源",
      "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・堅持",
-     "why": "出自《列子》的經典寓言，動畫講解成語出處與寓意，適合中學生思考毅力與堅持。",
+     "topic": "成語出處・陶淵明〈桃花源記〉",
+     "why": "取材自陶淵明〈桃花源記〉，適合中學生認識古文名篇、作者的理想世界與成語的引申用法。",
      "quiz": [
       {
        "type": "fact",
-       "q": "愚公想移走的是什麼？",
+       "level": "retrieve",
+       "q": "發現桃花源的人是做什麼工作的？",
+       "q_py": "fā xiàn táo huā yuán de rén shì zuò shén me gōng zuò de",
+       "q_en": "What was the job of the person who discovered the Peach Blossom Land?",
        "keywords": [
-        "山",
-        "大山",
-        "兩座山",
-        "两座山",
-        "太行",
-        "王屋"
+        "漁夫",
+        "渔夫",
+        "漁人",
+        "渔人",
+        "打魚",
+        "捕魚",
+        "捕鱼",
+        "打鱼"
        ],
-       "answer": "愚公想移走擋在家門前的太行山和王屋山兩座大山。",
-       "hint": "成語最後一個字。"
+       "answer": "他是武陵的一位漁夫。",
+       "hint": "他每天划船到溪裡工作。"
       },
       {
        "type": "fact",
-       "q": "有人笑愚公太傻，愚公說移山的工作要靠誰一直做下去？",
+       "level": "retrieve",
+       "q": "桃花源裡的人說，他們的祖先是為了躲避哪個朝代的戰亂才搬來的？",
+       "q_py": "táo huā yuán lǐ de rén shuō tā men de zǔ xiān shì wèi le duǒ bì nǎ ge cháo dài de zhàn luàn cái bān lái de",
+       "q_en": "The people of Peach Blossom Land said their ancestors moved there to escape the wars of which dynasty?",
        "keywords": [
-        "子孫",
-        "子孙",
-        "兒子",
-        "儿子",
-        "孫子",
-        "孙子",
-        "後代",
-        "后代",
-        "子子孫孫",
-        "子子孙孙"
+        "秦",
+        "秦朝",
+        "秦代"
        ],
-       "answer": "愚公說自己做不完，還有兒子、孫子，子子孫孫一代接一代挖下去，山總會被移平。",
-       "hint": "想一想家裡一代一代的人。"
+       "answer": "他們的祖先是為了躲避秦朝的戰亂。",
+       "hint": "是統一六國的那個朝代。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "漁夫離開後再帶人去找，為什麼再也找不到桃花源？",
+       "q_py": "yú fū lí kāi hòu zài dài rén qù zhǎo wèi shén me zài yě zhǎo bú dào táo huā yuán",
+       "q_en": "After the fisherman left and came back with others, why could they never find the Peach Blossom Land again?",
+       "keywords": [
+        "打擾",
+        "打扰",
+        "不想被",
+        "說出去",
+        "告訴",
+        "不存在",
+        "理想",
+        "想像",
+        "隱藏",
+        "秘密",
+        "不願"
+       ],
+       "answer": "桃花源的人請他不要說出去，他們不想被外界打擾；這也暗示桃花源是作者心中難以找到的理想世界。",
+       "hint": "桃花源的人臨別時拜託了漁夫什麼事？"
       },
       {
        "type": "open",
-       "q": "你覺得愚公是真的「愚」嗎？有沒有比移山更好的辦法？說說你的看法。",
-       "sample": "我覺得他不愚，因為他很有毅力；但也可以考慮搬家，要看哪個方法更合適。",
-       "praise": "你能從不同角度思考，很有見解！"
+       "level": "interpret",
+       "q": "「世外桃源」現在用來比喻什麼？請造一個句子。",
+       "q_py": "shì wài táo yuán xiàn zài yòng lái bǐ yù shén me qǐng zào yí ge jù zi",
+       "q_en": "What is \"a land of peach blossoms beyond the world\" used to describe today? Please make a sentence with it.",
+       "sample": "比喻環境優美、安寧，不受外界打擾的地方。例：這座山中小村安靜美麗，簡直是世外桃源。",
+       "praise": "你的句子用得很恰當！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得陶淵明寫〈桃花源記〉想表達什麼？你心中的世外桃源是什麼樣子？",
+       "q_py": "nǐ jué de táo yuān míng xiě táo huā yuán jì xiǎng biǎo dá shén me nǐ xīn zhōng de shì wài táo yuán shì shén me yàng zi",
+       "q_en": "What do you think Tao Yuanming wanted to express in \"The Peach Blossom Spring\"? What does your own ideal paradise look like?",
+       "sample": "他生活在亂世，想表達對和平、純樸生活的嚮往。我心中的世外桃源是沒有競爭壓力、大家互相幫助的地方。",
+       "praise": "你的想法很有深度！"
       }
      ]
     }
    }
   },
   {
-   "date": "2026-11-22",
+   "date": "2026-12-14",
    "picks": {
     "k": {
-     "id": "dTl54xQWFF8",
-     "title": "兒童有聲繪本《生氣湯》",
-     "channel": "格子酱讲绘本",
-     "topic": "繪本・情緒管理",
-     "why": "經典情緒繪本，用煮「生氣湯」的方式教孩子把壞心情說出來、發洩掉，適合幼兒認識生氣。",
+     "id": "jqZ-ulpz5CA",
+     "title": "佳佳老師說故事 EP45《差不多先生》",
+     "channel": "佳佳老師說故事",
+     "topic": "生活故事・做事要認真仔細",
+     "why": "佳佳老師用溫柔的語氣講胡適筆下的「差不多先生」，句子簡單又好笑，適合幼兒學習做事要細心、不馬虎。",
      "quiz": [
       {
        "type": "fact",
-       "q": "這個故事裡煮的是什麼湯？",
+       "level": "retrieve",
+       "q": "媽媽叫差不多先生去買紅糖，他買回來什麼？",
+       "q_py": "mā ma jiào chà bù duō xiān shēng qù mǎi hóng táng tā mǎi huí lái shén me",
+       "q_en": "Mom asked Mr. Almost-Good-Enough to buy brown sugar. What did he bring back?",
        "keywords": [
-        "生氣湯",
-        "生氣",
-        "生气汤",
-        "生气"
+        "白糖",
+        "白砂糖",
+        "白色的糖"
        ],
-       "answer": "煮的是「生氣湯」，把生氣的心情都放進湯裡。",
-       "hint": "故事的名字就有答案喔！"
+       "answer": "他買回來的是白糖。",
+       "hint": "不是紅色的，是另一種顏色的糖喔。"
       },
       {
        "type": "fact",
-       "q": "故事裡的小朋友一開始心情怎麼樣？",
+       "level": "retrieve",
+       "q": "差不多先生最常說的一句話是什麼？",
+       "q_py": "chà bù duō xiān shēng zuì cháng shuō de yí jù huà shì shén me",
+       "q_en": "What is the thing Mr. Almost-Good-Enough says most often?",
        "keywords": [
-        "生氣",
-        "生气",
-        "不開心",
-        "不开心",
-        "難過",
-        "难过",
-        "氣",
-        "不高興"
+        "差不多",
+        "凡事只要差不多",
+        "不是差不多嗎"
        ],
-       "answer": "他今天過得很不順，心情很生氣、很不開心。",
-       "hint": "想一想這碗湯的名字。"
+       "answer": "他最常說：「差不多就好了！」",
+       "hint": "就是他的名字喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼差不多先生常常把事情做錯？",
+       "q_py": "wèi shén me chà bù duō xiān shēng cháng cháng bǎ shì qíng zuò cuò",
+       "q_en": "Why does Mr. Almost-Good-Enough often get things wrong?",
+       "keywords": [
+        "不仔細",
+        "不認真",
+        "馬虎",
+        "隨便",
+        "粗心",
+        "不細心",
+        "马虎",
+        "随便"
+       ],
+       "answer": "因為他做事不仔細、很馬虎，覺得差不多就可以了。",
+       "hint": "想一想，他做事的時候認不認真？"
       },
       {
        "type": "open",
-       "q": "你生氣的時候，會用什麼方法讓自己好一點？",
-       "sample": "我會深呼吸，然後抱抱媽媽。",
-       "praise": "你很會照顧自己的心情！"
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "sample": "做事情要認真、仔細，不能只是差不多，不然會出錯。",
+       "praise": "你說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你有沒有做事情「差不多」的時候？後來怎麼了？",
+       "q_py": "nǐ yǒu méi yǒu zuò shì qíng chà bù duō de shí hòu hòu lái zěn me le",
+       "q_en": "Have you ever done something in an \"almost good enough\" way? What happened after that?",
+       "sample": "有，我收玩具沒有收好，後來積木不見了，下次我要仔細收好。",
+       "praise": "謝謝你分享自己的經驗！"
       }
      ]
     },
     "p1": {
-     "id": "-t3CzKqvSeQ",
-     "title": "伊索寓言《老鼠報恩》",
-     "channel": "FOOD超人",
-     "topic": "寓言・知恩圖報",
-     "why": "經典伊索寓言「獅子與老鼠」，告訴孩子小小的朋友也能幫大忙，情節簡單易懂。",
+     "id": "aFYODQfzoWY",
+     "title": "聽聽成語故事 19【邯鄲學步】",
+     "channel": "momokids 親子台",
+     "topic": "成語故事・不要盲目模仿",
+     "why": "親子台姐姐用生動的方式講「邯鄲學步」，故事短、道理清楚，適合低年級認識成語並學會做自己。",
      "quiz": [
       {
        "type": "fact",
-       "q": "故事裡的大獅子一開始抓住了誰？",
+       "level": "retrieve",
+       "q": "故事裡的年輕人到哪裡去學走路？",
+       "q_py": "gù shì lǐ de nián qīng rén dào nǎ lǐ qù xué zǒu lù",
+       "q_en": "Where did the young man in the story go to learn how to walk?",
        "keywords": [
-        "老鼠",
-        "小老鼠",
-        "鼠"
+        "邯鄲",
+        "趙國",
+        "邯郸",
+        "赵国"
        ],
-       "answer": "獅子抓住了一隻小老鼠，後來放了牠。",
-       "hint": "是一隻小小的、會吱吱叫的動物。"
+       "answer": "他到趙國的邯鄲去學走路。",
+       "hint": "答案就在成語的前兩個字裡！"
       },
       {
        "type": "fact",
-       "q": "獅子被網子困住時，老鼠怎麼救牠？",
+       "level": "retrieve",
+       "q": "年輕人最後是怎麼回家的？",
+       "q_py": "nián qīng rén zuì hòu shì zěn me huí jiā de",
+       "q_en": "How did the young man get home in the end?",
        "keywords": [
-        "咬",
-        "咬斷",
-        "咬破",
-        "咬開",
-        "牙齒"
+        "爬",
+        "爬回",
+        "爬著"
        ],
-       "answer": "小老鼠用牙齒把網子的繩子咬斷，救出了獅子。",
-       "hint": "老鼠的牙齒很利喔！"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有幫助過別人，或是被別人幫助過？說說看。",
-       "sample": "同學忘了帶橡皮擦，我借給他用。",
-       "praise": "你也是個會幫忙的好朋友！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "xz3oaGnHe4o",
-     "title": "「看動畫．學歷史」第二集：屈原（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・愛國與端午節",
-     "why": "以動畫介紹戰國時代愛國詩人屈原，並連結端午節由來，適合中高年級認識歷史人物。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "屈原是戰國時代哪一個國家的人？",
-       "keywords": [
-        "楚國",
-        "楚",
-        "楚国"
-       ],
-       "answer": "屈原是戰國時代楚國的大臣和詩人。",
-       "hint": "這個國家的名字只有一個字，也出現在「楚河漢界」裡。"
+       "answer": "他最後只好爬著回家。",
+       "hint": "他連路都不會走了，只能用手和腳……"
       },
       {
        "type": "fact",
-       "q": "人們在哪一個節日紀念屈原？",
+       "level": "infer",
+       "q": "為什麼年輕人連自己原來的走法也忘了？",
+       "q_py": "wèi shén me nián qīng rén lián zì jǐ yuán lái de zǒu fǎ yě wàng le",
+       "q_en": "Why did the young man even forget his own original way of walking?",
        "keywords": [
-        "端午",
-        "端午節",
-        "端午节",
-        "五月節",
-        "粽子節",
-        "龍舟節"
-       ],
-       "answer": "人們在端午節包粽子、划龍舟來紀念屈原。",
-       "hint": "這一天大家會吃粽子、划龍舟。"
-      },
-      {
-       "type": "open",
-       "q": "你覺得屈原身上有什麼值得我們學習的地方？",
-       "sample": "他很愛自己的國家，就算不被相信也堅持說真話。",
-       "praise": "你想得很深入，說得真好！"
-      }
-     ]
-    },
-    "m": {
-     "id": "E3KbpTSX2d4",
-     "title": "成語任務 16｜東施效顰",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・做自己",
-     "why": "從《莊子》中東施模仿西施的故事認識成語出處，引導中學生思考盲目模仿與做自己。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「東施效顰」裡，東施模仿的是誰？",
-       "keywords": [
-        "西施"
-       ],
-       "answer": "東施模仿的是美女西施皺眉頭的樣子。",
-       "hint": "她是中國古代四大美女之一。"
-      },
-      {
-       "type": "fact",
-       "q": "「東施效顰」現在用來形容什麼？",
-       "keywords": [
-        "盲目模仿",
-        "胡亂模仿",
+        "只顧",
         "模仿",
         "學別人",
-        "弄巧成拙",
-        "效果更差",
-        "反而更醜"
+        "丟掉",
+        "不練",
+        "放棄",
+        "忘了自己",
+        "学别人"
        ],
-       "answer": "形容不顧自身條件，盲目模仿別人，結果反而更糟。",
-       "hint": "「效」就是模仿的意思。"
+       "answer": "因為他一心只想模仿別人，把自己原來的走法丟掉了，結果新的沒學會，舊的也忘了。",
+       "hint": "他把心思都放在學誰身上？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「邯鄲學步」這個成語是在說什麼樣的人？",
+       "q_py": "hán dān xué bù zhè ge chéng yǔ shì zài shuō shén me yàng de rén",
+       "q_en": "What kind of person does the idiom \"learning to walk in Handan\" describe?",
+       "keywords": [
+        "模仿",
+        "盲目",
+        "學別人",
+        "照著別人",
+        "失去自己",
+        "学别人"
+       ],
+       "answer": "是在說一味模仿別人，結果沒學會，反而把自己原本的本領也丟掉的人。",
+       "hint": "想一想年輕人做了什麼事？"
       },
       {
        "type": "open",
-       "q": "你覺得向別人學習和盲目模仿有什麼不同？",
-       "sample": "學習是了解別人好在哪裡再用在自己身上，盲目模仿只是照抄外表。",
-       "praise": "你分辨得很清楚，很有見解！"
+       "level": "evaluate",
+       "q": "你覺得向別人學習和盲目模仿有什麼不一樣？",
+       "q_py": "nǐ jué de xiàng bié rén xué xí hé máng mù mó fǎng yǒu shén me bù yí yàng",
+       "q_en": "What do you think is the difference between learning from others and blindly copying them?",
+       "sample": "學習是學別人的優點，再變成自己的；盲目模仿是什麼都照抄，最後失去自己。",
+       "praise": "你想得很清楚，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "jkTr5jn5jgw",
+     "title": "寶吉祥成語故事 第一輯《塞翁失馬》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・禍福相依",
+     "why": "取材自《淮南子》的經典成語故事，情節有好幾次轉折，適合中高年級練習推論因果、理解「禍福相依」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "塞翁家裡走失的是什麼動物？",
+       "q_py": "sài wēng jiā lǐ zǒu shī de shì shén me dòng wù",
+       "q_en": "What animal ran away from the old man's home at the border?",
+       "keywords": [
+        "馬"
+       ],
+       "answer": "塞翁家走失的是一匹馬。",
+       "hint": "答案就在成語裡！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "塞翁的兒子騎馬時發生了什麼事？",
+       "q_py": "sài wēng de ér zi qí mǎ shí fā shēng le shén me shì",
+       "q_en": "What happened to the old man's son when he was riding a horse?",
+       "keywords": [
+        "摔斷",
+        "跌斷",
+        "摔傷",
+        "斷了腿",
+        "腿斷",
+        "摔下",
+        "跌下",
+        "摔断"
+       ],
+       "answer": "他從馬上摔下來，把腿摔斷了。",
+       "hint": "他不小心從馬背上……"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼兒子摔斷了腿，最後反而是一件好事？",
+       "q_py": "wèi shén me ér zi shuāi duàn le tuǐ zuì hòu fǎn ér shì yí jiàn hǎo shì",
+       "q_en": "Why did the son's broken leg turn out to be a good thing in the end?",
+       "keywords": [
+        "打仗",
+        "當兵",
+        "上戰場",
+        "從軍",
+        "保住",
+        "活下來",
+        "不用去",
+        "打仗",
+        "战争",
+        "戰爭"
+       ],
+       "answer": "因為後來發生戰爭，年輕人都要去當兵打仗，他因為腿傷不用去，保住了性命。",
+       "hint": "後來國家發生了什麼大事？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「塞翁失馬，焉知非福」是什麼意思？",
+       "q_py": "sài wēng shī mǎ yān zhī fēi fú shì shén me yì si",
+       "q_en": "What does \"the old man lost his horse, but who knows if it isn't a blessing\" mean?",
+       "sample": "壞事可能會變成好事，好事也可能變成壞事，遇到事情不要太早下結論。",
+       "praise": "你解釋得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得塞翁面對好事和壞事的態度值得學習嗎？為什麼？",
+       "q_py": "nǐ jué de sài wēng miàn duì hǎo shì hé huài shì de tài dù zhí dé xué xí ma wèi shén me",
+       "q_en": "Do you think the old man's attitude toward good and bad events is worth learning from? Why?",
+       "sample": "值得，因為他不會太開心也不會太難過，心情平靜，比較能冷靜面對變化。",
+       "praise": "你有自己的想法，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "KdUJ8qQxRCM",
+     "title": "成語任務 02｜胸有成竹",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・文與可畫竹",
+     "why": "取材自蘇軾記述北宋畫家文與可畫竹的故事，適合中學生理解「觀察與準備」的價值，並學習成語的出處與用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「胸有成竹」的故事裡，那位畫家最擅長畫什麼？",
+       "q_py": "xiōng yǒu chéng zhú de gù shì lǐ nà wèi huà jiā zuì shàn cháng huà shén me",
+       "q_en": "In the story behind \"having a bamboo already in one's chest,\" what was the painter best at painting?",
+       "keywords": [
+        "竹",
+        "竹子"
+       ],
+       "answer": "他最擅長畫竹子。",
+       "hint": "答案就藏在成語的最後一個字。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這位擅長畫竹的北宋畫家叫什麼名字？",
+       "q_py": "zhè wèi shàn cháng huà zhú de běi sòng huà jiā jiào shén me míng zi",
+       "q_en": "What was the name of this Northern Song painter who was good at painting bamboo?",
+       "keywords": [
+        "文與可",
+        "文同",
+        "文与可"
+       ],
+       "answer": "他叫文與可，本名文同。",
+       "hint": "他姓「文」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "畫家為什麼能一下筆就把竹子畫得那麼好？",
+       "q_py": "huà jiā wèi shén me néng yí xià bǐ jiù bǎ zhú zi huà de nà me hǎo",
+       "q_en": "Why could the painter paint bamboo so well as soon as he put brush to paper?",
+       "keywords": [
+        "觀察",
+        "仔細看",
+        "种竹",
+        "種竹",
+        "研究",
+        "心裡",
+        "心中",
+        "熟悉",
+        "观察"
+       ],
+       "answer": "因為他長期種竹、仔細觀察竹子在各種時候的樣子，心中早就有完整的竹子形象。",
+       "hint": "他平常花了很多時間做什麼？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「胸有成竹」現在多用來形容什麼樣的情況？請造一個句子。",
+       "q_py": "xiōng yǒu chéng zhú xiàn zài duō yòng lái xíng róng shén me yàng de qíng kuàng qǐng zào yí ge jù zi",
+       "q_en": "What kind of situation is \"having a bamboo already in one's chest\" used to describe today? Please make a sentence with it.",
+       "sample": "形容做事之前已有周全的準備和把握。例：他複習得很充分，考試時胸有成竹。",
+       "praise": "你的句子用得很恰當！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得「胸有成竹」和「自信滿滿」有什麼不同？哪一種更可靠？",
+       "q_py": "nǐ jué de xiōng yǒu chéng zhú hé zì xìn mǎn mǎn yǒu shén me bù tóng nǎ yì zhǒng gèng kě kào",
+       "q_en": "How do you think \"having a bamboo in one's chest\" differs from simply being full of confidence? Which is more reliable?",
+       "sample": "胸有成竹的把握來自長期觀察和準備，比只是感覺自信更可靠；沒有準備的自信可能只是自大。",
+       "praise": "你的比較很有見地！"
       }
      ]
     }
    }
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-12-13",
    "picks": {
     "k": {
-     "id": "Ydrp-PGWErI",
-     "title": "佳佳老師說故事 EP217《小紅帽》",
+     "id": "WAk7KooEEK0",
+     "title": "佳佳老師說故事 EP225《三隻小豬》",
      "channel": "佳佳老師說故事",
-     "topic": "童話・注意安全",
-     "why": "大家熟悉的經典童話，角色清楚，適合和孩子聊「不跟陌生人走」。",
+     "topic": "經典童話・認真不偷懶",
+     "why": "佳佳老師用溫柔的語氣講大家熟悉的《三隻小豬》，情節重複、好記，適合幼兒學習做事要認真。",
      "quiz": [
       {
        "type": "fact",
-       "q": "小紅帽要去看誰？",
+       "level": "retrieve",
+       "q": "三隻小豬的大哥用什麼蓋房子？",
+       "q_py": "sān zhī xiǎo zhū de dà gē yòng shén me gài fáng zi",
+       "q_en": "What did the oldest of the three little pigs use to build his house?",
        "keywords": [
-        "奶奶",
-        "外婆",
-        "祖母",
-        "姥姥",
-        "婆婆"
+        "稻草",
+        "草",
+        "茅草",
+        "乾草"
        ],
-       "answer": "小紅帽要去看生病的奶奶。",
-       "hint": "是家裡年紀很大的長輩。"
+       "answer": "豬大哥用稻草蓋房子。",
+       "hint": "是一種很輕、很軟的東西喔。"
       },
       {
        "type": "fact",
-       "q": "小紅帽在森林裡遇到了什麼動物？",
+       "level": "retrieve",
+       "q": "是誰把小豬的房子吹倒了？",
+       "q_py": "shì shéi bǎ xiǎo zhū de fáng zi chuī dǎo le",
+       "q_en": "Who blew down the little pigs' houses?",
        "keywords": [
         "狼",
         "大野狼",
         "野狼",
         "大灰狼"
        ],
-       "answer": "小紅帽在森林裡遇到了大野狼。",
-       "hint": "牠有尖尖的牙齒，會嗷嗚叫。"
+       "answer": "是大野狼把房子吹倒了。",
+       "hint": "是一隻很兇的動物！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼大野狼吹不倒磚頭蓋的房子？",
+       "q_py": "wèi shén me dà yě láng chuī bù dǎo zhuān tóu gài de fáng zi",
+       "q_en": "Why couldn't the big bad wolf blow down the brick house?",
+       "keywords": [
+        "堅固",
+        "牢固",
+        "結實",
+        "很硬",
+        "硬",
+        "穩",
+        "重",
+        "坚固",
+        "结实"
+       ],
+       "answer": "因為磚頭房子很堅固、很結實，怎麼吹都不會倒。",
+       "hint": "想一想，磚頭摸起來是什麼感覺？"
       },
       {
        "type": "open",
-       "q": "如果有不認識的人叫你跟他走，你會怎麼做？",
-       "sample": "我會說不要，然後去找爸爸媽媽。",
-       "praise": "你很會保護自己，好棒！"
+       "level": "interpret",
+       "q": "這個故事告訴我們，做事情的時候要怎麼樣？",
+       "q_py": "zhè ge gù shì gào sù wǒ men zuò shì qíng de shí hòu yào zěn me yàng",
+       "q_en": "What does this story teach us about how we should do things?",
+       "sample": "做事情要認真、不偷懶，把事情做好，遇到困難才不害怕。",
+       "praise": "你說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你最喜歡哪一隻小豬？為什麼？",
+       "q_py": "nǐ zuì xǐ huān nǎ yì zhī xiǎo zhū wèi shén me",
+       "q_en": "Which little pig do you like best? Why?",
+       "sample": "我最喜歡豬小弟，因為他很認真蓋房子，還保護了哥哥們。",
+       "praise": "你有自己的想法，很棒！"
       }
      ]
     },
     "p1": {
-     "id": "K_kN-7skvjg",
-     "title": "伊索寓言《太陽和風》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・溫和的力量",
-     "why": "經典伊索寓言，比賽情節簡單有趣，低年級容易懂「溫和比用力更有效」。",
+     "id": "CjHjTE7NkOQ",
+     "title": "聽聽成語故事 34【揠苗助長】",
+     "channel": "momokids 親子台",
+     "topic": "成語・欲速則不達",
+     "why": "MOMO 歡樂谷的哥哥用生動的方式講成語由來，故事短、道理清楚，適合低年級認識第一批成語。",
      "quiz": [
       {
        "type": "fact",
-       "q": "故事裡是誰和誰在比賽？",
+       "level": "retrieve",
+       "q": "故事裡的農夫種了什麼？",
+       "q_py": "gù shì lǐ de nóng fū zhòng le shén me",
+       "q_en": "What did the farmer in the story grow?",
        "keywords": [
-        "太陽和風",
-        "風和太陽",
-        "北風",
-        "太陽"
+        "禾苗",
+        "秧苗",
+        "稻子",
+        "稻",
+        "苗",
+        "莊稼",
+        "庄稼"
        ],
-       "answer": "是太陽和風在比賽，看誰比較厲害。",
-       "hint": "一個在天上發光，一個會呼呼地吹。"
+       "answer": "農夫種了禾苗（稻子）。",
+       "hint": "答案就藏在成語的第二個字裡！"
       },
       {
        "type": "fact",
-       "q": "他們比賽要讓路人脫掉什麼？",
+       "level": "retrieve",
+       "q": "農夫用什麼方法讓禾苗長高？",
+       "q_py": "nóng fū yòng shén me fāng fǎ ràng hé miáo zhǎng gāo",
+       "q_en": "What did the farmer do to make the rice seedlings taller?",
        "keywords": [
-        "外套",
-        "大衣",
-        "衣服",
-        "斗篷",
-        "袍子"
+        "拔",
+        "往上拔",
+        "拉",
+        "拔高",
+        "拉高"
        ],
-       "answer": "他們比賽誰能讓路人把外套脫下來。",
-       "hint": "天氣冷的時候穿在最外面的。"
+       "answer": "他把禾苗一棵一棵往上拔高。",
+       "hint": "他用手做了一件事……"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "農夫為什麼要把禾苗往上拔？",
+       "q_py": "nóng fū wèi shén me yào bǎ hé miáo wǎng shàng bá",
+       "q_en": "Why did the farmer pull the seedlings upward?",
+       "keywords": [
+        "太慢",
+        "長得慢",
+        "很慢",
+        "心急",
+        "著急",
+        "急",
+        "快一點",
+        "快點",
+        "长得慢",
+        "着急"
+       ],
+       "answer": "因為他覺得禾苗長得太慢，心裡很著急，想讓它們快點長大。",
+       "hint": "他對禾苗長大的速度滿意嗎？"
       },
       {
        "type": "open",
-       "q": "你想請別人幫忙時，會用什麼方法好好說？",
-       "sample": "我會說「請你幫我好嗎？謝謝你！」",
-       "praise": "溫柔有禮貌，大家都喜歡你！"
+       "level": "interpret",
+       "q": "「揠苗助長」這個成語是什麼意思？",
+       "q_py": "yà miáo zhù zhǎng zhè ge chéng yǔ shì shén me yì si",
+       "q_en": "What does the idiom \"pulling up seedlings to help them grow\" mean?",
+       "sample": "比喻做事太心急，不按照事情本來的道理，結果反而把事情弄壞了。",
+       "praise": "你說得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是農夫，你會怎麼讓禾苗長得更好？",
+       "q_py": "rú guǒ nǐ shì nóng fū nǐ huì zěn me ràng hé miáo zhǎng de gèng hǎo",
+       "q_en": "If you were the farmer, how would you help the seedlings grow better?",
+       "sample": "我會每天幫禾苗澆水、除草、施肥，耐心等它們慢慢長大。",
+       "praise": "好有耐心的想法！"
       }
      ]
     },
     "p2": {
-     "id": "V-7jknRnMTA",
-     "title": "「看動畫．學歷史」第十四集：諸葛亮（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・智慧與盡忠",
-     "why": "以動畫介紹三國名人諸葛亮，連結「三顧茅廬」等典故，適合中高年級認識歷史人物。",
+     "id": "WcJV1btyDe4",
+     "title": "寶吉祥成語故事 第二輯《破釜沉舟》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・項羽與決心",
+     "why": "用動畫講項羽在巨鹿之戰下定決心的歷史故事，讓中高年級認識成語出處與楚漢時代的人物。",
      "quiz": [
       {
        "type": "fact",
-       "q": "諸葛亮是哪個時代的人？",
+       "level": "retrieve",
+       "q": "「破釜沉舟」的故事主角是誰？",
+       "q_py": "pò fǔ chén zhōu de gù shì zhǔ jiǎo shì shéi",
+       "q_en": "Who is the main character of the story \"break the pots and sink the boats\"?",
        "keywords": [
-        "三國",
-        "三國時代",
-        "三國時期",
-        "蜀漢",
-        "蜀國"
+        "項羽",
+        "项羽",
+        "楚霸王",
+        "西楚霸王"
        ],
-       "answer": "諸葛亮是三國時代的人，幫助劉備建立蜀漢。",
-       "hint": "這個時代有魏、蜀、吳三個國家。"
+       "answer": "主角是楚國的將軍項羽。",
+       "hint": "他後來被稱為「西楚霸王」。"
       },
       {
        "type": "fact",
-       "q": "諸葛亮主要輔佐哪一位君主？",
+       "level": "retrieve",
+       "q": "項羽帶兵渡過河以後，把船怎麼樣了？",
+       "q_py": "xiàng yǔ dài bīng dù guò hé yǐ hòu bǎ chuán zěn me yàng le",
+       "q_en": "After Xiang Yu led his army across the river, what did he do to the boats?",
        "keywords": [
-        "劉備",
-        "劉禪",
-        "劉皇叔",
-        "阿斗"
+        "沉",
+        "鑿沉",
+        "弄沉",
+        "沉掉",
+        "沉到",
+        "鑿破",
+        "凿沉"
        ],
-       "answer": "諸葛亮輔佐劉備，劉備去世後又輔佐他的兒子劉禪。",
-       "hint": "這個人曾經三次去拜訪諸葛亮。"
+       "answer": "他下令把船全部鑿沉。",
+       "hint": "答案就在成語的後兩個字裡。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "項羽為什麼要打破鍋子、弄沉船隻？",
+       "q_py": "xiàng yǔ wèi shén me yào dǎ pò guō zi nòng chén chuán zhī",
+       "q_en": "Why did Xiang Yu break the cooking pots and sink the boats?",
+       "keywords": [
+        "退路",
+        "沒有退路",
+        "不能回頭",
+        "決心",
+        "决心",
+        "拚命",
+        "拼命",
+        "只能前進",
+        "往前",
+        "不能後退"
+       ],
+       "answer": "他要讓士兵知道已經沒有退路，只能拚命往前打，一定要打贏。",
+       "hint": "沒有船、沒有鍋子，士兵還能回家嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "後來我們用「破釜沉舟」比喻什麼？",
+       "q_py": "hòu lái wǒ men yòng pò fǔ chén zhōu bǐ yù shén me",
+       "q_en": "What do we use \"break the pots and sink the boats\" to describe today?",
+       "keywords": [
+        "決心",
+        "决心",
+        "下定決心",
+        "不顧一切",
+        "不顾一切",
+        "全力以赴",
+        "拚到底",
+        "沒有退路"
+       ],
+       "answer": "比喻下定決心、不顧一切，非要把事情做成功不可。",
+       "hint": "想想項羽那時的心情。"
       },
       {
        "type": "open",
-       "q": "你覺得諸葛亮身上最值得學習的地方是什麼？為什麼？",
-       "sample": "我想學他做事認真、到最後都不放棄。",
-       "praise": "你看得很深入，說得很好！"
+       "level": "evaluate",
+       "q": "你覺得項羽的做法太冒險嗎？為什麼？",
+       "q_py": "nǐ jué de xiàng yǔ de zuò fǎ tài mào xiǎn ma wèi shén me",
+       "q_en": "Do you think what Xiang Yu did was too risky? Why?",
+       "sample": "有一點冒險，萬一打輸就沒辦法撤退；但這樣能讓士兵團結一心、拚盡全力，所以最後打贏了。",
+       "praise": "你能從兩方面思考，很棒！"
       }
      ]
     },
     "m": {
-     "id": "OA49WNo7zqs",
-     "title": "成語任務 12｜江郎才盡",
+     "id": "c71SmZAoh0Y",
+     "title": "成語任務 05｜孺子可教",
      "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・持續學習",
-     "why": "從南朝文人江淹的故事認識成語出處，適合中學生思考才華與努力的關係。",
+     "topic": "成語出處・張良與黃石公",
+     "why": "取材自《史記・留侯世家》張良拾履的故事，適合中學生討論謙虛、耐心與成語的古今用法。",
      "quiz": [
       {
        "type": "fact",
-       "q": "「江郎才盡」的「江郎」指的是誰？",
+       "level": "retrieve",
+       "q": "老人故意把什麼東西掉到橋下？",
+       "q_py": "lǎo rén gù yì bǎ shén me dōng xi diào dào qiáo xià",
+       "q_en": "What did the old man drop under the bridge on purpose?",
        "keywords": [
-        "江淹"
+        "鞋",
+        "鞋子",
+        "草鞋",
+        "履"
        ],
-       "answer": "「江郎」指南朝的文學家江淹。",
-       "hint": "他姓江，是南朝很有名的文人。"
+       "answer": "老人故意把鞋子掉到橋下。",
+       "hint": "是穿在腳上的東西。"
       },
       {
        "type": "fact",
-       "q": "「江郎才盡」現在用來形容什麼情況？",
+       "level": "retrieve",
+       "q": "老人最後送給張良一本什麼書？",
+       "q_py": "lǎo rén zuì hòu sòng gěi zhāng liáng yì běn shén me shū",
+       "q_en": "What book did the old man finally give Zhang Liang?",
        "keywords": [
-        "才思減退",
-        "才華用盡",
-        "寫不出",
-        "沒有靈感",
-        "才能減退",
-        "才華消失",
-        "才氣衰退"
+        "兵法",
+        "太公兵法",
+        "兵書",
+        "兵书"
        ],
-       "answer": "形容一個人的才華、文思減退，寫不出好作品。",
-       "hint": "想想「才盡」兩個字的意思。"
+       "answer": "他送給張良一本《太公兵法》。",
+       "hint": "是一本教人怎麼帶兵打仗的書。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "老人為什麼故意讓張良撿鞋、一再約他早上見面？",
+       "q_py": "lǎo rén wèi shén me gù yì ràng zhāng liáng jiǎn xié yí zài yuē tā zǎo shàng jiàn miàn",
+       "q_en": "Why did the old man deliberately make Zhang Liang pick up his shoe and keep asking him to meet early in the morning?",
+       "keywords": [
+        "考驗",
+        "考验",
+        "測試",
+        "試探",
+        "耐心",
+        "誠意",
+        "诚意",
+        "謙虛",
+        "值不值得",
+        "品格"
+       ],
+       "answer": "老人在考驗張良有沒有耐心、夠不夠謙虛誠懇，值不值得把兵法傳給他。",
+       "hint": "老人是在看張良的哪些品格？"
       },
       {
        "type": "open",
-       "q": "你認為怎麼做才能讓自己不會「江郎才盡」？",
-       "sample": "要一直閱讀、多練習寫作，不能只靠以前的成績。",
-       "praise": "你懂得持續努力的重要，很有見解！"
+       "level": "interpret",
+       "q": "「孺子可教」這句話是什麼意思？",
+       "q_py": "rú zǐ kě jiào zhè jù huà shì shén me yì si",
+       "q_en": "What does the phrase \"this young man can be taught\" mean?",
+       "sample": "稱讚年輕人有潛力、肯虛心學習，值得好好栽培教導。出自《史記・留侯世家》。",
+       "praise": "你理解得很透徹！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是張良，遇到這樣無禮的老人，你會怎麼做？為什麼？",
+       "q_py": "rú guǒ nǐ shì zhāng liáng yù dào zhè yàng wú lǐ de lǎo rén nǐ huì zěn me zuò wèi shén me",
+       "q_en": "If you were Zhang Liang and met such a rude old man, what would you do? Why?",
+       "sample": "我可能一開始會不高興，但會像張良一樣忍耐、尊重長輩，因為有時候別人是在考驗我們的態度。",
+       "praise": "你的想法很有深度！"
       }
      ]
     }
    }
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-12",
    "picks": {
     "k": {
-     "id": "IP9TPSwStZw",
-     "title": "佳佳老師說故事 EP171《我想大聲說》",
+     "id": "alCihGDal7A",
+     "title": "佳佳老師說故事 EP221《兩個朋友與熊》",
      "channel": "佳佳老師說故事",
-     "topic": "繪本・勇敢表達",
-     "why": "主角有話說不出口，適合和孩子聊「怎麼把心裡的話說出來」。",
+     "topic": "伊索寓言・真正的朋友",
+     "why": "佳佳老師用溫柔的語氣講經典伊索寓言，情節簡單，適合幼兒認識「什麼是好朋友」。",
      "quiz": [
       {
        "type": "fact",
-       "q": "故事裡的小畢遇到什麼困難？",
+       "level": "retrieve",
+       "q": "兩個朋友在森林裡遇到了什麼動物？",
+       "q_py": "liǎng ge péng yǒu zài sēn lín lǐ yù dào le shén me dòng wù",
+       "q_en": "What animal did the two friends meet in the forest?",
        "keywords": [
-        "說不出",
-        "不敢說",
-        "說不出來",
-        "不敢講",
-        "講不出"
+        "熊",
+        "大熊",
+        "狗熊",
+        "黑熊"
        ],
-       "answer": "小畢心裡有好多話想說，可是說不出來。",
-       "hint": "想一想，小畢想做什麼，可是做不到？"
+       "answer": "他們遇到了一隻大熊。",
+       "hint": "答案就在故事的名字裡！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "熊來了，其中一個朋友馬上爬到哪裡去？",
+       "q_py": "xióng lái le qí zhōng yí ge péng yǒu mǎ shàng pá dào nǎ lǐ qù",
+       "q_en": "When the bear came, where did one friend quickly climb to?",
+       "keywords": [
+        "樹",
+        "樹上",
+        "大樹",
+        "树"
+       ],
+       "answer": "他馬上爬到樹上躲起來。",
+       "hint": "是一個高高的地方喔。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "另一個朋友為什麼躺在地上裝死？",
+       "q_py": "lìng yí ge péng yǒu wèi shén me tǎng zài dì shàng zhuāng sǐ",
+       "q_en": "Why did the other friend lie on the ground and pretend to be dead?",
+       "keywords": [
+        "以為",
+        "不會吃",
+        "不吃",
+        "不咬",
+        "傷害",
+        "保護",
+        "騙"
+       ],
+       "answer": "他想讓熊以為他死了，熊就不會傷害他。",
+       "hint": "他爬不上樹，只好想別的辦法保護自己。"
       },
       {
        "type": "open",
-       "q": "你有沒有想說卻不敢說的時候？那時候你怎麼辦？",
-       "sample": "我會先深呼吸，再慢慢說出來。",
-       "praise": "你好勇敢，願意說出來！"
+       "level": "interpret",
+       "q": "這個故事告訴我們，什麼樣的人才是真正的好朋友？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me yàng de rén cái shì zhēn zhèng de hǎo péng yǒu",
+       "q_en": "What does this story teach us about who a true friend is?",
+       "sample": "遇到危險時不會丟下你、會幫助你的人，才是真正的好朋友。",
+       "praise": "你說得真好！"
       },
       {
        "type": "open",
-       "q": "如果小畢是你的朋友，你會怎麼幫他？",
-       "sample": "我會陪在他旁邊，等他慢慢說。",
-       "praise": "你是很體貼的好朋友！"
+       "level": "evaluate",
+       "q": "如果你的朋友遇到危險，你會怎麼做？",
+       "q_py": "rú guǒ nǐ de péng yǒu yù dào wéi xiǎn nǐ huì zěn me zuò",
+       "q_en": "If your friend were in danger, what would you do?",
+       "sample": "我會大聲叫大人來幫忙，不會自己跑掉。",
+       "praise": "你是一個很棒的朋友！"
       }
      ]
     },
     "p1": {
-     "id": "IU1-PxQ2bvQ",
-     "title": "伊索寓言《報恩的小螞蟻》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・感恩",
-     "why": "經典伊索寓言，角色少、因果清楚，低年級容易理解。",
+     "id": "tpRPQlfq3wg",
+     "title": "佳佳老師說故事 EP212《守財奴》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・金錢的意義",
+     "why": "經典伊索寓言，故事短、道理清楚，適合低年級討論錢該怎麼用才有意義。",
      "quiz": [
       {
        "type": "fact",
-       "q": "小螞蟻掉進了哪裡？",
+       "level": "retrieve",
+       "q": "守財奴把他的金子藏在哪裡？",
+       "q_py": "shǒu cái nú bǎ tā de jīn zi cáng zài nǎ lǐ",
+       "q_en": "Where did the miser hide his gold?",
        "keywords": [
-        "河",
-        "水裡",
-        "河裡",
-        "水"
+        "地下",
+        "土裡",
+        "埋",
+        "洞",
+        "院子",
+        "花園",
+        "樹下",
+        "地底"
        ],
-       "answer": "小螞蟻不小心掉進了河裡。",
-       "hint": "牠掉進了有很多水的地方。"
+       "answer": "他把金子埋在地下。",
+       "hint": "他挖了一個洞……"
       },
       {
        "type": "fact",
-       "q": "是誰救了小螞蟻？",
+       "level": "retrieve",
+       "q": "後來金子怎麼了？",
+       "q_py": "hòu lái jīn zi zěn me le",
+       "q_en": "What happened to the gold later?",
        "keywords": [
-        "鴿子",
+        "偷",
+        "不見",
+        "拿走",
+        "沒了",
+        "被挖走"
+       ],
+       "answer": "金子被別人偷走了。",
+       "hint": "有人趁他不在的時候……"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "金子不見了，守財奴的心情怎麼樣？",
+       "q_py": "jīn zi bú jiàn le shǒu cái nú de xīn qíng zěn me yàng",
+       "q_en": "How did the miser feel when the gold was gone?",
+       "keywords": [
+        "難過",
+        "傷心",
+        "哭",
+        "生氣",
+        "著急",
+        "痛苦",
+        "心痛",
+        "伤心"
+       ],
+       "answer": "他非常傷心、難過，還大哭起來。",
+       "hint": "想一想，你最寶貝的東西不見了會怎樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事想告訴我們，錢應該怎麼用才有意義？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men qián yīng gāi zěn me yòng cái yǒu yì yì",
+       "q_en": "What does this story tell us about how money should be used to be meaningful?",
+       "sample": "錢要拿來用在需要的地方，只藏起來不用，就跟石頭一樣沒有用。",
+       "praise": "你想得很仔細！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你有一筆零用錢，你會存起來還是用掉？為什麼？",
+       "q_py": "rú guǒ nǐ yǒu yì bǐ líng yòng qián nǐ huì cún qǐ lái hái shì yòng diào wèi shén me",
+       "q_en": "If you had some pocket money, would you save it or spend it? Why?",
+       "sample": "我會存一部分，留一部分買需要的文具，這樣錢才有用處。",
+       "praise": "你很會規劃喔！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "ei3jNCcy9Ck",
+     "title": "聽聽成語故事 04【對牛彈琴】",
+     "channel": "momokids 親子台",
+     "topic": "成語・說話看對象",
+     "why": "親子台哥哥用故事講成語由來，幫中高年級理解「對牛彈琴」的意思與用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "音樂家第一次彈高雅的曲子時，牛在做什麼？",
+       "q_py": "yīn yuè jiā dì yī cì tán gāo yǎ de qǔ zi shí niú zài zuò shén me",
+       "q_en": "When the musician first played an elegant tune, what was the ox doing?",
+       "keywords": [
+        "吃草",
+        "低頭",
+        "不理",
+        "沒反應",
+        "不理睬",
+        "吃東西"
+       ],
+       "answer": "牛只顧著低頭吃草，一點反應也沒有。",
+       "hint": "牛最喜歡做的事是什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "古代那位對牛彈琴的音樂家叫什麼名字？",
+       "q_py": "gǔ dài nà wèi duì niú tán qín de yīn yuè jiā jiào shén me míng zi",
+       "q_en": "What was the name of the ancient musician who played music to an ox?",
+       "keywords": [
+        "公明儀",
+        "公明仪",
+        "公明"
+       ],
+       "answer": "他叫公明儀。",
+       "hint": "他姓「公明」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "牛為什麼聽不懂高雅的琴聲？",
+       "q_py": "niú wèi shén me tīng bù dǒng gāo yǎ de qín shēng",
+       "q_en": "Why couldn't the ox understand the elegant music?",
+       "keywords": [
+        "動物",
+        "不懂音樂",
+        "不明白",
+        "不了解",
+        "只會吃",
+        "听不懂",
+        "牛是牛"
+       ],
+       "answer": "因為牛是動物，不懂人類的音樂，只對吃草或熟悉的聲音有反應。",
+       "hint": "牛和人一樣懂音樂嗎？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「對牛彈琴」現在用來比喻什麼？請造一個句子。",
+       "q_py": "duì niú tán qín xiàn zài yòng lái bǐ yù shén me qǐng zào yí ge jù zi",
+       "q_en": "What does \"playing the lute to an ox\" mean today? Make a sentence with it.",
+       "sample": "比喻說話不看對象，對不懂的人講深奧的道理。例句：跟小嬰兒講數學題，簡直是對牛彈琴。",
+       "praise": "你的句子很生動！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "有人說，牛聽不懂不是牛的錯，是彈琴的人沒選對方法。你同意嗎？",
+       "q_py": "yǒu rén shuō niú tīng bù dǒng bú shì niú de cuò shì tán qín de rén méi xuǎn duì fāng fǎ nǐ tóng yì ma",
+       "q_en": "Some say it's not the ox's fault it couldn't understand — the musician chose the wrong way. Do you agree?",
+       "sample": "同意。說話或教別人時，要用對方聽得懂的方式，就像後來他彈出蚊子、小牛的聲音，牛就有反應了。",
+       "praise": "你能從不同角度思考，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "YLkMeV_VrtQ",
+     "title": "寶吉祥成語故事 第一輯《刻舟求劍》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・變通",
+     "why": "出自《呂氏春秋・察今》的經典寓言，引導中學生思考「時勢在變，方法也要跟著變」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "刻舟求劍的主角是哪一國人？",
+       "q_py": "kè zhōu qiú jiàn de zhǔ jiǎo shì nǎ yì guó rén",
+       "q_en": "Which state was the main character of this idiom story from?",
+       "keywords": [
+        "楚",
+        "楚國",
+        "楚国"
+       ],
+       "answer": "他是楚國人。",
+       "hint": "戰國時代南方的大國。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "他的劍掉進水裡後，他在船上做了什麼？",
+       "q_py": "tā de jiàn diào jìn shuǐ lǐ hòu tā zài chuán shàng zuò le shén me",
+       "q_en": "After his sword fell into the water, what did he do on the boat?",
+       "keywords": [
+        "刻",
+        "記號",
+        "刻記號",
+        "做記號",
+        "刻字",
+        "刻痕"
+       ],
+       "answer": "他在船邊劍掉下去的地方刻了一個記號。",
+       "hint": "答案就藏在成語的第一個字裡。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "他照著記號下水，為什麼找不到劍？",
+       "q_py": "tā zhào zhe jì hào xià shuǐ wèi shén me zhǎo bú dào jiàn",
+       "q_en": "He went into the water at the mark — why couldn't he find the sword?",
+       "keywords": [
+        "船",
+        "移動",
+        "走了",
+        "開走",
+        "位置",
+        "劍不會動",
+        "船在動",
+        "船动"
+       ],
+       "answer": "因為船一直往前走，劍卻沉在原來的地方，記號已經不在劍的位置上了。",
+       "hint": "船和劍，哪一個在動？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「刻舟求劍」出自《呂氏春秋》，用來比喻什麼樣的做法？請造一個句子。",
+       "q_py": "kè zhōu qiú jiàn chū zì lǚ shì chūn qiū yòng lái bǐ yù shén me yàng de zuò fǎ qǐng zào yí ge jù zi",
+       "q_en": "This idiom comes from the Lüshi Chunqiu. What kind of behavior does it describe? Make a sentence with it.",
+       "sample": "比喻拘泥固執、不懂得隨情況變通。例句：考試題型已經改了，還只背舊答案，就是刻舟求劍。",
+       "praise": "你理解得很透徹！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "科技一直在變，學習方法也該改變嗎？請用這個成語說說你的看法。",
+       "q_py": "kē jì yì zhí zài biàn xué xí fāng fǎ yě gāi gǎi biàn ma qǐng yòng zhè ge chéng yǔ shuō shuō nǐ de kàn fǎ",
+       "q_en": "Technology keeps changing — should learning methods change too? Use this idiom to share your view.",
+       "sample": "應該改變。如果世界在變，我們還死守舊方法，就像刻舟求劍；但好的基本功也要保留，要有判斷地調整。",
+       "praise": "你的觀點很有深度！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "picks": {
+    "k": {
+     "id": "il_BZ4yybqk",
+     "title": "東雨寓言故事 EP12《黑羊與白羊》",
+     "channel": "東雨文化",
+     "topic": "寓言・禮讓",
+     "why": "情節短又好懂，兩隻羊在窄橋上互不相讓的畫面，很適合讓小朋友學會禮讓和排隊。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡有哪兩隻動物？",
+       "q_py": "gù shì lǐ yǒu nǎ liǎng zhī dòng wù",
+       "q_en": "Which two animals are in the story?",
+       "keywords": [
+        "羊",
+        "黑羊",
+        "白羊",
+        "山羊"
+       ],
+       "answer": "有一隻黑羊和一隻白羊。",
+       "hint": "看看故事的名字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "黑羊和白羊在哪裡遇到了？",
+       "q_py": "hēi yáng hé bái yáng zài nǎ lǐ yù dào le",
+       "q_en": "Where did the black goat and the white goat meet?",
+       "keywords": [
+        "橋",
+        "獨木橋",
+        "小橋",
+        "河"
+       ],
+       "answer": "牠們在一座窄窄的小橋上遇到了。",
+       "hint": "那個地方下面有河水喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼兩隻羊最後都掉到水裡？",
+       "q_py": "wèi shén me liǎng zhī yáng zuì hòu dōu diào dào shuǐ lǐ",
+       "q_en": "Why did both goats fall into the water in the end?",
+       "keywords": [
+        "不讓",
+        "不肯讓",
+        "誰也不讓",
+        "互不相讓",
+        "擠",
+        "撞",
+        "頂",
+        "吵架",
+        "打架"
+       ],
+       "answer": "因為牠們誰也不肯讓誰，在橋上互相頂來頂去，就一起掉下去了。",
+       "hint": "牠們有沒有讓對方先走？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "要懂得禮讓，大家互相讓一讓，才不會兩個人都吃虧。",
+       "praise": "你想得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你和朋友都想先溜滑梯，你會怎麼做？",
+       "q_py": "rú guǒ nǐ hé péng yǒu dōu xiǎng xiān liū huá tī nǐ huì zěn me zuò",
+       "q_en": "If you and your friend both want to go down the slide first, what would you do?",
+       "sample": "我會讓朋友先溜，或是我們排隊輪流玩。",
+       "praise": "你真是會禮讓的好孩子！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "5QP0x44csws",
+     "title": "東雨寓言故事 EP6《自大的蚊子》",
+     "channel": "東雨文化",
+     "topic": "寓言・謙虛",
+     "why": "經典伊索寓言，小蚊子打贏獅子卻得意忘形，讓低年級孩子明白「謙虛」的重要。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蚊子向哪一種大動物挑戰？",
+       "q_py": "wén zi xiàng nǎ yì zhǒng dà dòng wù tiǎo zhàn",
+       "q_en": "Which big animal did the mosquito challenge?",
+       "keywords": [
+        "獅子",
+        "狮子"
+       ],
+       "answer": "蚊子向獅子挑戰。",
+       "hint": "牠是森林之王喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蚊子贏了以後，被什麼東西抓住了？",
+       "q_py": "wén zi yíng le yǐ hòu bèi shén me dōng xi zhuā zhù le",
+       "q_en": "After the mosquito won, what caught it?",
+       "keywords": [
+        "蜘蛛",
+        "蜘蛛網",
+        "蛛網",
+        "網"
+       ],
+       "answer": "蚊子被蜘蛛網黏住，被蜘蛛抓住了。",
+       "hint": "是一張黏黏的網！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "蚊子為什麼沒有注意到前面的危險？",
+       "q_py": "wén zi wèi shén me méi yǒu zhù yì dào qián miàn de wéi xiǎn",
+       "q_en": "Why didn't the mosquito notice the danger ahead?",
+       "keywords": [
+        "驕傲",
+        "得意",
+        "自大",
+        "炫耀",
+        "太高興",
+        "了不起"
+       ],
+       "answer": "因為牠打贏獅子後太得意、太驕傲，只顧著炫耀。",
+       "hint": "想想故事名字裡形容蚊子的詞。"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "故事的名字為什麼叫「自大的蚊子」？",
+       "q_py": "gù shì de míng zi wèi shén me jiào zì dà de wén zi",
+       "q_en": "Why is the story called \"The Arrogant Mosquito\"?",
+       "sample": "因為蚊子覺得自己最厲害，看不起別人，結果反而被蜘蛛抓住，告訴我們要謙虛。",
+       "praise": "你把整個故事連起來想了，很棒！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得做好一件事以後，應該怎麼做才好？為什麼？",
+       "q_py": "nǐ jué de zuò hǎo yí jiàn shì yǐ hòu yīng gāi zěn me zuò cái hǎo wèi shén me",
+       "q_en": "After you do something well, what do you think is the best thing to do? Why?",
+       "sample": "可以開心，但不要驕傲，要繼續小心、繼續努力，才不會像蚊子一樣出事。",
+       "praise": "你有自己的想法，很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "u_49VoOD8Lo",
+     "title": "「看動畫．學歷史」第九集：孫中山（普通話）",
+     "channel": "香港教育大學中文動畫系列",
+     "topic": "歷史人物・孫中山",
+     "why": "大學製作的普通話歷史動畫，用故事認識孫中山與推翻帝制的歷史，適合高年級建立歷史概念。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孫中山年輕的時候學的是什麼？",
+       "q_py": "sūn zhōng shān nián qīng de shí hòu xué de shì shén me",
+       "q_en": "What did Sun Yat-sen study when he was young?",
+       "keywords": [
+        "醫",
+        "醫學",
+        "醫生",
+        "行醫",
+        "医"
+       ],
+       "answer": "孫中山學的是醫學，當過醫生。",
+       "hint": "他本來是幫人看病的。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孫中山帶領大家推翻了哪一個朝代？",
+       "q_py": "sūn zhōng shān dài lǐng dà jiā tuī fān le nǎ yí ge cháo dài",
+       "q_en": "Which dynasty did Sun Yat-sen lead people to overthrow?",
+       "keywords": [
+        "清",
+        "清朝",
+        "滿清"
+       ],
+       "answer": "他帶領革命推翻了清朝。",
+       "hint": "這是中國最後一個朝代。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "孫中山為什麼放下醫生的工作，去做革命？",
+       "q_py": "sūn zhōng shān wèi shén me fàng xià yī shēng de gōng zuò qù zuò gé mìng",
+       "q_en": "Why did Sun Yat-sen give up being a doctor to start a revolution?",
+       "keywords": [
+        "救國",
+        "國家",
+        "人民",
+        "百姓",
+        "落後",
+        "腐敗",
+        "改變",
+        "救中國"
+       ],
+       "answer": "因為他覺得國家很落後、人民很苦，醫生只能救少數人，革命才能救國家。",
+       "hint": "他想救的不只是病人，還有什麼？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "從孫中山的故事裡，你看到他有哪些特質？",
+       "q_py": "cóng sūn zhōng shān de gù shì lǐ nǐ kàn dào tā yǒu nǎ xiē tè zhí",
+       "q_en": "From Sun Yat-sen's story, what qualities do you see in him?",
+       "sample": "他很有理想、愛國，失敗很多次也不放棄，非常堅持。",
+       "praise": "你整理得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "孫中山失敗了很多次還繼續努力，你覺得值得嗎？為什麼？",
+       "q_py": "sūn zhōng shān shī bài le hěn duō cì hái jì xù nǔ lì nǐ jué de zhí dé ma wèi shén me",
+       "q_en": "Sun Yat-sen failed many times but kept trying. Do you think it was worth it? Why?",
+       "sample": "值得，因為只要目標是對的，堅持下去就有機會成功，像我練習樂器也一樣。",
+       "praise": "你有自己的看法，很好！"
+      }
+     ]
+    },
+    "m": {
+     "id": "iuqCSeAXvos",
+     "title": "成語任務 19｜井底之蛙",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語・眼界與謙虛",
+     "why": "從《莊子・秋水》的故事認識「井底之蛙」，引導中學生反思眼界與自滿。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "井底之蛙這個成語故事裡，青蛙住在什麼地方？",
+       "q_py": "jǐng dǐ zhī wā zhè ge chéng yǔ gù shì lǐ qīng wā zhù zài shén me dì fāng",
+       "q_en": "In the story behind this idiom, where does the frog live?",
+       "keywords": [
+        "井",
+        "井底",
+        "廢井",
+        "水井",
+        "枯井"
+       ],
+       "answer": "青蛙住在一口井的井底。",
+       "hint": "答案就在成語裡。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個成語出自哪一本古書？",
+       "q_py": "zhè ge chéng yǔ chū zì nǎ yì běn gǔ shū",
+       "q_en": "Which ancient book does this idiom come from?",
+       "keywords": [
+        "莊子",
+        "庄子",
+        "秋水"
+       ],
+       "answer": "出自《莊子・秋水》。",
+       "hint": "作者是道家的代表人物之一。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "青蛙為什麼覺得自己住的地方是最好的？",
+       "q_py": "qīng wā wèi shén me jué de zì jǐ zhù de dì fāng shì zuì hǎo de",
+       "q_en": "Why did the frog think its home was the best place?",
+       "keywords": [
+        "沒見過",
+        "沒看過",
+        "看不到",
+        "只看到",
+        "見識",
+        "眼界",
+        "天空",
+        "外面"
+       ],
+       "answer": "因為牠一直待在井裡，只看得到井口那一小片天，沒見過外面的世界。",
+       "hint": "牠從井底往上看，能看到多大的天空？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「井底之蛙」現在用來形容什麼樣的人？請造一個句子。",
+       "q_py": "jǐng dǐ zhī wā xiàn zài yòng lái xíng róng shén me yàng de rén qǐng zào yí ge jù zi",
+       "q_en": "What kind of person does \"a frog at the bottom of a well\" describe today? Make a sentence with it.",
+       "sample": "形容見識狹窄又自以為是的人。例句：只讀課本不看世界，很容易變成井底之蛙。",
+       "praise": "你理解得很透徹！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "在網路時代，人還會變成井底之蛙嗎？請說說你的看法。",
+       "q_py": "zài wǎng lù shí dài rén hái huì biàn chéng jǐng dǐ zhī wā ma qǐng shuō shuō nǐ de kàn fǎ",
+       "q_en": "In the internet age, can people still become \"frogs in a well\"? Share your opinion.",
+       "sample": "會。如果只看自己喜歡的內容、只聽同樣的意見，眼界還是會變窄，所以要主動接觸不同的觀點。",
+       "praise": "你的觀點很有深度！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "picks": {
+    "k": {
+     "id": "DxRZOFje2oE",
+     "title": "佳佳老師說故事 EP204《桃太郎》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・勇敢與合作",
+     "why": "經典民間故事，情節簡單又有冒險感，讓小朋友體會勇敢和朋友互相幫忙的力量。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "桃太郎是從什麼東西裡面跑出來的？",
+       "q_py": "táo tài láng shì cóng shén me dōng xi lǐ miàn pǎo chū lái de",
+       "q_en": "What did Momotaro come out of?",
+       "keywords": [
+        "桃子",
+        "桃"
+       ],
+       "answer": "桃太郎是從一顆大桃子裡面跑出來的。",
+       "hint": "看看他的名字裡有什麼水果！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "桃太郎帶了哪些動物朋友一起去？",
+       "q_py": "táo tài láng dài le nǎ xiē dòng wù péng yǒu yì qǐ qù",
+       "q_en": "Which animal friends went with Momotaro?",
+       "keywords": [
+        "狗",
+        "小狗",
+        "猴",
+        "猴子",
+        "雞",
+        "雉雞",
+        "野雞",
         "鳥"
        ],
-       "answer": "是鴿子救了小螞蟻。",
-       "hint": "是一隻會飛的鳥。"
-      },
-      {
-       "type": "open",
-       "q": "有人幫助過你嗎？你怎麼謝謝他？",
-       "sample": "同學借我鉛筆，我跟他說謝謝，也請他吃餅乾。",
-       "praise": "懂得感謝別人，真棒！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "aT1Gzgdjz18",
-     "title": "蔡志忠中國經典動畫【看動畫學成語】",
-     "channel": "Harvest Culture 百禾文化",
-     "topic": "成語・經典典故",
-     "why": "蔡志忠漫畫風格動畫，成語出自《孟子》《莊子》等經典，適合高年級。",
-     "quiz": [
-      {
-       "type": "open",
-       "q": "影片中你印象最深的是哪一個成語？它是什麼意思？",
-       "sample": "揠苗助長，意思是做事太心急，反而把事情弄壞。",
-       "praise": "你記得很清楚！"
-      },
-      {
-       "type": "open",
-       "q": "這個成語的故事裡，主角做了什麼事？",
-       "sample": "農夫把秧苗拔高，結果秧苗都枯死了。",
-       "praise": "你把故事說得很完整！"
-      },
-      {
-       "type": "open",
-       "q": "請用這個成語造一個句子。",
-       "sample": "學鋼琴不能揠苗助長，要一步一步練習。",
-       "praise": "造句造得很好！"
-      }
-     ]
-    },
-    "m": {
-     "id": "Uf7WG-rVcb4",
-     "title": "成語任務 01｜小時了了",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・世說新語",
-     "why": "孔融的故事，馮翊綱配音，語速和用詞接近中學程度。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「小時了了」的故事主角是誰？",
-       "keywords": [
-        "孔融"
-       ],
-       "answer": "主角是東漢的孔融。",
-       "hint": "他也是「讓梨」故事的主角。"
+       "answer": "他帶了小狗、猴子和雉雞一起去。",
+       "hint": "有一隻會汪汪叫的動物喔！"
       },
       {
        "type": "fact",
-       "q": "「小時了了」原本的意思是什麼？",
+       "level": "infer",
+       "q": "為什麼小動物願意跟著桃太郎一起去？",
+       "q_py": "wèi shén me xiǎo dòng wù yuàn yì gēn zhe táo tài láng yì qǐ qù",
+       "q_en": "Why were the little animals willing to go with Momotaro?",
        "keywords": [
-        "聰明",
-        "小時候",
-        "了解",
-        "明白"
+        "糰子",
+        "丸子",
+        "團子",
+        "点心",
+        "點心",
+        "吃的",
+        "食物",
+        "分享",
+        "分給"
        ],
-       "answer": "指小時候很聰明、懂事；常接「大未必佳」。",
-       "hint": "「了了」是明白、聰慧的意思。"
+       "answer": "因為桃太郎把好吃的糰子分給牠們，牠們也想幫忙。",
+       "hint": "桃太郎給了牠們什麼好吃的東西？"
       },
       {
        "type": "open",
-       "q": "孔融用一句話反駁了大人。你覺得他的回答有禮貌嗎？為什麼？",
-       "sample": "很聰明但不太禮貌，因為讓對方很難堪。",
-       "praise": "你有自己的判斷，很好！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-19",
-   "picks": {
-    "k": {
-     "id": "repvqzwg90E",
-     "title": "有聲繪本《莎娜的紅毛衣》",
-     "channel": "格子酱讲绘本",
-     "topic": "繪本・想像力",
-     "why": "頻道標示適讀 3 歲以上；朋友一起想辦法把毛衣變大，情節溫暖。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "奶奶送給莎娜什麼禮物？",
-       "keywords": [
-        "毛衣",
-        "紅毛衣",
-        "衣服"
-       ],
-       "answer": "奶奶送給莎娜一件紅毛衣。",
-       "hint": "是一件可以穿的東西喔，是什麼顏色呢？"
-      },
-      {
-       "type": "fact",
-       "q": "莎娜為什麼穿不上紅毛衣？",
-       "keywords": [
-        "太小",
-        "小",
-        "穿不下"
-       ],
-       "answer": "因為紅毛衣太小了，莎娜穿不上。",
-       "hint": "毛衣的大小怎麼了？"
+       "level": "interpret",
+       "q": "桃太郎和動物朋友們為什麼能成功？",
+       "q_py": "táo tài láng hé dòng wù péng yǒu men wèi shén me néng chéng gōng",
+       "q_en": "Why were Momotaro and his animal friends able to succeed?",
+       "sample": "因為大家很勇敢，又一起合作、互相幫忙。",
+       "praise": "你想得很仔細！"
       },
       {
        "type": "open",
-       "q": "如果你收到一件太小的禮物，你會怎麼做？",
-       "sample": "我會送給比我小的弟弟妹妹。",
+       "level": "evaluate",
+       "q": "如果你是桃太郎，你會找誰當你的好幫手？為什麼？",
+       "q_py": "rú guǒ nǐ shì táo tài láng nǐ huì zhǎo shéi dāng nǐ de hǎo bāng shǒu wèi shén me",
+       "q_en": "If you were Momotaro, who would you choose as your helper? Why?",
+       "sample": "我會找我的好朋友，因為他很勇敢，也很會幫助別人。",
        "praise": "好棒的想法！"
       }
      ]
     },
     "p1": {
-     "id": "zhmblIaQFM0",
-     "title": "成語故事合集｜5 個成語 10 分鐘",
-     "channel": "洪恩 Global",
-     "topic": "成語・入門",
-     "dur": "約 10 分鐘",
-     "why": "井底之蛙、守株待兔等入門成語，每則約 2 分鐘。",
+     "id": "vsJJliOIsTI",
+     "title": "東雨寓言故事 EP8《誠實的樵夫》",
+     "channel": "東雨文化",
+     "topic": "寓言・誠實",
+     "why": "經典的金斧頭銀斧頭故事，情節對比清楚，適合低年級討論誠實與貪心。",
      "quiz": [
       {
        "type": "fact",
-       "q": "「守株待兔」的農夫一直在樹旁邊等什麼？",
+       "level": "retrieve",
+       "q": "樵夫的什麼東西掉進了水裡？",
+       "q_py": "qiáo fū de shén me dōng xi diào jìn le shuǐ lǐ",
+       "q_en": "What did the woodcutter drop into the water?",
        "keywords": [
-        "兔子",
-        "兔"
+        "斧頭",
+        "斧",
+        "斧子",
+        "斧头"
        ],
-       "answer": "他在等兔子再撞到樹上。",
-       "hint": "成語的最後一個字就是答案喔！"
+       "answer": "樵夫的斧頭掉進了水裡。",
+       "hint": "是他砍柴時用的工具！"
       },
       {
        "type": "fact",
-       "q": "「井底之蛙」的青蛙住在哪裡？",
+       "level": "retrieve",
+       "q": "樵夫的工作是做什麼？",
+       "q_py": "qiáo fū de gōng zuò shì zuò shén me",
+       "q_en": "What was the woodcutter's job?",
        "keywords": [
-        "井",
-        "井底",
-        "井裡"
+        "砍柴",
+        "砍樹",
+        "砍树",
+        "柴",
+        "木頭"
        ],
-       "answer": "青蛙住在井的底下，只看得到一小片天空。",
-       "hint": "看看成語的前兩個字！"
+       "answer": "樵夫的工作是上山砍柴。",
+       "hint": "他每天拿著斧頭上山做什麼呢？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼樵夫可以得到金斧頭和銀斧頭？",
+       "q_py": "wèi shén me qiáo fū kě yǐ dé dào jīn fǔ tóu hé yín fǔ tóu",
+       "q_en": "Why did the woodcutter get the gold axe and the silver axe?",
+       "keywords": [
+        "誠實",
+        "诚实",
+        "說實話",
+        "说实话",
+        "不說謊",
+        "不说谎",
+        "老實",
+        "老实",
+        "不貪心"
+       ],
+       "answer": "因為他很誠實，說金斧頭和銀斧頭都不是他的。",
+       "hint": "他有沒有說謊呢？"
       },
       {
        "type": "open",
-       "q": "「一心一意」是什麼意思？說說你什麼時候會一心一意做事。",
-       "sample": "專心做一件事。我畫畫的時候會一心一意。",
-       "praise": "你很會用成語！"
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "做人要誠實，不可以貪心；誠實的人會得到好報。",
+       "praise": "說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你撿到一個不是你的東西，你會怎麼做？為什麼？",
+       "q_py": "rú guǒ nǐ jiǎn dào yí ge bú shì nǐ de dōng xi nǐ huì zěn me zuò wèi shén me",
+       "q_en": "If you found something that wasn't yours, what would you do? Why?",
+       "sample": "我會交給老師或還給主人，因為不是自己的東西不能拿。",
+       "praise": "你是誠實的好孩子！"
       }
      ]
     },
     "p2": {
-     "id": "D2Qcwjidxns",
-     "title": "「看動畫．學歷史」第一集：孔子（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物",
-     "dur": "約 6 分鐘",
-     "why": "專為小學生設計的歷史動畫，另有教案與學習單。",
+     "id": "o9shi0SD1oI",
+     "title": "寶吉祥成語故事 第三輯《葉公好龍》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・表裡如一",
+     "why": "短小有趣的成語典故，讓中高年級認識「葉公好龍」的意思，學會分辨真心喜歡和表面喜歡。",
      "quiz": [
       {
        "type": "fact",
-       "q": "孔子最有名的身分是什麼？",
+       "level": "retrieve",
+       "q": "葉公最喜歡什麼？",
+       "q_py": "yè gōng zuì xǐ huān shén me",
+       "q_en": "What did Lord Ye like most?",
        "keywords": [
-        "老師",
-        "教育家",
-        "教書",
-        "思想家",
-        "至聖先師"
+        "龍",
+        "龙"
        ],
-       "answer": "孔子是偉大的教育家，被稱為「至聖先師」。",
-       "hint": "他教了很多學生。"
+       "answer": "葉公最喜歡龍。",
+       "hint": "看看成語裡的最後一個字！"
       },
       {
        "type": "fact",
-       "q": "記錄孔子和學生說話的書叫什麼？",
+       "level": "retrieve",
+       "q": "真的龍來了以後，葉公怎麼樣了？",
+       "q_py": "zhēn de lóng lái le yǐ hòu yè gōng zěn me yàng le",
+       "q_en": "What happened to Lord Ye after the real dragon came?",
        "keywords": [
-        "論語"
+        "嚇",
+        "吓",
+        "跑",
+        "逃",
+        "怕",
+        "昏"
        ],
-       "answer": "記錄孔子言行的書是《論語》。",
-       "hint": "兩個字，第一個字是「論」。"
+       "answer": "葉公嚇壞了，趕快逃走。",
+       "hint": "他是開心，還是害怕呢？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼真龍會來找葉公？",
+       "q_py": "wèi shén me zhēn lóng huì lái zhǎo yè gōng",
+       "q_en": "Why did the real dragon come to visit Lord Ye?",
+       "keywords": [
+        "喜歡",
+        "喜欢",
+        "聽說",
+        "听说",
+        "愛龍",
+        "爱龙",
+        "好龍",
+        "知道"
+       ],
+       "answer": "因為真龍聽說葉公非常喜歡龍，想來看看他。",
+       "hint": "真龍聽說了葉公的什麼事？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「葉公好龍」這個成語是用來形容什麼樣的人？",
+       "q_py": "yè gōng hào lóng zhè ge chéng yǔ shì yòng lái xíng róng shén me yàng de rén",
+       "q_en": "What kind of person does the idiom 葉公好龍 describe?",
+       "keywords": [
+        "假裝",
+        "假装",
+        "表面",
+        "嘴巴",
+        "口頭",
+        "口头",
+        "不是真",
+        "假"
+       ],
+       "answer": "形容嘴巴上說喜歡，其實並不是真心喜歡的人。",
+       "hint": "葉公是真的喜歡龍嗎？"
       },
       {
        "type": "open",
-       "q": "孔子說「三人行，必有我師」，你從同學身上學到過什麼？",
-       "sample": "我從同學身上學到要準時交作業。",
-       "praise": "懂得向別人學習，很了不起！"
+       "level": "evaluate",
+       "q": "你有沒有說自己喜歡一件事，但真的遇到時卻害怕的經驗？說說看。",
+       "q_py": "nǐ yǒu méi yǒu shuō zì jǐ xǐ huān yí jiàn shì dàn zhēn de yù dào shí què hài pà de jīng yàn shuō shuō kàn",
+       "q_en": "Have you ever said you liked something, but felt scared when you really faced it? Tell us about it.",
+       "sample": "我說喜歡游泳，可是第一次到深水區時很害怕；後來我慢慢練習，就不怕了。",
+       "praise": "謝謝你誠實分享！"
       }
      ]
     },
     "m": {
-     "id": "_9QT8lScV1U",
-     "title": "成語任務 24｜朝三暮四",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・莊子寓言",
-     "why": "從《莊子》原典講起，適合銜接國文課的古文。",
+     "id": "_r3gglHGsVM",
+     "title": "寶吉祥成語故事 第二輯《完璧歸趙》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・《史記》・智勇雙全",
+     "why": "出自《史記・廉頗藺相如列傳》的經典典故，適合中學生認識戰國歷史，並討論藺相如的智慧與勇氣。",
      "quiz": [
       {
        "type": "fact",
-       "q": "「朝三暮四」的故事裡，養猴人用什麼餵猴子？",
+       "level": "retrieve",
+       "q": "秦王說要用什麼來換趙國的和氏璧？",
+       "q_py": "qín wáng shuō yào yòng shén me lái huàn zhào guó de hé shì bì",
+       "q_en": "What did the King of Qin offer in exchange for Zhao's He Shi jade?",
        "keywords": [
-        "橡實",
-        "栗子",
-        "芧",
-        "果子"
+        "十五座城",
+        "十五城",
+        "城池",
+        "城"
        ],
-       "answer": "養猴人用橡實（芧）餵猴子。",
-       "hint": "是一種果實。"
+       "answer": "秦王說要用十五座城來交換。",
+       "hint": "是一個很大的數字，和土地有關。"
       },
       {
        "type": "fact",
-       "q": "猴子為什麼一下生氣、一下高興？其實數量有變嗎？",
+       "level": "retrieve",
+       "q": "趙王派誰帶著和氏璧去秦國？",
+       "q_py": "zhào wáng pài shéi dài zhe hé shì bì qù qín guó",
+       "q_en": "Whom did the King of Zhao send to Qin with the jade?",
        "keywords": [
-        "沒有",
-        "不變",
-        "一樣",
-        "沒變",
-        "七"
+        "藺相如",
+        "蔺相如",
+        "相如"
        ],
-       "answer": "早上三個晚上四個，或早上四個晚上三個，總數都是七個，並沒有改變。",
-       "hint": "把早上和晚上的數量加起來看看。"
+       "answer": "趙王派藺相如帶著和氏璧去秦國。",
+       "hint": "他就是這個故事的主角。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "藺相如為什麼要假裝說和氏璧上有瑕疵？",
+       "q_py": "lìn xiàng rú wèi shén me yào jiǎ zhuāng shuō hé shì bì shàng yǒu xiá cī",
+       "q_en": "Why did Lin Xiangru pretend there was a flaw in the jade?",
+       "keywords": [
+        "拿回",
+        "取回",
+        "要回",
+        "騙回",
+        "没有誠意",
+        "沒有誠意",
+        "不想給城",
+        "不给城",
+        "不給城"
+       ],
+       "answer": "因為他看出秦王沒有誠意交出城池，想藉機把璧拿回來。",
+       "hint": "想一想：秦王真的打算給城嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「完璧歸趙」現在用來比喻什麼？",
+       "q_py": "wán bì guī zhào xiàn zài yòng lái bǐ yù shén me",
+       "q_en": "What does the idiom 完璧歸趙 mean today?",
+       "keywords": [
+        "歸還",
+        "归还",
+        "還給",
+        "还给",
+        "完整",
+        "完好",
+        "原物"
+       ],
+       "answer": "比喻把原來的東西完好無缺地歸還給主人。",
+       "hint": "「完」是完整，「歸」是送回去。"
       },
       {
        "type": "open",
-       "q": "現在「朝三暮四」常用來形容什麼樣的人？請舉一個例子。",
-       "sample": "形容反覆無常、常常改變主意的人。",
-       "praise": "你理解得很透徹！"
+       "level": "evaluate",
+       "q": "你覺得藺相如是一個怎樣的人？請從故事中舉例說明。",
+       "q_py": "nǐ jué de lìn xiàng rú shì yí ge zěn yàng de rén qǐng cóng gù shì zhōng jǔ lì shuō míng",
+       "q_en": "What kind of person do you think Lin Xiangru was? Give an example from the story.",
+       "sample": "他智勇雙全：看出秦王沒誠意就用計拿回璧，還敢以撞柱子威脅秦王，最後讓璧平安回到趙國。",
+       "praise": "你的分析很有條理！"
       }
      ]
     }
    }
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-12-09",
    "picks": {
     "k": {
-     "id": "o-luyxcs9P4",
-     "title": "有聲繪本《蚯蚓的天空》",
-     "channel": "格子酱讲绘本",
-     "topic": "繪本・探索",
-     "why": "小蚯蚓雨後出門探險，節奏慢，適合睡前。",
+     "id": "NXe3cA8VwaU",
+     "title": "佳佳老師說故事 EP211《狐狸分肉》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・公平與不要爭吵",
+     "why": "簡單好懂的動物故事，讓小朋友明白好朋友之間要互相讓一讓，吵架只會讓別人佔便宜。",
      "quiz": [
       {
        "type": "fact",
-       "q": "小蚯蚓是什麼時候爬出地面的？",
+       "level": "retrieve",
+       "q": "故事裡是誰來幫忙分肉？",
+       "q_py": "gù shì lǐ shì shéi lái bāng máng fēn ròu",
+       "q_en": "In the story, who came to help divide the meat?",
        "keywords": [
-        "下雨",
-        "雨後",
-        "大雨",
-        "雨停"
+        "狐狸"
        ],
-       "answer": "一場大雨過後，小蚯蚓爬出了地面。",
-       "hint": "想一想，那天的天氣怎麼樣？"
+       "answer": "是狐狸來幫忙分肉。",
+       "hint": "看看故事的名字就知道囉！"
       },
       {
        "type": "fact",
-       "q": "故事裡的主角是什麼小動物？",
+       "level": "retrieve",
+       "q": "大家要分的是什麼東西？",
+       "q_py": "dà jiā yào fēn de shì shén me dōng xi",
+       "q_en": "What was the thing everyone wanted to divide?",
        "keywords": [
-        "蚯蚓"
+        "肉"
        ],
-       "answer": "主角是一隻小蚯蚓。",
-       "hint": "牠住在泥土裡，身體長長的。"
+       "answer": "大家要分的是一塊肉。",
+       "hint": "是可以吃的東西，故事名字裡也有喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼最後狐狸吃到最多的肉？",
+       "q_py": "wèi shén me zuì hòu hú li chī dào zuì duō de ròu",
+       "q_en": "Why did the fox get to eat the most meat in the end?",
+       "keywords": [
+        "咬",
+        "偷吃",
+        "自己吃",
+        "狡猾",
+        "騙",
+        "骗",
+        "不公平",
+        "吃掉"
+       ],
+       "answer": "因為狐狸假裝幫忙，一直把肉咬掉自己吃。",
+       "hint": "想一想，狐狸說要把肉分一樣多的時候，牠做了什麼？"
       },
       {
        "type": "open",
-       "q": "如果你可以像小蚯蚓一樣去探險，你想去哪裡？",
-       "sample": "我想去公園看花。",
-       "praise": "聽起來好好玩！"
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "sample": "朋友之間不要爭吵，要互相讓一讓，不然會被別人佔便宜。",
+       "praise": "你說得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你和好朋友只有一塊餅乾，你會怎麼分？",
+       "q_py": "rú guǒ nǐ hàn hǎo péng yǒu zhǐ yǒu yí kuài bǐng gān nǐ huì zěn me fēn",
+       "q_en": "If you and your good friend had only one cookie, how would you share it?",
+       "sample": "我會把餅乾分成一樣大的兩半，一人一半。",
+       "praise": "你真會分享，好棒！"
       }
      ]
     },
     "p1": {
-     "id": "V5sQLMRWK8o",
-     "title": "烏鴉喝水",
-     "channel": "FOOD超人",
-     "topic": "寓言・動腦解決問題",
-     "why": "短小的經典故事，看完可以問孩子：烏鴉為什麼能喝到水？",
+     "id": "GrTidIyIFfg",
+     "title": "東雨成語小學堂 EP16《狐假虎威》",
+     "channel": "東雨文化",
+     "topic": "成語・不要仗勢欺人",
+     "why": "經典動物成語故事，情節有趣，適合低年級認識成語「狐假虎威」的意思。",
      "quiz": [
       {
        "type": "fact",
-       "q": "烏鴉一開始為什麼喝不到水？",
+       "level": "retrieve",
+       "q": "故事一開始，狐狸被哪一種動物抓住了？",
+       "q_py": "gù shì yì kāi shǐ hú li bèi nǎ yì zhǒng dòng wù zhuā zhù le",
+       "q_en": "At the beginning of the story, which animal caught the fox?",
        "keywords": [
-        "瓶口",
+        "老虎",
+        "虎"
+       ],
+       "answer": "狐狸被老虎抓住了。",
+       "hint": "是森林裡很厲害的大貓喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "其他動物看到狐狸和老虎走過來，牠們怎麼做？",
+       "q_py": "qí tā dòng wù kàn dào hú li hàn lǎo hǔ zǒu guò lái tā men zěn me zuò",
+       "q_en": "When the other animals saw the fox and the tiger coming, what did they do?",
+       "keywords": [
+        "跑",
+        "逃",
+        "躲",
+        "嚇"
+       ],
+       "answer": "其他動物都嚇得趕快逃跑了。",
+       "hint": "牠們是不是很害怕？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "森林裡的動物其實是怕誰？",
+       "q_py": "sēn lín lǐ de dòng wù qí shí shì pà shéi",
+       "q_en": "Who were the animals in the forest really afraid of?",
+       "keywords": [
+        "老虎",
+        "虎"
+       ],
+       "answer": "牠們其實是怕走在狐狸後面的老虎。",
+       "hint": "想一想，誰走在狐狸的後面？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「狐假虎威」的「假」是什麼意思？",
+       "q_py": "hú jiǎ hǔ wēi de jiǎ shì shén me yì si",
+       "q_en": "In the idiom 狐假虎威, what does 假 mean?",
+       "keywords": [
+        "借",
+        "利用",
+        "靠",
+        "憑"
+       ],
+       "answer": "「假」是「借」的意思，狐狸借老虎的威風來嚇別的動物。",
+       "hint": "不是「不真的」喔，是狐狸向老虎拿來用的東西。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得狐狸的做法好不好？為什麼？",
+       "q_py": "nǐ jué de hú li de zuò fǎ hǎo bù hǎo wèi shén me",
+       "q_en": "Do you think what the fox did was good? Why?",
+       "sample": "不好，因為狐狸靠別人的力量騙人、嚇人，不是真正的本領。",
+       "praise": "你有自己的看法，很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "Cdchy8Y-P2k",
+     "title": "成語任務 30｜黔驢技窮",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語・真本領與虛張聲勢",
+     "why": "改編自柳宗元的寓言，故事短而有趣，適合中年級認識成語出處，學會看清事情的本質。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "老虎第一次看到驢子時，心裡覺得怎麼樣？",
+       "q_py": "lǎo hǔ dì yī cì kàn dào lǘ zi shí xīn lǐ jué de zěn me yàng",
+       "q_en": "When the tiger first saw the donkey, how did it feel?",
+       "keywords": [
+        "怕",
+        "害怕",
+        "神",
+        "厲害",
+        "嚇"
+       ],
+       "answer": "老虎覺得驢子又高又大，以為牠是很厲害的神獸，很害怕。",
+       "hint": "驢子又高又大，叫聲又很響亮喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "驢子生氣的時候，用什麼方法對付老虎？",
+       "q_py": "lǘ zi shēng qì de shí hòu yòng shén me fāng fǎ duì fù lǎo hǔ",
+       "q_en": "When the donkey got angry, what did it do to the tiger?",
+       "keywords": [
+        "踢",
+        "蹄",
+        "腳",
+        "踹"
+       ],
+       "answer": "驢子抬起腳去踢老虎。",
+       "hint": "是用腳做的動作！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼老虎後來一點也不怕驢子了？",
+       "q_py": "wèi shén me lǎo hǔ hòu lái yì diǎn yě bú pà lǘ zi le",
+       "q_en": "Why was the tiger no longer afraid of the donkey later?",
+       "keywords": [
+        "只會踢",
+        "沒有本領",
+        "沒本事",
+        "沒什麼本事",
+        "只會叫",
+        "沒有本事",
+        "不厲害"
+       ],
+       "answer": "因為老虎發現驢子只會叫和踢，沒有別的本領。",
+       "hint": "老虎觀察了很久，發現驢子會的東西多不多？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「黔驢技窮」現在用來比喻什麼？",
+       "q_py": "qián lǘ jì qióng xiàn zài yòng lái bǐ yù shén me",
+       "q_en": "What does the idiom 黔驢技窮 describe today?",
+       "keywords": [
+        "本領用完",
+        "本事用完",
+        "沒有辦法",
+        "沒辦法",
+        "用盡",
+        "用光",
+        "有限"
+       ],
+       "answer": "比喻僅有的一點本領已經用完，再也沒有辦法了。",
+       "hint": "「技」是本領，「窮」是用完的意思。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得老虎打敗驢子，是靠力氣大還是靠仔細觀察？為什麼？",
+       "q_py": "nǐ jué de lǎo hǔ dǎ bài lǘ zi shì kào lì qì dà hái shì kào zǐ xì guān chá wèi shén me",
+       "q_en": "Do you think the tiger beat the donkey because it was strong or because it observed carefully? Why?",
+       "sample": "靠仔細觀察，因為老虎一開始很怕，是慢慢試探、看清驢子沒有真本領，才敢撲上去。",
+       "praise": "你想得很仔細，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "U508UPuojL4",
+     "title": "成語任務 29｜狡兔三窟",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・戰國策・未雨綢繆",
+     "why": "出自《戰國策》馮諼為孟嘗君謀劃的故事，適合中學生認識成語出處，思考遠見與預留退路。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "馮諼是在誰的門下當食客？",
+       "q_py": "féng xuān shì zài shéi de mén xià dāng shí kè",
+       "q_en": "Whose household did Feng Xuan serve in as a retainer?",
+       "keywords": [
+        "孟嘗君",
+        "孟尝君",
+        "田文"
+       ],
+       "answer": "馮諼是戰國時齊國孟嘗君門下的食客。",
+       "hint": "他是戰國四公子之一。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "馮諼到薛地收債時，怎麼處理百姓的債券？",
+       "q_py": "féng xuān dào xuē dì shōu zhài shí zěn me chǔ lǐ bǎi xìng de zhài quàn",
+       "q_en": "When Feng Xuan went to Xue to collect debts, what did he do with the people's debt records?",
+       "keywords": [
+        "燒",
+        "烧",
+        "火"
+       ],
+       "answer": "他把債券全部燒掉了。",
+       "hint": "他用火做了一件事。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "孟嘗君失勢回到薛地時，百姓為什麼出城迎接他？",
+       "q_py": "mèng cháng jūn shī shì huí dào xuē dì shí bǎi xìng wèi shén me chū chéng yíng jiē tā",
+       "q_en": "When Lord Mengchang lost power and returned to Xue, why did the people come out to welcome him?",
+       "keywords": [
+        "燒",
+        "烧",
+        "債",
+        "债",
+        "恩",
+        "感激",
+        "民心",
+        "感謝"
+       ],
+       "answer": "因為馮諼替他燒了債券、免除百姓的債，百姓感激他的恩德。",
+       "hint": "想一想馮諼在薛地「買」回來的是什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「狡兔三窟」比喻什麼？",
+       "q_py": "jiǎo tù sān kū bǐ yù shén me",
+       "q_en": "What does the idiom 狡兔三窟 compare to?",
+       "keywords": [
+        "退路",
+        "藏身",
+        "避禍",
+        "準備",
+        "后路",
+        "後路",
+        "安身"
+       ],
+       "answer": "比喻預先準備好多個藏身的地方或退路，以便躲避災禍。",
+       "hint": "兔子為什麼要挖三個洞？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "「狡兔三窟」的「狡」字原本有貶義，你覺得用在馮諼的謀劃上恰當嗎？為什麼？",
+       "q_py": "jiǎo tù sān kū de jiǎo zì yuán běn yǒu biǎn yì nǐ jué de yòng zài féng xuān de móu huà shàng qià dàng ma wèi shén me",
+       "q_en": "The word 狡 (crafty) in 狡兔三窟 is originally negative. Do you think it suits Feng Xuan's planning? Why?",
+       "sample": "我覺得恰當，「狡」在這裡強調機靈、有遠見，馮諼替孟嘗君預留退路是聰明的謀略，不是欺騙。",
+       "praise": "你能分析用詞的意味，很有見地！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "picks": {
+    "k": {
+     "id": "EIekpOKEiOo",
+     "title": "佳佳老師說故事 EP223《小紅母雞》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・勤勞與分享",
+     "why": "經典繪本故事，情節重複好記，讓小朋友明白一起動手做事、付出才有收穫。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "小紅母雞找到了什麼東西？",
+       "q_py": "xiǎo hóng mǔ jī zhǎo dào le shén me dōng xi",
+       "q_en": "What did the Little Red Hen find?",
+       "keywords": [
+        "麥子",
+        "麥粒",
+        "种子",
+        "種子",
+        "小麥",
+        "麦子"
+       ],
+       "answer": "小紅母雞找到了一些麥子。",
+       "hint": "是可以種在土裡的東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "最後小紅母雞用麥子做成了什麼？",
+       "q_py": "zuì hòu xiǎo hóng mǔ jī yòng mài zi zuò chéng le shén me",
+       "q_en": "In the end, what did the Little Red Hen make with the wheat?",
+       "keywords": [
+        "麵包",
+        "面包"
+       ],
+       "answer": "她做成了香噴噴的麵包。",
+       "hint": "是一種又香又軟、可以吃的東西！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼小紅母雞最後不讓其他動物吃麵包？",
+       "q_py": "wèi shén me xiǎo hóng mǔ jī zuì hòu bú ràng qí tā dòng wù chī miàn bāo",
+       "q_en": "Why didn't the Little Red Hen let the other animals eat the bread in the end?",
+       "keywords": [
+        "沒有幫忙",
+        "沒幫忙",
+        "不幫忙",
+        "不肯幫",
+        "沒有帮忙",
+        "懶",
+        "自己做",
+        "都不要"
+       ],
+       "answer": "因為麵包是她自己辛苦做的，其他動物都不肯幫忙。",
+       "hint": "想一想，她請大家幫忙的時候，大家怎麼說？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "sample": "要肯幫忙、一起努力，才能一起分享好東西。",
+       "praise": "你說得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果小紅母雞請你幫忙，你會幫她嗎？為什麼？",
+       "q_py": "rú guǒ xiǎo hóng mǔ jī qǐng nǐ bāng máng nǐ huì bāng tā ma wèi shén me",
+       "q_en": "If the Little Red Hen asked you for help, would you help her? Why?",
+       "sample": "我會幫她，因為大家一起做比較快，也比較開心。",
+       "praise": "你有自己的想法，真棒！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "D9H2zvj4nQo",
+     "title": "伊索寓言《螞蟻和蚱蜢》",
+     "channel": "碰碰狐 鯊魚寶寶",
+     "topic": "寓言・未雨綢繆",
+     "why": "經典伊索寓言動畫，對比勤勞的螞蟻和貪玩的蚱蜢，適合低年級理解「事先做好準備」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "夏天的時候，螞蟻們在忙著做什麼？",
+       "q_py": "xià tiān de shí hòu mǎ yǐ men zài máng zhe zuò shén me",
+       "q_en": "In summer, what were the ants busy doing?",
+       "keywords": [
+        "食物",
+        "糧食",
+        "粮食",
+        "搬",
+        "存",
+        "儲存",
+        "工作",
+        "吃的"
+       ],
+       "answer": "螞蟻們忙著搬運、儲存過冬的食物。",
+       "hint": "牠們在為冬天準備什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "夏天的時候，蚱蜢在做什麼？",
+       "q_py": "xià tiān de shí hòu zhà měng zài zuò shén me",
+       "q_en": "What was the grasshopper doing in summer?",
+       "keywords": [
+        "唱歌",
+        "玩",
+        "彈琴",
+        "拉琴",
+        "音樂",
+        "休息",
+        "睡覺",
+        "跳舞"
+       ],
+       "answer": "蚱蜢整天唱歌、玩耍，不去工作。",
+       "hint": "牠覺得夏天就是要開心地……？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "冬天來了，為什麼蚱蜢又冷又餓？",
+       "q_py": "dōng tiān lái le wèi shén me zhà měng yòu lěng yòu è",
+       "q_en": "When winter came, why was the grasshopper cold and hungry?",
+       "keywords": [
+        "沒有準備",
+        "沒準備",
+        "沒有存",
+        "沒存",
+        "只顧著玩",
+        "只會玩",
+        "貪玩",
+        "沒有食物",
+        "沒食物",
+        "没有准备"
+       ],
+       "answer": "因為牠夏天只顧著玩，沒有存食物準備過冬。",
+       "hint": "想一想牠夏天都在做什麼。"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "做事要提早準備，不能只顧著玩，等到需要的時候才不會來不及。",
+       "praise": "你把故事想得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你比較像螞蟻還是蚱蜢？為什麼？",
+       "q_py": "nǐ bǐ jiào xiàng mǎ yǐ hái shì zhà měng wèi shén me",
+       "q_en": "Are you more like the ants or the grasshopper? Why?",
+       "sample": "我比較像螞蟻，因為我會先寫完功課再去玩。",
+       "praise": "你很誠實地想了自己，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "bcBp2ooczTw",
+     "title": "「看動畫．學歷史」第二十集：冰心（普通話）",
+     "channel": "香港教育大學中文動畫系列",
+     "topic": "歷史人物・作家冰心",
+     "why": "香港教育大學製作的普通話歷史動畫，認識寫《繁星》《寄小讀者》的作家冰心，適合高年級延伸閱讀。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "冰心是做什麼工作的？",
+       "q_py": "bīng xīn shì zuò shén me gōng zuò de",
+       "q_en": "What was Bing Xin's job?",
+       "keywords": [
+        "作家",
+        "寫作",
+        "詩人",
+        "寫書",
+        "寫文章",
+        "文學家",
+        "写作",
+        "寫詩"
+       ],
+       "answer": "冰心是一位作家，也寫詩。",
+       "hint": "她用筆寫出很多作品。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "冰心本來的名字叫什麼？",
+       "q_py": "bīng xīn běn lái de míng zi jiào shén me",
+       "q_en": "What was Bing Xin's real name?",
+       "keywords": [
+        "謝婉瑩",
+        "谢婉莹",
+        "婉瑩",
+        "婉莹"
+       ],
+       "answer": "冰心本名叫謝婉瑩。",
+       "hint": "她姓謝喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "冰心寫《寄小讀者》，你猜這本書是寫給誰看的？",
+       "q_py": "bīng xīn xiě jì xiǎo dú zhě nǐ cāi zhè běn shū shì xiě gěi shéi kàn de",
+       "q_en": "Bing Xin wrote \"To Young Readers\". Who do you think this book was written for?",
+       "keywords": [
+        "小朋友",
+        "孩子",
+        "兒童",
+        "儿童",
+        "小讀者",
+        "小孩",
+        "少年"
+       ],
+       "answer": "是寫給小朋友、小讀者看的。",
+       "hint": "看看書名裡的「小讀者」。"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "冰心的作品常寫母愛和大自然，她想告訴讀者什麼？",
+       "q_py": "bīng xīn de zuò pǐn cháng xiě mǔ ài hé dà zì rán tā xiǎng gào sù dú zhě shén me",
+       "q_en": "Bing Xin often wrote about a mother's love and nature. What did she want to tell her readers?",
+       "sample": "她想告訴讀者要珍惜愛、用溫柔的心去看世界，愛家人也愛大自然。",
+       "praise": "你讀懂了作家的心意！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你要寫信給冰心，你想對她說什麼？",
+       "q_py": "rú guǒ nǐ yào xiě xìn gěi bīng xīn nǐ xiǎng duì tā shuō shén me",
+       "q_en": "If you were to write a letter to Bing Xin, what would you want to say to her?",
+       "sample": "謝謝你寫了這麼多溫暖的文章給小朋友，讓我知道家人的愛很珍貴。",
+       "praise": "你的話很真誠，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "wyxHogqCTRo",
+     "title": "成語任務 08｜三顧茅廬",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・求才誠意",
+     "why": "以動畫帶出《三國》劉備三訪諸葛亮的典故與《出師表》出處，適合中學生理解成語來源與用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「三顧茅廬」中，是誰去拜訪誰？",
+       "q_py": "sān gù máo lú zhōng shì shéi qù bài fǎng shéi",
+       "q_en": "In \"three visits to the thatched cottage\", who visited whom?",
+       "keywords": [
+        "劉備",
+        "刘备",
+        "諸葛亮",
+        "诸葛亮",
+        "孔明"
+       ],
+       "answer": "是劉備去拜訪諸葛亮。",
+       "hint": "一位是蜀漢的君主，一位是有名的軍師。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "劉備一共去了幾次才見到諸葛亮？",
+       "q_py": "liú bèi yí gòng qù le jǐ cì cái jiàn dào zhū gě liàng",
+       "q_en": "How many times did Liu Bei go before he finally met Zhuge Liang?",
+       "keywords": [
+        "三次",
+        "三",
+        "3",
+        "第三次"
+       ],
+       "answer": "劉備一共去了三次。",
+       "hint": "答案就藏在成語的第一個字裡。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "前兩次見不到人，劉備為什麼還要再去？",
+       "q_py": "qián liǎng cì jiàn bú dào rén liú bèi wèi shén me hái yào zài qù",
+       "q_en": "He couldn't meet him the first two times. Why did Liu Bei still go again?",
+       "keywords": [
+        "人才",
+        "誠意",
+        "誠心",
+        "诚意",
+        "尊重",
+        "需要",
+        "幫忙",
+        "幫助",
+        "有才能",
+        "有本事",
+        "聰明",
+        "重視"
+       ],
+       "answer": "因為劉備很需要諸葛亮這樣的人才，想用誠意打動他。",
+       "hint": "想一想諸葛亮是什麼樣的人。"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "現在我們用「三顧茅廬」形容什麼樣的事？",
+       "q_py": "xiàn zài wǒ men yòng sān gù máo lú xíng róng shén me yàng de shì",
+       "q_en": "Today, what kind of situation do we describe with \"three visits to the thatched cottage\"?",
+       "keywords": [
+        "誠心",
+        "誠意",
+        "诚心",
+        "诚意",
+        "邀請",
+        "邀请",
+        "請人",
+        "多次",
+        "真心",
+        "人才"
+       ],
+       "answer": "形容真心誠意、一再地去邀請有才能的人。",
+       "hint": "重點在「三次」和「誠意」。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得劉備的做法值得學習嗎？為什麼？",
+       "q_py": "nǐ jué de liú bèi de zuò fǎ zhí dé xué xí ma wèi shén me",
+       "q_en": "Do you think Liu Bei's approach is worth learning from? Why?",
+       "sample": "值得，因為他放下身分、有耐心又尊重人才，才能得到真心的幫助。",
+       "praise": "你的評價有理有據，很好！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "picks": {
+    "k": {
+     "id": "TKqWvFaz0rQ",
+     "title": "佳佳老師說故事 EP32《我永遠永遠愛你》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・親情與愛",
+     "why": "宮西達也的恐龍繪本，佳佳老師溫柔慢慢說，讓小朋友感受媽媽無條件的愛。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "恐龍媽媽撿到了什麼東西？",
+       "q_py": "kǒng lóng mā ma jiǎn dào le shén me dōng xi",
+       "q_en": "What did the dinosaur mom find?",
+       "keywords": [
+        "蛋",
+        "恐龍蛋",
+        "一顆蛋"
+       ],
+       "answer": "恐龍媽媽撿到了一顆蛋。",
+       "hint": "小恐龍是從哪裡出來的？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蛋裡出來的寶寶，長大後發現自己是什麼恐龍？",
+       "q_py": "dàn lǐ chū lái de bǎo bao zhǎng dà hòu fā xiàn zì jǐ shì shén me kǒng lóng",
+       "q_en": "The baby that came out of the egg grew up and found out what kind of dinosaur it was?",
+       "keywords": [
+        "霸王龍",
+        "暴龍",
+        "肉食",
+        "吃肉"
+       ],
+       "answer": "他發現自己是霸王龍，和媽媽不一樣。",
+       "hint": "牠是一種很大、會吃肉的恐龍。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "媽媽知道寶寶跟自己不一樣，為什麼還是好好照顧他？",
+       "q_py": "mā ma zhī dào bǎo bao gēn zì jǐ bù yí yàng wèi shén me hái shì hǎo hǎo zhào gù tā",
+       "q_en": "Mom knew the baby was different from her. Why did she still take good care of him?",
+       "keywords": [
+        "愛",
+        "喜歡",
+        "寶貝",
+        "孩子",
+        "疼"
+       ],
+       "answer": "因為媽媽很愛他，把他當成自己的孩子。",
+       "hint": "看看故事的名字！"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "故事的名字為什麼說「永遠永遠」愛你？",
+       "q_py": "gù shì de míng zi wèi shén me shuō yǒng yuǎn yǒng yuǎn ài nǐ",
+       "q_en": "Why does the story's title say \"I will love you forever and ever\"?",
+       "sample": "因為不管孩子長什麼樣子、走到哪裡，媽媽都會一直愛他。",
+       "praise": "你想得很仔細，很棒！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你的家人怎麼讓你知道他們愛你？",
+       "q_py": "nǐ de jiā rén zěn me ràng nǐ zhī dào tā men ài nǐ",
+       "q_en": "How does your family show you that they love you?",
+       "sample": "媽媽每天晚上抱抱我，還說故事給我聽。",
+       "praise": "謝謝你分享，你的家人真愛你！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "bsWkcjTfOSU",
+     "title": "聽聽成語故事 07【狼狽為奸】",
+     "channel": "momokids 親子台",
+     "topic": "成語・分辨好壞朋友",
+     "why": "哥哥姐姐用動畫說成語由來，狼和狽合作做壞事的故事簡單好懂，適合低年級認識成語。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「狼狽為奸」裡面有哪兩種動物？",
+       "q_py": "láng bèi wéi jiān lǐ miàn yǒu nǎ liǎng zhǒng dòng wù",
+       "q_en": "Which two animals are in the idiom 狼狽為奸?",
+       "keywords": [
+        "狼",
+        "狽",
+        "狈"
+       ],
+       "answer": "有狼和狽兩種動物。",
+       "hint": "看看成語的前兩個字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "狼和狽一起去做什麼壞事？",
+       "q_py": "láng hé bèi yì qǐ qù zuò shén me huài shì",
+       "q_en": "What bad thing did the wolf and the bei do together?",
+       "keywords": [
+        "偷",
+        "羊",
+        "搶",
+        "抓"
+       ],
+       "answer": "牠們一起去偷農夫的羊。",
+       "hint": "農夫的羊圈裡有什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "狼和狽為什麼要互相幫忙？",
+       "q_py": "láng hé bèi wèi shén me yào hù xiāng bāng máng",
+       "q_en": "Why did the wolf and the bei need to help each other?",
+       "keywords": [
+        "腿",
+        "腳",
+        "短",
+        "長",
+        "爬不",
+        "不夠高",
+        "搆不到",
+        "够不到"
+       ],
+       "answer": "因為狽的前腿短、狼的後腿短，各自都爬不進去，合在一起才搆得到。",
+       "hint": "想一想牠們的腿長得怎麼樣。"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「狼狽為奸」現在用來形容什麼樣的人？",
+       "q_py": "láng bèi wéi jiān xiàn zài yòng lái xíng róng shén me yàng de rén",
+       "q_en": "Today, what kind of people does 狼狽為奸 describe?",
+       "keywords": [
+        "壞人",
+        "做壞事",
+        "勾結",
+        "一起做壞",
+        "互相勾結",
+        "干坏事"
+       ],
+       "answer": "形容壞人互相勾結、一起做壞事。",
+       "hint": "狼和狽在故事裡是好人還是壞人？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果好朋友找你一起做壞事，你會怎麼做？為什麼？",
+       "q_py": "rú guǒ hǎo péng yǒu zhǎo nǐ yì qǐ zuò huài shì nǐ huì zěn me zuò wèi shén me",
+       "q_en": "If a good friend asked you to do something bad together, what would you do? Why?",
+       "sample": "我會拒絕，還會勸他不要做，因為真正的好朋友要一起做好事。",
+       "praise": "你很有勇氣，也很明白是非！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "3aaQjapU2Is",
+     "title": "聽聽成語故事 08【小時了了，大未必佳】",
+     "channel": "momokids 親子台",
+     "topic": "成語・孔融的機智",
+     "why": "透過東漢孔融小時候的機智應答，認識歷史人物與成語，也學會不以小時候的表現論斷一個人。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡那個聰明的小孩是誰？",
+       "q_py": "gù shì lǐ nà ge cōng míng de xiǎo hái shì shéi",
+       "q_en": "Who is the clever child in the story?",
+       "keywords": [
+        "孔融"
+       ],
+       "answer": "是東漢的孔融。",
+       "hint": "他也是「讓梨」故事的主角。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "有人說孔融「小時了了，大未必佳」，這句話是什麼意思？",
+       "q_py": "yǒu rén shuō kǒng róng xiǎo shí liǎo liǎo dà wèi bì jiā zhè jù huà shì shén me yì si",
+       "q_en": "Someone said Kong Rong was \"clever when young, but not necessarily great when grown up.\" What does this mean?",
+       "keywords": [
+        "小時候聰明",
+        "長大",
+        "不一定",
+        "未必"
+       ],
+       "answer": "意思是小時候很聰明，長大以後不一定有成就。",
+       "hint": "把「了了」想成「聰明」，「未必」想成「不一定」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "孔融回答「想君小時，必當了了」，他其實想說什麼？",
+       "q_py": "kǒng róng huí dá xiǎng jūn xiǎo shí bì dāng liǎo liǎo tā qí shí xiǎng shuō shén me",
+       "q_en": "Kong Rong replied, \"You must have been very clever when you were young.\" What did he really mean?",
+       "keywords": [
+        "不聰明",
+        "現在",
+        "笨",
+        "不怎麼樣",
+        "長大",
+        "反駁",
+        "諷刺",
+        "讽刺"
+       ],
+       "answer": "他是在反過來說對方：你小時候一定很聰明，所以現在長大才不怎麼樣。",
+       "hint": "照那個人自己的話，小時候聰明的人長大會怎樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "從這個故事看，孔融是一個什麼樣的孩子？",
+       "q_py": "cóng zhè ge gù shì kàn kǒng róng shì yí ge shén me yàng de hái zi",
+       "q_en": "From this story, what kind of child was Kong Rong?",
+       "sample": "他反應很快、很會說話，而且有勇氣面對大人的批評。",
+       "praise": "你把故事整理得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得孔融這樣回答大人好不好？如果是你，你會怎麼說？",
+       "q_py": "nǐ jué de kǒng róng zhè yàng huí dá dà rén hǎo bù hǎo rú guǒ shì nǐ nǐ huì zěn me shuō",
+       "q_en": "Do you think it was good for Kong Rong to answer the adult like that? What would you say if you were him?",
+       "sample": "很聰明，但有點不禮貌。我會說：我會努力，長大一樣有成就。",
+       "praise": "你能從不同角度想，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "Goafk-pKLlc",
+     "title": "成語任務 09｜守株待兔",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・《韓非子》與變通",
+     "why": "從《韓非子・五蠹》的宋國農夫故事，讓中學生理解成語本義、作者用意與「因時制宜」的思考。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡的農夫是哪一國人？",
+       "q_py": "gù shì lǐ de nóng fū shì nǎ yì guó rén",
+       "q_en": "Which state was the farmer in the story from?",
+       "keywords": [
+        "宋",
+        "宋國",
+        "宋人"
+       ],
+       "answer": "他是宋國人。",
+       "hint": "成語原文開頭是「X人有耕者」。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "農夫看到兔子撞到樹樁後，他做了什麼？",
+       "q_py": "nóng fū kàn dào tù zi zhuàng dào shù zhuāng hòu tā zuò le shén me",
+       "q_en": "After the farmer saw a rabbit run into the tree stump, what did he do?",
+       "keywords": [
+        "不耕",
+        "放下",
+        "守",
+        "等",
+        "農具",
+        "锄头",
+        "鋤頭"
+       ],
+       "answer": "他放下農具不再耕田，天天守在樹樁旁邊等兔子。",
+       "hint": "看成語的後三個字「株待兔」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "農夫最後為什麼被人嘲笑？",
+       "q_py": "nóng fū zuì hòu wèi shén me bèi rén cháo xiào",
+       "q_en": "Why was the farmer laughed at in the end?",
+       "keywords": [
+        "沒有",
+        "再也",
+        "荒",
+        "田",
+        "等不到",
+        "没有"
+       ],
+       "answer": "因為他再也等不到兔子，田也荒廢了。",
+       "hint": "兔子還會再撞上來嗎？他的田變得怎樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "韓非用這個故事，原本是想批評當時哪一種人？",
+       "q_py": "hán fēi yòng zhè ge gù shì yuán běn shì xiǎng pī píng dāng shí nǎ yì zhǒng rén",
+       "q_en": "Who did Han Fei originally want to criticize with this story?",
+       "sample": "批評那些想用古代君王的方法治理現在國家的人，他們不懂得隨時代改變。",
+       "praise": "你掌握了作者的用意！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "生活中有什麼「守株待兔」的例子？你覺得應該怎樣改？",
+       "q_py": "shēng huó zhōng yǒu shén me shǒu zhū dài tù de lì zi nǐ jué de yīng gāi zěn yàng gǎi",
+       "q_en": "What are examples of \"waiting by the stump for a rabbit\" in daily life? How should they change?",
+       "sample": "考試只靠猜題，猜中一次就不再讀書；應該扎實準備，不能靠運氣。",
+       "praise": "你能把成語連結到生活，很有見地！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "picks": {
+    "k": {
+     "id": "WjS8Ni_b8_w",
+     "title": "佳佳老師說故事 EP194《稻草富翁》",
+     "channel": "佳佳老師說故事",
+     "topic": "民間故事・善良與分享",
+     "why": "佳佳老師溫柔慢慢說，一根小稻草換來大幸福，讓小朋友體會幫助別人的快樂。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事一開始，主角手上只有什麼東西？",
+       "q_py": "gù shì yì kāi shǐ zhǔ jiǎo shǒu shàng zhǐ yǒu shén me dōng xi",
+       "q_en": "At the start of the story, what was the only thing the main character had in his hand?",
+       "keywords": [
+        "稻草",
+        "草"
+       ],
+       "answer": "他手上只有一根稻草。",
+       "hint": "看看故事的名字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事最後，主角變成了什麼樣的人？",
+       "q_py": "gù shì zuì hòu zhǔ jiǎo biàn chéng le shén me yàng de rén",
+       "q_en": "At the end of the story, what kind of person did the main character become?",
+       "keywords": [
+        "富翁",
+        "有錢",
+        "富有",
+        "財主",
+        "富人",
+        "有钱"
+       ],
+       "answer": "他變成了有錢的富翁。",
+       "hint": "故事名字的最後兩個字。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "主角為什麼願意把自己的東西換給別人？",
+       "q_py": "zhǔ jiǎo wèi shén me yuàn yì bǎ zì jǐ de dōng xi huàn gěi bié rén",
+       "q_en": "Why was the main character willing to trade his things to other people?",
+       "keywords": [
+        "幫助",
+        "幫忙",
+        "需要",
+        "善良",
+        "好心",
+        "可憐",
+        "帮助",
+        "帮忙"
+       ],
+       "answer": "因為他很善良，看到別人需要幫忙，就願意分享。",
+       "hint": "別人遇到困難時，他心裡怎麼想？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "sample": "要做一個善良的人，願意幫助別人，好運也會來到身邊。",
+       "praise": "說得真好，你聽懂故事了！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你願意把自己喜歡的東西送給需要的人嗎？為什麼？",
+       "q_py": "nǐ yuàn yì bǎ zì jǐ xǐ huān de dōng xi sòng gěi xū yào de rén ma wèi shén me",
+       "q_en": "Would you give something you like to someone who needs it? Why?",
+       "sample": "我願意，因為看到別人開心，我也會很開心。",
+       "praise": "你有自己的想法，很好！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "5o-x99avmeE",
+     "title": "伊索寓言《替貓戴上鈴鐺》",
+     "channel": "碰碰狐 鯊魚寶寶",
+     "topic": "寓言・說到做到",
+     "why": "經典伊索寓言動畫，老鼠開會想辦法的情節有趣好懂，讓低年級孩子明白「說起來容易、做起來難」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "小老鼠們最害怕什麼動物？",
+       "q_py": "xiǎo lǎo shǔ men zuì hài pà shén me dòng wù",
+       "q_en": "What animal were the little mice most afraid of?",
+       "keywords": [
+        "貓",
+        "猫"
+       ],
+       "answer": "牠們最怕貓。",
+       "hint": "牠會喵喵叫。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "老鼠們想出什麼辦法對付貓？",
+       "q_py": "lǎo shǔ men xiǎng chū shén me bàn fǎ duì fù māo",
+       "q_en": "What idea did the mice come up with to deal with the cat?",
+       "keywords": [
+        "鈴鐺",
+        "鈴",
+        "铃铛",
+        "铃"
+       ],
+       "answer": "牠們想在貓的身上戴一個鈴鐺。",
+       "hint": "一種會叮叮噹噹響的東西。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼要在貓的脖子上掛鈴鐺？",
+       "q_py": "wèi shén me yào zài māo de bó zi shàng guà líng dāng",
+       "q_en": "Why did they want to hang a bell on the cat's neck?",
+       "keywords": [
+        "聲音",
+        "聽到",
+        "聽見",
+        "響",
+        "逃",
+        "跑",
+        "躲",
+        "知道",
+        "听到"
+       ],
+       "answer": "這樣貓一走過來，鈴鐺就會響，老鼠聽到了就能趕快逃走。",
+       "hint": "鈴鐺動一動，會發出什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "最後為什麼沒有老鼠去替貓戴上鈴鐺？",
+       "q_py": "zuì hòu wèi shén me méi yǒu lǎo shǔ qù tì māo dài shàng líng dāng",
+       "q_en": "In the end, why did no mouse go and put the bell on the cat?",
+       "keywords": [
+        "怕",
+        "不敢",
+        "危險",
+        "吃掉",
+        "危险"
+       ],
+       "answer": "因為大家都怕被貓吃掉，這個辦法說起來容易，做起來很難。",
+       "hint": "靠近貓，會發生什麼事？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得這個辦法好不好？如果你是小老鼠，你會怎麼做？",
+       "q_py": "nǐ jué de zhè ge bàn fǎ hǎo bù hǎo rú guǒ nǐ shì xiǎo lǎo shǔ nǐ huì zěn me zuò",
+       "q_en": "Do you think this idea is good? If you were a little mouse, what would you do?",
+       "sample": "辦法聽起來很好，可是沒人做得到。我會想一個大家真的做得到的辦法，例如把洞口做小一點。",
+       "praise": "你有自己的想法，很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "Jb4tJYXsW1Q",
+     "title": "「看動畫．學歷史」第五集：杜甫（普通話）",
+     "channel": "香港教育大學中文動畫系列",
+     "topic": "歷史人物・詩聖杜甫",
+     "why": "香港教育大學製作的普通話歷史動畫，認識唐代詩人杜甫關心百姓的一生，適合高年級延伸讀唐詩。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "杜甫是哪一個朝代的詩人？",
+       "q_py": "dù fǔ shì nǎ yí ge cháo dài de shī rén",
+       "q_en": "Which dynasty was the poet Du Fu from?",
+       "keywords": [
+        "唐",
+        "唐朝",
+        "唐代"
+       ],
+       "answer": "杜甫是唐朝的詩人。",
+       "hint": "和李白是同一個朝代。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "杜甫被人稱為什麼？",
+       "q_py": "dù fǔ bèi rén chēng wéi shén me",
+       "q_en": "What title is Du Fu given by people?",
+       "keywords": [
+        "詩聖",
+        "诗圣",
+        "聖"
+       ],
+       "answer": "杜甫被稱為「詩聖」。",
+       "hint": "李白是「詩仙」，杜甫是「詩＿」？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "杜甫為什麼常常在詩裡寫老百姓的苦？",
+       "q_py": "dù fǔ wèi shén me cháng cháng zài shī lǐ xiě lǎo bǎi xìng de kǔ",
+       "q_en": "Why did Du Fu often write about the hardships of ordinary people in his poems?",
+       "keywords": [
+        "關心",
+        "同情",
+        "憂國憂民",
+        "戰亂",
+        "打仗",
+        "窮",
+        "苦",
+        "关心"
+       ],
+       "answer": "因為他經歷過戰亂，自己也過著窮苦的日子，所以很同情、關心老百姓。",
+       "hint": "想一想杜甫自己過的是什麼樣的生活。"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "從杜甫的故事看來，他是一個怎樣的人？",
+       "q_py": "cóng dù fǔ de gù shì kàn lái tā shì yí ge zěn yàng de rén",
+       "q_en": "From Du Fu's story, what kind of person do you think he was?",
+       "sample": "他是一個關心國家和百姓的人，自己很窮，卻還想著別人過得好不好。",
+       "praise": "你把整個故事想得很完整！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得一首詩能幫助別人嗎？說說你的想法。",
+       "q_py": "nǐ jué de yì shǒu shī néng bāng zhù bié rén ma shuō shuo nǐ de xiǎng fǎ",
+       "q_en": "Do you think a poem can help other people? Share your thoughts.",
+       "sample": "可以。詩能讓更多人知道別人的痛苦，大家就會想辦法幫忙。",
+       "praise": "你有自己的想法，很好！"
+      }
+     ]
+    },
+    "m": {
+     "id": "8bGhURSr8Nk",
+     "title": "成語任務 27｜班門弄斧",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語・謙虛與自知",
+     "why": "從巧匠魯班認識成語「班門弄斧」的來歷與用法，適合中學生思考謙虛與自信的分寸。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「班門弄斧」的「班」指的是哪一位人物？",
+       "q_py": "bān mén nòng fǔ de bān zhǐ de shì nǎ yí wèi rén wù",
+       "q_en": "In the idiom 班門弄斧, who does 班 refer to?",
+       "keywords": [
+        "魯班",
+        "鲁班"
+       ],
+       "answer": "「班」指的是古代有名的巧匠魯班。",
+       "hint": "他是木匠的祖師爺。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "魯班最擅長的是什麼工作？",
+       "q_py": "lǔ bān zuì shàn cháng de shì shén me gōng zuò",
+       "q_en": "What kind of work was Lu Ban best at?",
+       "keywords": [
+        "木匠",
+        "木工",
+        "工匠",
+        "建築",
+        "做木",
+        "巧匠",
+        "建筑"
+       ],
+       "answer": "魯班是技術高超的木匠、工匠。",
+       "hint": "和斧頭、鋸子有關的工作。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "在魯班家門口揮弄斧頭，為什麼會讓人覺得好笑？",
+       "q_py": "zài lǔ bān jiā mén kǒu huī nòng fǔ tou wèi shén me huì ràng rén jué de hǎo xiào",
+       "q_en": "Why would it seem funny to swing an axe around at Lu Ban's front door?",
+       "keywords": [
+        "高手",
+        "專家",
+        "厲害",
+        "不自量力",
+        "比不上",
+        "行家",
+        "专家"
+       ],
+       "answer": "因為魯班是最厲害的木匠，在他面前賣弄斧頭，是不自量力。",
+       "hint": "想一想，誰才是用斧頭的高手？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「班門弄斧」比喻什麼樣的行為？",
+       "q_py": "bān mén nòng fǔ bǐ yù shén me yàng de xíng wéi",
+       "q_en": "What kind of behavior does the idiom 班門弄斧 describe?",
+       "keywords": [
+        "賣弄",
+        "炫耀",
+        "不自量力",
+        "專家面前",
+        "行家面前",
+        "高手面前",
+        "卖弄"
+       ],
+       "answer": "比喻在行家、高手面前賣弄本事，不自量力。",
+       "hint": "在「誰」的面前表現自己？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "有人說「班門弄斧」也可以是勇敢向高手學習。你同意嗎？為什麼？",
+       "q_py": "yǒu rén shuō bān mén nòng fǔ yě kě yǐ shì yǒng gǎn xiàng gāo shǒu xué xí nǐ tóng yì ma wèi shén me",
+       "q_en": "Some say 'showing off before an expert' can also be a brave way to learn from masters. Do you agree? Why?",
+       "sample": "部分同意。如果是虛心請教、願意被指正，就是學習；如果只是想炫耀，就是不自量力。",
+       "praise": "你的觀點很有深度！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "picks": {
+    "k": {
+     "id": "qiFIbzZsASI",
+     "title": "佳佳老師說故事 EP219《獅子與老鼠》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・互相幫忙",
+     "why": "佳佳老師用溫柔的語氣講經典繪本故事，告訴孩子「小小的人也能幫上大忙」，適合幼兒園孩子聽。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡有哪兩種動物？",
+       "q_py": "gù shì lǐ yǒu nǎ liǎng zhǒng dòng wù",
+       "q_en": "Which two animals are in the story?",
+       "keywords": [
+        "獅子",
+        "老鼠",
+        "狮子"
+       ],
+       "answer": "故事裡有一隻獅子和一隻小老鼠。",
+       "hint": "一隻很大，一隻很小喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "獅子被網子困住時，是誰救了牠？",
+       "q_py": "shī zi bèi wǎng zi kùn zhù shí shì shéi jiù le tā",
+       "q_en": "When the lion was caught in the net, who saved it?",
+       "keywords": [
+        "老鼠",
+        "小老鼠"
+       ],
+       "answer": "是小老鼠救了獅子。",
+       "hint": "就是那隻小小的動物！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "獅子一開始為什麼覺得小老鼠幫不了牠？",
+       "q_py": "shī zi yì kāi shǐ wèi shén me jué de xiǎo lǎo shǔ bāng bù liǎo tā",
+       "q_en": "At first, why did the lion think the little mouse could not help it?",
+       "keywords": [
+        "小",
         "太小",
-        "太窄",
-        "水太少",
+        "很小",
+        "力氣",
+        "沒力"
+       ],
+       "answer": "因為小老鼠長得很小，獅子覺得牠沒有力氣幫忙。",
+       "hint": "比一比獅子和老鼠，誰比較大？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "小小的人也能幫上大忙，不要看不起別人。",
+       "praise": "你說出了故事的道理，好棒！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你喜歡故事裡的哪一個角色？為什麼？",
+       "q_py": "nǐ xǐ huān gù shì lǐ de nǎ yí ge jiǎo sè wèi shén me",
+       "q_en": "Which character in the story do you like? Why?",
+       "sample": "我喜歡小老鼠，因為牠很勇敢，還會幫助朋友。",
+       "praise": "你的理由說得很清楚！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "ihjPdZJu-jg",
+     "title": "伊索寓言《孤孤單單的小蝙蝠》",
+     "channel": "碰碰狐 鯊魚寶寶",
+     "topic": "寓言・誠實與朋友",
+     "why": "經典伊索寓言動畫，故事短又好懂，讓低年級孩子想一想：一下說東、一下說西，會失去朋友。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個故事的主角是什麼動物？",
+       "q_py": "zhè ge gù shì de zhǔ jiǎo shì shén me dòng wù",
+       "q_en": "What animal is the main character of this story?",
+       "keywords": [
+        "蝙蝠"
+       ],
+       "answer": "主角是一隻小蝙蝠。",
+       "hint": "牠白天睡覺，晚上才出來飛。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "小蝙蝠一下說自己是鳥，一下又說自己是什麼？",
+       "q_py": "xiǎo biān fú yí xià shuō zì jǐ shì niǎo yí xià yòu shuō zì jǐ shì shén me",
+       "q_en": "The little bat sometimes said it was a bird. What else did it say it was?",
+       "keywords": [
+        "野獸",
+        "走獸",
+        "獸",
+        "老鼠",
+        "野兽"
+       ],
+       "answer": "牠一下又說自己是野獸，因為牠有牙齒、身上有毛。",
+       "hint": "牠說自己和獅子、老虎是同一邊的。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "小蝙蝠為什麼一下說東、一下說西？",
+       "q_py": "xiǎo biān fú wèi shén me yí xià shuō dōng yí xià shuō xī",
+       "q_en": "Why did the little bat keep changing what it said?",
+       "keywords": [
+        "贏",
+        "勝",
+        "厲害",
+        "強",
+        "好處",
+        "安全",
+        "保護自己"
+       ],
+       "answer": "因為牠想站在會贏的那一邊，保護自己。",
+       "hint": "想一想，牠想站在哪一邊？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "小蝙蝠最後為什麼孤孤單單、沒有朋友？",
+       "q_py": "xiǎo biān fú zuì hòu wèi shén me gū gū dān dān méi yǒu péng yǒu",
+       "q_en": "In the end, why was the little bat all alone with no friends?",
+       "keywords": [
+        "不誠實",
+        "說謊",
+        "騙",
+        "不相信",
+        "不信任",
+        "不喜歡",
+        "兩邊"
+       ],
+       "answer": "因為牠不誠實，鳥和野獸都不相信牠，也不要和牠做朋友。",
+       "hint": "大家發現牠說的話是真的嗎？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得小蝙蝠的做法聰明嗎？為什麼？",
+       "q_py": "nǐ jué de xiǎo biān fú de zuò fǎ cōng míng ma wèi shén me",
+       "q_en": "Do you think what the little bat did was smart? Why?",
+       "sample": "不聰明，因為說謊會失去別人的信任，最後沒有朋友。",
+       "praise": "你有自己的看法，很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "SH5XRjgkLk8",
+     "title": "聽聽成語故事 31【望塵莫及】",
+     "channel": "momokids 親子台",
+     "topic": "成語典故・望塵莫及",
+     "why": "哥哥姐姐用說故事的方式介紹成語的由來和意思，適合中高年級孩子累積成語、學會用在句子裡。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「望塵莫及」的「塵」是指什麼？",
+       "q_py": "wàng chén mò jí de chén shì zhǐ shén me",
+       "q_en": "In the idiom 望塵莫及, what does 塵 refer to?",
+       "keywords": [
+        "灰塵",
+        "塵土",
+        "沙土",
+        "煙塵",
+        "土",
+        "灰"
+       ],
+       "answer": "「塵」是車馬跑過時揚起的灰塵。",
+       "hint": "車子或馬跑得很快時，地上會飛起什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「望塵莫及」的「莫及」是什麼意思？",
+       "q_py": "wàng chén mò jí de mò jí shì shén me yì si",
+       "q_en": "In 望塵莫及, what does 莫及 mean?",
+       "keywords": [
+        "追不上",
+        "趕不上",
+        "來不及",
+        "比不上",
+        "跟不上",
+        "不及"
+       ],
+       "answer": "「莫及」就是追不上、趕不上。",
+       "hint": "「莫」是「不」的意思。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼只看得到前面的灰塵，就表示追不上？",
+       "q_py": "wèi shén me zhǐ kàn de dào qián miàn de huī chén jiù biǎo shì zhuī bú shàng",
+       "q_en": "Why does seeing only the dust ahead mean you cannot catch up?",
+       "keywords": [
+        "太遠",
+        "很遠",
+        "太快",
+        "很快",
+        "跑遠",
+        "跑得快",
+        "看不到"
+       ],
+       "answer": "因為前面的人跑得太快、太遠了，只剩下揚起的灰塵。",
+       "hint": "如果人還在身邊，你看到的會是灰塵嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「望塵莫及」現在多用來形容什麼？",
+       "q_py": "wàng chén mò jí xiàn zài duō yòng lái xíng róng shén me",
+       "q_en": "What is 望塵莫及 mostly used to describe today?",
+       "keywords": [
+        "比不上",
+        "差很多",
+        "遠遠",
+        "落後",
+        "趕不上",
+        "追不上",
+        "差距",
+        "差太多"
+       ],
+       "answer": "形容遠遠落後、差距很大，怎麼追也追不上。",
+       "hint": "想想看，它在說兩個人之間差多少？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "有沒有哪個人的本領讓你覺得「望塵莫及」？你想怎麼努力追上他？",
+       "q_py": "yǒu méi yǒu nǎ ge rén de běn lǐng ràng nǐ jué de wàng chén mò jí nǐ xiǎng zěn me nǔ lì zhuī shàng tā",
+       "q_en": "Is there someone whose skill makes you feel 望塵莫及? How will you work to catch up?",
+       "sample": "我的同學跑步很快，讓我望塵莫及。我想每天早上練習跑步。",
+       "praise": "你會用成語說自己的經驗了！"
+      }
+     ]
+    },
+    "m": {
+     "id": "ckccGUl3m0c",
+     "title": "成語任務 11｜河東獅吼",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・河東獅吼",
+     "why": "以動畫帶出成語背後的宋代文人故事，和蘇東坡的詩句連結，適合國中生認識成語出處與古人的幽默。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「河東獅吼」和宋代哪一位大文學家寫的詩有關？",
+       "q_py": "hé dōng shī hǒu hé sòng dài nǎ yí wèi dà wén xué jiā xiě de shī yǒu guān",
+       "q_en": "Which great Song-dynasty writer's poem is the idiom 河東獅吼 connected to?",
+       "keywords": [
+        "蘇東坡",
+        "蘇軾",
+        "东坡",
+        "苏轼",
+        "苏东坡",
+        "東坡"
+       ],
+       "answer": "和蘇東坡（蘇軾）寫的詩有關。",
+       "hint": "他也寫過〈水調歌頭〉，號「東坡居士」。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蘇東坡的詩是在開哪一位朋友的玩笑？",
+       "q_py": "sū dōng pō de shī shì zài kāi nǎ yí wèi péng yǒu de wán xiào",
+       "q_en": "In his poem, which friend was Su Dongpo joking about?",
+       "keywords": [
+        "陳季常",
+        "陳慥",
+        "季常",
+        "陈季常",
+        "陈慥"
+       ],
+       "answer": "蘇東坡開的是好朋友陳季常（陳慥）的玩笑。",
+       "hint": "這位朋友姓陳。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "詩裡的「獅子吼」其實是在說誰的聲音？",
+       "q_py": "shī lǐ de shī zi hǒu qí shí shì zài shuō shéi de shēng yīn",
+       "q_en": "In the poem, whose voice does “the lion’s roar” really refer to?",
+       "keywords": [
+        "太太",
+        "妻子",
+        "老婆",
+        "夫人",
+        "柳氏",
+        "柳"
+       ],
+       "answer": "說的是陳季常的太太柳氏大聲罵人的聲音。",
+       "hint": "想一想，陳季常在家裡最怕誰？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「河東獅吼」現在用來形容什麼樣的人？",
+       "q_py": "hé dōng shī hǒu xiàn zài yòng lái xíng róng shén me yàng de rén",
+       "q_en": "What kind of person is 河東獅吼 used to describe today?",
+       "keywords": [
+        "兇",
+        "凶",
+        "悍",
+        "罵",
+        "太太",
+        "妻子",
+        "老婆",
+        "怕"
+       ],
+       "answer": "形容兇悍、愛大聲罵人的妻子，也用來說怕太太的丈夫。",
+       "hint": "想一想詩裡那個大聲的人是誰。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得用「河東獅吼」形容別人時，要注意什麼？為什麼？",
+       "q_py": "nǐ jué de yòng hé dōng shī hǒu xíng róng bié rén shí yào zhù yì shén me wèi shén me",
+       "q_en": "When using 河東獅吼 to describe someone, what should you be careful about? Why?",
+       "sample": "要注意場合和對方的感受，因為這個成語帶有取笑的意思，用錯會讓人不舒服。",
+       "praise": "你考慮到別人的感受，很成熟！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "picks": {
+    "k": {
+     "id": "p0ieGfG-6RY",
+     "title": "佳佳老師說故事 EP213《愛吹牛的青蛙》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・誠實不吹牛",
+     "why": "佳佳老師用溫柔的語氣講繪本故事，主題是「不要說大話」，適合幼兒園孩子學習誠實。",
+     "quiz": [
+      {
+       "type": "fact",
+       "q": "故事裡愛吹牛的是什麼動物？",
+       "keywords": [
+        "青蛙",
+        "小青蛙",
+        "蛙"
+       ],
+       "answer": "愛吹牛的是一隻青蛙。",
+       "hint": "綠綠的，會呱呱叫、跳來跳去。"
+      },
+      {
+       "type": "fact",
+       "q": "「吹牛」是什麼意思？",
+       "keywords": [
+        "說大話",
+        "大話",
+        "騙人",
+        "說謊",
+        "誇張",
+        "亂說",
+        "不是真的"
+       ],
+       "answer": "吹牛就是說大話，把自己說得很厲害，但其實不是真的。",
+       "hint": "說的話比真的還要厲害很多。"
+      },
+      {
+       "type": "open",
+       "q": "如果你的朋友一直說大話，你會怎麼跟他說？",
+       "sample": "我會跟他說，說真話大家才會相信你。",
+       "praise": "你是誠實又會關心朋友的好孩子！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "staQfeVnM4U",
+     "title": "伊索寓言《烏鴉喝水》",
+     "channel": "碰碰狐 鯊魚寶寶",
+     "topic": "寓言・動腦解決問題",
+     "why": "經典伊索寓言動畫，故事簡單好懂，能讓低年級孩子學到遇到困難要動腦想辦法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "q": "烏鴉口渴了，可是瓶子裡的水怎麼了？",
+       "keywords": [
+        "太少",
+        "很少",
+        "不多",
         "太低",
+        "喝不到",
+        "搆不到",
+        "夠不到",
         "碰不到"
        ],
-       "answer": "因為瓶口太窄，水又太少，烏鴉的嘴碰不到水。",
-       "hint": "看看瓶子的樣子，和裡面有多少水。"
+       "answer": "瓶子裡的水太少、太低了，烏鴉的嘴巴喝不到。",
+       "hint": "水在瓶子的最下面。"
       },
       {
        "type": "fact",
@@ -1557,244 +3622,466 @@
        "keywords": [
         "石頭",
         "小石頭",
-        "石子"
+        "石子",
+        "小石子",
+        "石块",
+        "石塊"
        ],
        "answer": "烏鴉把小石頭一顆一顆放進瓶子裡，水就變高了。",
        "hint": "地上撿得到的，硬硬的東西。"
       },
       {
        "type": "open",
-       "q": "你遇到困難的時候，會像烏鴉一樣動腦想辦法嗎？說一個例子。",
-       "sample": "我的球卡在樹上，我用竹竿把它弄下來。",
+       "q": "你遇到困難時會怎麼想辦法？",
+       "sample": "我的球卡在樹上，我請爸爸幫忙用竹竿把它弄下來。",
        "praise": "你也是會動腦的小聰明！"
       }
      ]
     },
     "p2": {
-     "id": "Y5gXIvu-Enw",
-     "title": "【成語故事】否極泰來",
-     "channel": "成語故事&日用品製造大揭密&爆笑三國志",
-     "topic": "成語・典故",
-     "dur": "約 1 分鐘",
-     "why": "頻道標示適合 6～12 歲，附注音與出處。",
+     "id": "YhqcqEzfhso",
+     "title": "聽聽成語故事 33【朝三暮四】",
+     "channel": "momokids 親子台",
+     "topic": "成語典故・莊子",
+     "why": "親子台姐姐用故事介紹「朝三暮四」的由來和意思，適合中高年級孩子認識成語典故。",
      "quiz": [
       {
        "type": "fact",
-       "q": "「否極泰來」是什麼意思？",
+       "q": "「朝三暮四」的故事裡，養猴子的人給猴子吃什麼？",
        "keywords": [
-        "變好",
-        "好轉",
-        "壞運",
-        "轉好",
-        "由壞"
+        "橡子",
+        "橡實",
+        "栗子",
+        "果子",
+        "果實",
+        "堅果"
        ],
-       "answer": "意思是情況壞到極點以後，就會慢慢變好。",
-       "hint": "「否」是不好，「泰」是好。"
+       "answer": "養猴子的人給猴子吃橡子（一種果實），早上三顆、晚上四顆，猴子不高興；改成早上四顆、晚上三顆，猴子就高興了。",
+       "hint": "一種小小的果實，猴子很愛吃。"
       },
       {
        "type": "fact",
-       "q": "「否極泰來」的「否」在這裡怎麼念？",
+       "q": "「朝三暮四」現在常用來形容什麼樣的人？",
        "keywords": [
-        "ㄆㄧˇ",
-        "pi",
-        "痞",
-        "匹"
+        "變來變去",
+        "反覆",
+        "反復",
+        "三心二意",
+        "不專心",
+        "主意",
+        "常常改變",
+        "沒有定性",
+        "善變",
+        "不專一"
        ],
-       "answer": "這裡的「否」念ㄆㄧˇ，意思是不好、不順利。",
-       "hint": "不是念ㄈㄡˇ喔！"
+       "answer": "現在常用來形容人常常改變主意、反覆無常、不專一。",
+       "hint": "跟「一下這樣、一下那樣」有關。"
       },
       {
        "type": "open",
-       "q": "你有沒有遇過一開始很不順，後來變好的事情？",
-       "sample": "比賽一開始輸了，後來努力練習，最後贏了。",
-       "praise": "真是否極泰來！"
+       "q": "總數一樣多，順序換一下猴子就高興了。你覺得猴子聰明嗎？為什麼？",
+       "sample": "我覺得不聰明，因為加起來都是七顆，根本沒有變多。",
+       "praise": "你會仔細想清楚，真厲害！"
       }
      ]
     },
     "m": {
-     "id": "c-RGQS8zy3I",
-     "title": "成語任務 28｜落井下石",
+     "id": "RzNa5YSlidU",
+     "title": "成語任務 23｜東山再起",
      "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・柳宗元與韓愈",
-     "why": "牽涉唐代文人典故，適合中學生。",
+     "topic": "成語出處・謝安",
+     "why": "成語任務系列以動畫解說「東山再起」與東晉謝安的故事，適合中學生認識成語出處和魏晉歷史人物。",
      "quiz": [
       {
        "type": "fact",
-       "q": "「落井下石」是什麼意思？",
+       "q": "「東山再起」這個成語跟東晉哪一位人物有關？",
        "keywords": [
-        "困難",
-        "危難",
-        "陷害",
-        "打擊",
-        "趁人之危"
+        "謝安",
+        "谢安"
        ],
-       "answer": "比喻趁別人遇到困難時，再去陷害、打擊他。",
-       "hint": "有人掉進井裡，旁邊的人卻往下丟石頭……"
+       "answer": "跟東晉的謝安有關。他曾在東山隱居，後來再出來做官，帶領東晉度過難關。",
+       "hint": "他姓謝，淝水之戰時是東晉的宰相。"
       },
       {
        "type": "fact",
-       "q": "這個成語出自哪位唐代文學家為柳宗元寫的文章？",
+       "q": "「東山再起」現在用來比喻什麼？",
        "keywords": [
-        "韓愈"
+        "失敗",
+        "重新",
+        "再次",
+        "恢復",
+        "捲土重來",
+        "卷土重来",
+        "重來",
+        "振作",
+        "重新開始"
        ],
-       "answer": "出自韓愈的〈柳子厚墓誌銘〉。",
-       "hint": "唐宋八大家之一，和柳宗元並稱「韓柳」。"
+       "answer": "比喻失敗或失勢後，重新振作、再度得到地位或成功。",
+       "hint": "跌倒以後又站起來。"
       },
       {
        "type": "open",
-       "q": "「落井下石」的相反是什麼行為？請說一個例子。",
-       "sample": "雪中送炭，在別人困難時幫助他。",
-       "praise": "你很會舉一反三！"
+       "q": "你有沒有失敗過後又重新努力、最後做成的經驗？說說看。",
+       "sample": "我第一次參加演講比賽沒得獎，後來每天練習，第二年拿到第二名。",
+       "praise": "不怕失敗、重新出發，你就是自己的「東山再起」！"
       }
      ]
     }
    }
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-03",
    "picks": {
     "k": {
-     "id": "VjYUtUaimVs",
-     "title": "有聲繪本《肚子裏的小人》",
-     "channel": "格子酱讲绘本",
-     "topic": "繪本・好好吃飯",
-     "why": "頻道標示 2～6 歲適讀，用想像力讓孩子明白要好好吃飯。",
+     "id": "dcaSMz9cpxM",
+     "title": "佳佳老師說故事 EP239《神筆馬良》",
+     "channel": "佳佳老師說故事",
+     "topic": "民間故事・善良助人",
+     "why": "佳佳老師用溫柔的語氣講經典的神筆馬良，畫面生動、句子簡單，讓幼兒知道有本領要用來幫助別人。",
      "quiz": [
       {
        "type": "fact",
-       "q": "這個故事想告訴我們要好好做什麼事？",
+       "q": "馬良得到了一枝什麼樣的筆？",
        "keywords": [
-        "吃飯",
-        "好好吃飯",
-        "吃東西"
+        "神筆",
+        "神奇",
+        "魔法",
+        "畫什麼就變",
+        "會變",
+        "變成真的"
        ],
-       "answer": "要好好吃飯，身體才會有力氣。",
-       "hint": "跟每天三餐有關喔！"
+       "answer": "馬良得到一枝神筆，用它畫的東西都會變成真的。",
+       "hint": "這枝筆很特別，畫出來的東西會怎麼樣？"
       },
       {
        "type": "fact",
-       "q": "故事說，誰住在我們的肚子裡？",
+       "q": "馬良喜歡用神筆幫助誰？",
        "keywords": [
-        "小人"
+        "窮人",
+        "窮苦",
+        "村民",
+        "鄉親",
+        "大家",
+        "需要幫助",
+        "別人",
+        "朋友",
+        "農夫"
        ],
-       "answer": "故事裡說，我們的肚子裡住著小人。",
-       "hint": "看看故事的名字！"
+       "answer": "馬良用神筆幫助窮苦的人，畫出他們需要的東西。",
+       "hint": "是有錢的人，還是很辛苦、沒有錢的人？"
       },
       {
        "type": "open",
-       "q": "你最喜歡吃什麼？吃了以後覺得怎麼樣？",
-       "sample": "我喜歡吃青菜，吃完覺得很有力氣。",
-       "praise": "聽起來好好吃！"
+       "q": "如果你有一枝神筆，你想畫什麼送給別人？",
+       "sample": "我想畫一把大雨傘，送給下雨天沒有傘的小朋友。",
+       "praise": "你的心好善良，跟馬良一樣！"
       }
      ]
     },
     "p1": {
-     "id": "5ZF0MrvcdE8",
-     "title": "聽聽成語故事 01【杯弓蛇影】",
-     "channel": "momokids 親子台",
-     "topic": "成語・短劇",
-     "why": "真人短劇加動畫，介紹成語由來。",
+     "id": "8QiVRvW0jRo",
+     "title": "伊索寓言《寶貴的遺產》",
+     "channel": "碰碰狐 鯊魚寶寶",
+     "topic": "伊索寓言・勤勞",
+     "why": "經典伊索寓言「農夫和他的兒子們」，動畫輕快好懂，帶低年級孩子明白勤勞工作才是真正的寶藏。",
      "quiz": [
       {
        "type": "fact",
-       "q": "客人以為酒杯裡有什麼？",
+       "q": "爸爸說寶藏藏在哪裡？",
        "keywords": [
-        "蛇"
+        "田",
+        "田裡",
+        "土裡",
+        "地裡",
+        "葡萄園",
+        "果園",
+        "農田",
+        "地下"
        ],
-       "answer": "客人以為酒杯裡有一條蛇。",
-       "hint": "成語的第三個字！"
+       "answer": "爸爸說寶藏埋在田地裡，兒子們就去挖。",
+       "hint": "農夫每天工作、種東西的地方。"
       },
       {
        "type": "fact",
-       "q": "酒杯裡的「蛇」其實是什麼？",
+       "q": "兒子們最後得到的真正寶藏是什麼？",
        "keywords": [
-        "弓",
-        "影子",
-        "倒影"
+        "收成",
+        "豐收",
+        "勤勞",
+        "努力",
+        "工作",
+        "農作物",
+        "葡萄",
+        "糧食",
+        "好收成"
        ],
-       "answer": "其實是牆上掛著的弓，映在酒杯裡的影子。",
-       "hint": "成語的第二個字和最後一個字。"
+       "answer": "他們把田都翻鬆了，結果大豐收，原來勤勞工作就是寶藏。",
+       "hint": "他們辛苦挖土以後，田裡長出了什麼？"
       },
       {
        "type": "open",
-       "q": "你有沒有自己嚇自己的經驗？後來發現是什麼？",
-       "sample": "晚上看到黑黑的東西，以為是怪物，原來是衣服。",
-       "praise": "原來是虛驚一場！"
+       "q": "你覺得有什麼事情，是要努力很久才會有收穫的？",
+       "sample": "練鋼琴，我每天練習，後來就能彈完一首歌了。",
+       "praise": "你懂得努力的價值，真棒！"
       }
      ]
     },
     "p2": {
-     "id": "Q_ADUjWsqV8",
-     "title": "中華五千年歷史故事動畫｜堯舜禪讓",
-     "channel": "林揚泰",
-     "topic": "歷史故事",
-     "why": "上古傳說入門，可以搭配社會課。",
+     "id": "U9uvSkv7Btk",
+     "title": "聽聽成語故事 41【打草驚蛇】",
+     "channel": "momokids 親子台",
+     "topic": "成語典故・謹慎行事",
+     "why": "親子台姐姐講「打草驚蛇」的由來，語言淺白又有趣，適合中高年級認識成語出處和用法。",
      "quiz": [
       {
        "type": "fact",
-       "q": "堯把帝位傳給了誰？",
+       "q": "「打草驚蛇」字面上是說，打了草會嚇到什麼動物？",
        "keywords": [
-        "舜"
+        "蛇"
        ],
-       "answer": "堯把帝位傳給了舜。",
-       "hint": "看看影片名字的第二個字。"
+       "answer": "打草會驚動藏在草裡的蛇。",
+       "hint": "沒有腳、長長的、會在草叢裡爬的動物。"
       },
       {
        "type": "fact",
-       "q": "堯為什麼選擇舜，而不是傳給自己的兒子？",
+       "q": "「打草驚蛇」現在比喻什麼樣的做法？",
        "keywords": [
-        "賢",
-        "孝",
-        "品德",
-        "能力",
-        "好人",
-        "有才能"
+        "不小心",
+        "讓對方",
+        "被發現",
+        "驚動",
+        "提防",
+        "警覺",
+        "打草驚蛇",
+        "有了防備",
+        "小心"
        ],
-       "answer": "因為舜很孝順、品德好又有能力，堯想把國家交給最適合的人。",
-       "hint": "想一想舜是一個什麼樣的人。"
+       "answer": "比喻做事不夠謹慎，讓對方察覺、有了防備。",
+       "hint": "想想看，蛇被嚇到以後會怎麼樣？"
       },
       {
        "type": "open",
-       "q": "如果你要選班長，你會選什麼樣的人？為什麼？",
-       "sample": "我會選負責又願意幫助同學的人。",
-       "praise": "你的想法很有道理！"
+       "q": "你有沒有遇過「打草驚蛇」的情況？或你會怎麼避免？",
+       "sample": "我想給媽媽驚喜，可是先問她喜歡什麼禮物，她就猜到了。",
+       "praise": "你能把成語用在生活裡，很厲害！"
       }
      ]
     },
     "m": {
-     "id": "-xx02hMLCP0",
-     "title": "春秋時代中國歷史動畫｜春秋五霸",
-     "channel": "Darcy拼學趣",
-     "topic": "歷史・春秋",
-     "why": "人物和典故多，片長較長，適合中學生分段看。",
+     "id": "I6VycKB2jpI",
+     "title": "成語任務 25｜沉魚落雁",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・莊子",
+     "why": "成語任務系列以動畫解說「沉魚落雁」的出處與演變，適合中學生認識《莊子》原意和成語後來的用法。",
      "quiz": [
       {
        "type": "fact",
-       "q": "請說出一位「春秋五霸」。",
+       "q": "「沉魚落雁」現在通常用來形容什麼？",
        "keywords": [
-        "齊桓公",
-        "晉文公",
-        "秦穆公",
-        "宋襄公",
-        "楚莊王"
+        "美",
+        "漂亮",
+        "美麗",
+        "美女",
+        "容貌",
+        "好看"
        ],
-       "answer": "常見說法是齊桓公、晉文公、秦穆公、宋襄公、楚莊王。",
-       "hint": "第一位霸主任用管仲為相。"
+       "answer": "形容女子容貌非常美麗。",
+       "hint": "跟一個人的長相有關。"
       },
       {
        "type": "fact",
-       "q": "齊桓公重用的著名宰相是誰？",
+       "q": "後來的傳說中，「沉魚」常常跟哪一位古代美女連在一起？",
        "keywords": [
-        "管仲"
+        "西施"
        ],
-       "answer": "齊桓公重用管仲，使齊國強大。",
-       "hint": "「管鮑之交」的其中一人。"
+       "answer": "傳說西施在河邊浣紗，魚兒看到她都沉到水底，所以「沉魚」指西施。",
+       "hint": "四大美女之一，傳說在溪邊洗紗。"
       },
       {
        "type": "open",
-       "q": "寒食節的由來和哪個人物有關？你覺得他的選擇對嗎？",
-       "sample": "介之推，他不想做官，寧願隱居。",
-       "praise": "你能從歷史中思考，很棒！"
+       "q": "《莊子》原本說，魚和鳥看到人們眼中的美女卻躲開了。你覺得「美」有統一的標準嗎？",
+       "sample": "我覺得沒有，每個人、每種動物覺得美的東西都不一樣。",
+       "praise": "你會換個角度思考，很有見解！"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "picks": {
+    "k": {
+     "id": "N_pyA-1QCgk",
+     "title": "佳佳老師說故事 EP196《猴子撈月》",
+     "channel": "佳佳老師說故事",
+     "topic": "民間故事・仔細觀察",
+     "why": "佳佳老師用溫柔的語氣講經典的猴子撈月，畫面有趣、句子簡短，讓幼兒知道遇到事情要先看清楚、想一想。",
+     "quiz": [
+      {
+       "type": "fact",
+       "q": "故事裡想去撈月亮的是什麼動物？",
+       "keywords": [
+        "猴子",
+        "猴",
+        "小猴子",
+        "猴子們"
+       ],
+       "answer": "是一群猴子。",
+       "hint": "很會爬樹、愛吃香蕉的動物。"
+      },
+      {
+       "type": "fact",
+       "q": "猴子在井裡看到了什麼？",
+       "keywords": [
+        "月亮",
+        "月",
+        "月光"
+       ],
+       "answer": "猴子在井裡看到月亮的影子，以為月亮掉進井裡了。",
+       "hint": "晚上掛在天空，圓圓亮亮的。"
+      },
+      {
+       "type": "open",
+       "q": "如果你是小猴子，看到井裡有月亮，你會怎麼做？",
+       "sample": "我會先抬頭看看天空，月亮是不是還在上面。",
+       "praise": "你會先觀察再動手，好聰明！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "9DDNdtTLpX0",
+     "title": "東雨寓言故事 EP14《龜兔賽跑》",
+     "channel": "東雨文化",
+     "topic": "寓言・耐心與堅持",
+     "why": "人人都知道的伊索寓言，用繪本方式清楚講述，適合低年級孩子體會「慢慢來、不放棄」也能成功。",
+     "quiz": [
+      {
+       "type": "fact",
+       "q": "龜兔賽跑最後是誰贏了？",
+       "keywords": [
+        "烏龜",
+        "乌龟",
+        "龜",
+        "龟"
+       ],
+       "answer": "慢慢爬、一直不停的烏龜贏了。",
+       "hint": "背著殼、走得很慢的那一個。"
+      },
+      {
+       "type": "fact",
+       "q": "兔子跑得那麼快，為什麼會輸？",
+       "keywords": [
+        "睡覺",
+        "睡觉",
+        "睡著",
+        "睡着",
+        "睡",
+        "休息",
+        "驕傲",
+        "骄傲",
+        "偷懶",
+        "偷懒"
+       ],
+       "answer": "兔子太驕傲了，覺得一定會贏，就在路邊睡覺，結果烏龜先到了終點。",
+       "hint": "兔子半路做了一件事，眼睛閉起來……"
+      },
+      {
+       "type": "open",
+       "q": "你有沒有一件事，是慢慢練習、不放棄才學會的？",
+       "sample": "我學騎腳踏車摔了好幾次，每天練一點，後來就會騎了。",
+       "praise": "你跟烏龜一樣有毅力，真了不起！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "5fAgSKmzNJA",
+     "title": "聽聽成語故事 02【愚公移山】",
+     "channel": "momokids 親子台",
+     "topic": "成語典故・堅持不懈",
+     "why": "親子台姐姐用生動的方式講述愚公移山的由來，讓中高年級孩子認識成語典故，學習面對大困難也要有恆心。",
+     "quiz": [
+      {
+       "type": "fact",
+       "q": "愚公想要做什麼大工程？",
+       "keywords": [
+        "移山",
+        "搬山",
+        "挖山",
+        "把山移走",
+        "把山搬走",
+        "移走",
+        "搬走"
+       ],
+       "answer": "愚公家門前有兩座大山擋路，他決定帶著家人把山挖平、搬走。",
+       "hint": "看看成語的名字，後面兩個字。"
+      },
+      {
+       "type": "fact",
+       "q": "有人笑愚公太老了搬不完，愚公怎麼回答？",
+       "keywords": [
+        "子孫",
+        "子子孫孫",
+        "兒子",
+        "孫子",
+        "後代",
+        "后代",
+        "一代一代",
+        "兒孫"
+       ],
+       "answer": "愚公說：我死了還有兒子，兒子又有孫子，子子孫孫沒有窮盡，山卻不會再長高，總有一天能挖平。",
+       "hint": "他想到了自己的家人，一代接一代。"
+      },
+      {
+       "type": "open",
+       "q": "你覺得愚公的做法聰明嗎？如果是你，會怎麼解決大山擋路的問題？",
+       "sample": "我覺得他很有毅力，不過我可能會先找大家一起想辦法，例如開一條隧道。",
+       "praise": "你能同時看到毅力和方法，想得很周到！"
+      }
+     ]
+    },
+    "m": {
+     "id": "op2nMsgFTy8",
+     "title": "成語任務 07｜揚眉吐氣",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・心情與志氣",
+     "why": "「成語任務」系列以動畫帶出成語的出處與用法，適合中學生理解「揚眉吐氣」的意思並練習在寫作中運用。",
+     "quiz": [
+      {
+       "type": "fact",
+       "q": "「揚眉吐氣」的「揚眉」，是把什麼抬起來？",
+       "keywords": [
+        "眉毛",
+        "眉",
+        "眉头",
+        "眉頭"
+       ],
+       "answer": "「揚眉」是揚起眉毛，「吐氣」是把憋在心裡的氣吐出來。",
+       "hint": "長在眼睛上面的。"
+      },
+      {
+       "type": "fact",
+       "q": "「揚眉吐氣」形容人怎樣的心情？",
+       "keywords": [
+        "高興",
+        "高兴",
+        "開心",
+        "开心",
+        "痛快",
+        "舒暢",
+        "舒畅",
+        "得意",
+        "快樂",
+        "快乐",
+        "爽快"
+       ],
+       "answer": "形容長期受壓抑的人終於擺脫困境，心情舒暢、痛快得意的樣子。",
+       "hint": "之前被看不起，現在終於成功了，心裡覺得……"
+      },
+      {
+       "type": "open",
+       "q": "說一件讓你覺得「揚眉吐氣」的經驗，並用這個成語造一個句子。",
+       "sample": "我數學一直不好，這次努力複習考了九十分，終於揚眉吐氣了。",
+       "praise": "你把成語用得恰到好處，很棒！"
       }
      ]
     }
